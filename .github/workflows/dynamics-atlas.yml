@@ -32,6 +32,7 @@ jobs:
             /research/sleep_drift/results/*.json
             /research/nrem_waves/results/waves.json
             /research/nrem_waves/results/held.json
+            /research/feedback_modes/results/modes.json
             /research/three_model/results/triad.json
             /research/rate_parts/results/components.json
             /research/rate_parts/results/peercheck.json
@@ -86,6 +87,7 @@ jobs:
             matlab-dynamics-atlas-native-pair-rateparts-peer-*) input=research/rate_parts/results/peercheck.json ;;
             matlab-dynamics-atlas-native-pair-rateparts-*) input=research/rate_parts/results/components.json ;;
             matlab-dynamics-atlas-native-pair-triad-*) input=research/three_model/results/triad.json ;;
+            matlab-dynamics-atlas-native-pair-modes-*) input=research/feedback_modes/results/modes.json ;;
             matlab-dynamics-atlas-native-pair-waves-held-*) input=research/nrem_waves/results/held.json ;;
             matlab-dynamics-atlas-native-pair-waves-*) input=research/nrem_waves/results/waves.json ;;
             matlab-dynamics-atlas-native-pair-repeat-*) input=research/paired_regions/results/repeat.json ;;
