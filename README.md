@@ -163,6 +163,8 @@ Jercog 的两个作者条件都产生 UP/DOWN 交替，不能直接映射到 Wak
 
 [慢波响应与睡眠深度](research/depth_gain/REPORT_zh.md) 7 只鼠的门区慢波参照显示 DG 平均响应更大，背景调节随取样时段变化。变增益模型未同时改善 NREM 脑区差和 REM 窗口敏感性预测。
 
+[2–5 秒的共同放电、时滞和衰减](research/lag_decay/REPORT_zh.md) 7 只鼠的 DG 和 CA3 接近同步。联合拟合时移与衰减略微改善配对记录的互谱预测，但高估了 NREM 脑区差，未改善 CA3 的 REM–NREM 窗口效应差。
+
 ## Methodology | 估计方法与解释范围
 
 主要分析复用 [Sooter 等人的 PNAS 论文](https://doi.org/10.1073/pnas.2526984123) 对应的 [MATLAB 工具包](https://github.com/sam-sooter/prox_crit_toolkit)。
