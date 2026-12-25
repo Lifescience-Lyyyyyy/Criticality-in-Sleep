@@ -51,6 +51,7 @@ jobs:
           case "$GITHUB_REF_NAME" in
             matlab-dynamics-atlas-native-method-*) input=research/method_extension/results/method.json ;;
             matlab-dynamics-atlas-native-model-*) input=research/method_extension/results/model.json ;;
+            matlab-dynamics-atlas-native-partial-*) input=research/method_extension/results/partial.json ;;
           esac
           echo "ATLAS_NATIVE_INPUT=$input" >> "$GITHUB_ENV"
           sha=$(sha256sum "$input" | cut -d' ' -f1)

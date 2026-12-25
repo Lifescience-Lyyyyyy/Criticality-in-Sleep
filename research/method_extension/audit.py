@@ -132,7 +132,7 @@ def controls(inputs, values):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("batch", choices=["method","model"])
+    parser.add_argument("batch", choices=["method","model","partial"])
     parser.add_argument("artifact", type=Path)
     args = parser.parse_args()
     inputs, values = verified(args.batch, args.artifact)

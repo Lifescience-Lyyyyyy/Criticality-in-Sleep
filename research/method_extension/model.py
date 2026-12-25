@@ -11,17 +11,17 @@ from scipy.stats import poisson
 from prepare import SOURCES, detrend, register, write
 
 
-def flanks(x):
+def flanks(x, minimum=2, maximum=np.inf):
     low = x <= x.mean()/4
     starts, ends = np.flatnonzero(np.diff(np.r_[False, low, False])).reshape(-1, 2).T
     pairs = [(x[i-2:i].sum(), x[j:j+2].sum()) for i, j in zip(starts, ends)
-             if j-i >= 2 and i >= 2 and j+2 <= len(x)
+             if minimum <= j-i <= maximum and i >= 2 and j+2 <= len(x)
              and not (low[i-2] or low[j+1])]
     r = float(np.corrcoef(np.array(pairs).T)[0,1]) if len(pairs) >= 20 else None
     return dict(events=len(pairs), flank_r=r)
 
 
-def sample(seed):
+def sample(seed, follow_up=False):
     rng = np.random.default_rng(seed)
     n, a = 14000, np.exp(-.01/2)
     up = rng.geometric(1/21, n//4)
@@ -30,15 +30,29 @@ def sample(seed):
     gate = np.where(active, (1-.4*.04)/.6, .04)
     starts = np.flatnonzero(active & ~np.r_[False, active[:-1]])
     assert sum(starts >= 2000) > 100 and .25 < 1-active[2000:].mean() < .55
-    z = lfilter([np.sqrt(1-a*a)], [1,-a], rng.normal(size=n), zi=[a*rng.normal()])[0]
+    noise, initial = rng.normal(size=n), rng.normal()
+    z = lfilter([np.sqrt(1-a*a)], [1,-a], noise, zi=[a*initial])[0]
     # At each reopening replace the OU initial condition and reuse all future innovations.
     k = np.cumsum(active & ~np.r_[False, active[:-1]])-1
     reset = z + (rng.normal(size=len(starts))-z[starts])[k]*a**(np.arange(n)-starts[k])
     u = rng.random(3000)
-    for name, x, gain, multiplier, mu in [
+    conditions = [
             ("wake", z, .43, 1, 9), ("weak", z, .10, 1, 9),
             ("gate", z, .43, gate, 9), ("dual", z, .10, gate, 9),
-            ("reset", reset, .43, gate, 9), ("wake12", z, .43, 1, 12.5)]:
+            ("reset", reset, .43, gate, 9), ("wake12", z, .43, 1, 12.5)]
+    if follow_up:
+        conditions = [conditions[0], ("continuous", z, .25, gate, 9)]
+        reopening = np.zeros(n)
+        reopening[starts[1:]] = .14
+        for name, exposure in (("constant", reopening), ("duration", .01*(~active))):
+            decay = a*np.exp(-exposure/.20)
+            eta = np.sqrt(1-decay**2)*noise
+            path = np.empty(n)
+            previous = initial
+            for i in range(n):
+                previous = path[i] = decay[i]*previous + eta[i]
+            conditions.append((name, path, .25, gate, 9))
+    for name, x, gain, multiplier, mu in conditions:
         rate = mu * multiplier * np.exp(gain*x-gain**2/2)
         yield name, poisson.ppf(u, rate[2000:].reshape(-1,4).mean(1))
 
