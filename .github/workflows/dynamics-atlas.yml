@@ -28,7 +28,11 @@ jobs:
           sparse-checkout: |
             /scripts/ci/trace_solver.m
             /research/criticality_dynamics_atlas/fit_native_d2.m
-            /research/${{ startsWith(github.ref, 'refs/tags/matlab-dynamics-atlas-native-pair-dg-') && 'dg_ca3_rem/results/*.json' || startsWith(github.ref, 'refs/tags/matlab-dynamics-atlas-native-pair-') && 'paired_regions/results/*.json' || startsWith(github.ref, 'refs/tags/matlab-dynamics-atlas-native-ncal-') && 'nrem_calibration/results/ncal.json' || 'shared_timescales/results/parts.json' }}
+            /research/dg_ca3_rem/results/*.json
+            /research/sleep_drift/results/drift.json
+            /research/paired_regions/results/*.json
+            /research/nrem_calibration/results/ncal.json
+            /research/shared_timescales/results/parts.json
       - uses: actions/checkout@v4
         with:
           repository: sam-sooter/prox_crit_toolkit
@@ -72,6 +76,7 @@ jobs:
             matlab-dynamics-atlas-native-pair-dg-dc-*) input=research/dg_ca3_rem/results/dc.json ;;
             matlab-dynamics-atlas-native-pair-dg-four-*) input=research/dg_ca3_rem/results/four.json ;;
             matlab-dynamics-atlas-native-pair-dg-*) input=research/dg_ca3_rem/results/dg.json ;;
+            matlab-dynamics-atlas-native-pair-drift-*) input=research/sleep_drift/results/drift.json ;;
             matlab-dynamics-atlas-native-pair-repeat-*) input=research/paired_regions/results/repeat.json ;;
             matlab-dynamics-atlas-native-pair-*) input=research/paired_regions/results/pair.json ;;
           esac
