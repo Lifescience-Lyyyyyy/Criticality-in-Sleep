@@ -25,5 +25,6 @@
   "research/depth_gain/results/design.csv": "a074466b3b61692b11d8a7cc17fa9ce2214ad065c6d403019e1dd0dc188ddbb2",
   "research/depth_gain/results/depth_fits.csv": "31211dec77c93676a859411dcb51dbf778c7bd0bbc69447149a02f9cdb472bc6",
   "research/depth_gain/results/depth_receipt.json": "9d9af09008140a4796333d9d076c8919b8bfbabaa364e7635a146002b0fd576d",
-  "research/depth_gain/results/depth.json": "b6657d1d12e0f123ee88c2360daeb54cde7a6cfc8215ebc9293dd87d3b7e6be7"
+  "research/depth_gain/results/depth.json": "b6657d1d12e0f123ee88c2360daeb54cde7a6cfc8215ebc9293dd87d3b7e6be7",
+  "research/depth_gain/score.py": "1698f8d810afab3ee0b11a2c6356b92d1e5cfa7c1e67080dd6244066cd80c7d0"
 }
