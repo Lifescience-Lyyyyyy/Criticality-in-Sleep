@@ -47,7 +47,13 @@ jobs:
         if: startsWith(github.ref, 'refs/tags/matlab-dynamics-atlas-native-')
         run: |
           mkdir -p atlas_work
-          sha=$(sha256sum research/criticality_dynamics_atlas/native_d2_input.json | cut -d' ' -f1)
+          input=research/criticality_dynamics_atlas/native_d2_input.json
+          case "$GITHUB_REF_NAME" in
+            matlab-dynamics-atlas-native-method-*) input=research/method_extension/results/method.json ;;
+            matlab-dynamics-atlas-native-model-*) input=research/method_extension/results/model.json ;;
+          esac
+          echo "ATLAS_NATIVE_INPUT=$input" >> "$GITHUB_ENV"
+          sha=$(sha256sum "$input" | cut -d' ' -f1)
           echo "ATLAS_INPUT_SHA256=$sha" >> "$GITHUB_ENV"
       - uses: matlab-actions/setup-matlab@v3
         with:

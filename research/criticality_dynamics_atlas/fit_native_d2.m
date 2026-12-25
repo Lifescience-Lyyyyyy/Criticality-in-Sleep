@@ -1,6 +1,7 @@
 function fit_native_d2
 % Use the pinned objective and optimizer with sufficient statistics of the counts.
-input = 'research/criticality_dynamics_atlas/native_d2_input.json';
+input = getenv('ATLAS_NATIVE_INPUT');
+if isempty(input), input = 'research/criticality_dynamics_atlas/native_d2_input.json'; end
 r = jsondecode(fileread(input));
 src = fullfile(pwd,'external','prox_crit_toolkit','src');
 addpath(src);
