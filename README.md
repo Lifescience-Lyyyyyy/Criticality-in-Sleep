@@ -107,9 +107,11 @@ flowchart TD
 | 模型 | 原始研究目标 | 当前结果 |
 | --- | --- | --- |
 | [Jercog et al., 2017](https://doi.org/10.7554/eLife.22425) | 双稳态 E/I 网络与 UP/DOWN 动力学 | 5,000 个 LIF 单元，三组配对网络实例；基础生理复现通过，已完成 $d_2$、参数扰动及脉冲响应分析 |
-| [Bugnon et al., 2024](https://doi.org/10.1111/ejn.15836) | 丘脑–皮层网络的 Wake/Sleep-like 动力学 | 23,816 个记录皮层单元；单个配对网络实例，两态各完成 120 s 稳定模拟及基础生理验收，正式 $d_2$ 分析使用首个 60 s |
+| [Bugnon et al., 2024](https://doi.org/10.1111/ejn.15836) | 丘脑–皮层网络的 Wake/Sleep-like 动力学 | 23,816 个记录皮层单元；单个配对网络实例，两态各完成 120 s 稳定模拟及基础生理验收，完成前后 60 s、全 120 s 和小鼠 V1 等单元数对照 |
 
-Jercog 的两个作者条件不是 Wake/NREM 分期，其结果表明相似的 $d_2$ 可以伴随不同的网络扰动响应。Bugnon 的全群体 AR(5) 估计中 Sleep-like 的 $d_2$ 低于 Wake，而 AR(10) 下差异很小且方向反转。当前结果不足以证明已有睡眠模型能够普遍重现真实数据中的状态排序，也不足以否定原模型的生理解释。
+小鼠 V1 的 13 场记录中，首个连续 120 s 窗有 12 场的 NREM $d_2$ 高于 Wake，另取不重叠的末段 120 s 时有 13 场。AR(5) 会话均差分别为 +2.309 和 +1.242 bits/s。Bugnon 全网络 120 s 的 Sleep-like−Wake 为 −3.269 bits/s，按 V1 记录单元数抽样后 36 组仍全为负。AR(10) 下小鼠两段均差仍为正，模型全网络差为 +0.020 bits/s。模型仅一个网络实例，睡眠样残差峰度偏高。[等时对照图](research/neuron_rnn_criticality/figures/09_bugnon_v1_windows.pdf) · [分析结果](research/neuron_rnn_criticality/results/v1_windows.csv)
+
+Jercog 的两个作者条件都产生 UP/DOWN 交替，不能直接映射到 Wake/NREM。配对脉冲实验提供了相似 $d_2$ 伴随不同扰动响应的实例。
 
 - [神经元级模型研究报告](research/neuron_rnn_criticality/REPORT_zh.md)
 - [运行与复现说明](research/neuron_rnn_criticality/README.md)

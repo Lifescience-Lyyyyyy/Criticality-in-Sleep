@@ -162,6 +162,34 @@ python "$A/analyse_bugnon.py" --prepared --wake "$TRANSFER/bugnon-wake-prepared.
 
 下载 Bugnon 的 MATLAB 产物后，在 `join_fits.py` 中使用 `--prefix bugnon --empirical-summary "$A/results/empirical_sensitivity.json"`。这样会将论文版 Sleep-like−Wake 与 DANDI 000041 的 NREM−Wake 方向比较写入拟合汇总。
 
+### 120 s 时间窗与小鼠 V1
+
+从私有 Drive 取上述两个 ZIP。下载 GitHub Actions 运行 [51722990897](https://github.com/Lifescience-Lyyyyyy/Criticality-in-Sleep/actions/runs/51722990897) 的 `neuron-rnn-fits` 原始 ZIP 保存为 `matlab-v1.zip`，将[追加运行 51723659988](https://github.com/Lifescience-Lyyyyyy/Criticality-in-Sleep/actions/runs/51723659988) 的产物保存为 `matlab-v1check.zip`，私有运行归档中也有这两个文件。下面的准备步骤在 Colab 的仓库根目录运行，原始输入和临时 ZIP 留在 Git 外。
+
+```sh
+A=research/neuron_rnn_criticality
+D=/content/drive/MyDrive/Research/Criticality_Evolution/results_archive
+for state in wake sleep; do
+  unzip -p "$D/bugnon-$state-d8facf6-native.zip" "bugnon-$state-cortical-spikes.npz" > "/content/bugnon-$state-cortical-spikes.npz"
+done
+zip -0j /content/inputs.zip /content/bugnon-{wake,sleep}-cortical-spikes.npz \
+  "$A/results/bugnon_counts.json.gz" "$A/results/bugnon_source_verification.json" \
+  data/fixtures/mouse_population_40ms.mat manifests/mouse-preparation.json
+python "$A/v1_windows.py" /content/inputs.zip /content/v1_counts.json.gz
+cp data/fixtures/mouse_population_40ms.mat /content/
+python "$A/v1_windows.py" --late-check /content/v1_counts.json.gz /content/v1check_counts.json.gz
+```
+
+工作流分别选择 `v1` 和 `v1check`，固定标签 `matlab-neuron-rnn-v1-ec253bd` 及 `matlab-neuron-rnn-v1check-2bb75de` 记录本轮输入。已有 MATLAB 产物时可直接在仓库根目录复核并绘图。以下代码使用原始 ZIP 的 SHA-256 和记录内的项目提交核对来源。新批次需使用对应的新回执。
+
+```sh
+A=research/neuron_rnn_criticality
+(cd "$A/results" && sha256sum -c v1_counts.sha256 v1check_counts.sha256)
+python "$A/v1_comparison.py" "$CACHE/matlab-v1.zip" "$CACHE/matlab-v1check.zip"
+```
+
+[逐窗配对与诊断](results/v1_windows.csv) · [MATLAB 回执](results/v1_matlab_receipt.json) · [末段检查回执](results/v1check_matlab_receipt.json) · [等时比较图](figures/09_bugnon_v1_windows.pdf)
+
 ## 交付
 
 | 文件 | 内容 |
