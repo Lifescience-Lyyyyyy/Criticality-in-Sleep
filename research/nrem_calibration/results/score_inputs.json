@@ -1,0 +1,9 @@
+{
+  "research/nrem_calibration/score.py": "aa89e56e337ec191cec745fa34451c94a4e5c1083e6b2b41168cf804889a5441",
+  "research/nrem_calibration/calibrate.py": "bf461113101122167676a1c78ae9a097ef598efaa82570344d035fb03ab4c739",
+  "research/shared_timescales/results/components.json": "984da4562d70f342e180c1fbf4d1c397e1d0fc4bf8afe710474e3b050fa580e4",
+  "research/off_memory/results/off.json": "8e86a37ec70c17493ed453139e9b26914f32ae3e51d844cd4317266921edfa13",
+  "research/off_memory/results/off_fits.csv": "d5f3784af674c5e785346c7ff113810d118d4b8450c91435cc3371e782ad5941",
+  "research/nrem_calibration/results/ncal.json": "f534f7820deec73ce61acb2e336c514e46866c93b58b4976e9ee85ec7da3de60",
+  "research/nrem_calibration/results/ncal_fits.csv": "90b68abba5d45ef7475a1248e5c81955ff692491cc7f2aa79f7f16f1de53f2a3"
+}
