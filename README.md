@@ -165,6 +165,8 @@ Jercog 的两个作者条件都产生 UP/DOWN 交替，不能直接映射到 Wak
 
 [2–5 秒的共同放电、时滞和衰减](research/lag_decay/REPORT_zh.md) 7 只鼠的 DG 和 CA3 接近同步。联合拟合时移与衰减略微改善配对记录的互谱预测，但高估了 NREM 脑区差，未改善 CA3 的 REM–NREM 窗口效应差。
 
+[较快的跨区共同放电和剩余自相关](research/fast_sharing/REPORT_zh.md) 7 只鼠在两个睡眠状态下均有 0.55–4 Hz 共同波动。加入快速共享改善了跨区相关预测，联合模型仍高估 NREM 中 DG 的窗口效应。
+
 ## Methodology | 估计方法与解释范围
 
 主要分析复用 [Sooter 等人的 PNAS 论文](https://doi.org/10.1073/pnas.2526984123) 对应的 [MATLAB 工具包](https://github.com/sam-sooter/prox_crit_toolkit)。
