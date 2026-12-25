@@ -151,6 +151,8 @@ Jercog 的两个作者条件都产生 UP/DOWN 交替，不能直接映射到 Wak
 
 [三参数模型与独立动物验证](research/three_model/REPORT_zh.md) 分别调节全局输入、局部反馈和单元记忆。模型只重现了约四分之一的 NREM 窗口响应脑区差，未通过统一预测检验。独立的两个 CA3 队列中，缩短去均值窗口后，五阶临界距离在 REM 中比 NREM 增加更多（12/12 只，十阶为 11/12）。这些外部动物仅提供单区验证。
 
+[CA3 的状态差与 DG 的慢波动](research/feedback_modes/REPORT_zh.md) 分别调节局部反馈强度、持续时间和节律。五阶模型纠正了两组外部 CA3 的窗口效应方向，误差低于旧模型，仍高于训练鼠均值。新增同鼠记录和 5 秒窗口显示，NREM 下从 20 秒缩至 5 秒时，两区间的共同放电波动差仍被低估。
+
 ## Methodology | 估计方法与解释范围
 
 主要分析复用 [Sooter 等人的 PNAS 论文](https://doi.org/10.1073/pnas.2526984123) 对应的 [MATLAB 工具包](https://github.com/sam-sooter/prox_crit_toolkit)。
