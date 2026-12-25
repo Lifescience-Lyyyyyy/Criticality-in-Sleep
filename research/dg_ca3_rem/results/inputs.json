@@ -1,0 +1,11 @@
+{
+  "research/dg_ca3_rem/fetch.py": "7fc41b94fc81583b77a1c48379f46183e7f33d6cb52b3fe0c964e58573cbb1ad",
+  "research/criticality_dynamics_atlas/metrics.py": "fe161ea1fb034261e7dbc41090a59f10f355498aace41512bbb7753fd1ab4a0e",
+  "research/paired_regions/prepare.py": "4d3041ceda5cca8c607a9fa7817d71afcd2ae72b787de54bd1936ed84cf8ac46",
+  "research/paired_regions/screen.py": "7532b30d554f54dc401b69ed14402015f553683c92a1abcac2390ea9c5517425",
+  "research/paired_regions/survey.py": "0bed09e78b5bcd0e3a31365a3c996424231b28b4cb7334884a33bdcfd0c96f8c",
+  "research/paired_regions/results/pair.json": "0c3358ed47d407caec33c95f17bdc4e74d22869713a2243ed8f7c697865383a4",
+  "research/paired_regions/results/repeat.json": "58d708635cfc75b40ad547468630902274508d1e0f31796b8bc938707630fa63",
+  "research/paired_regions/results/sources.json": "73a53591261c013090f3a44216261c70410c3c936038199bba54930c1a78b967",
+  "research/paired_regions/results/repeat_sources.json": "6c3e31ab19eab528b7b8350d7c1073edb643d87bf379fb789ddb967c2d61c90d"
+}
