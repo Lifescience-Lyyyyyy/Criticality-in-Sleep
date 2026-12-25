@@ -11,3 +11,7 @@ Starting point 2dbe0eb. Follow-up motivated by an exploratory shank split. Freez
 ## Additional diagnostics fixed after inspecting coverage
 
 Only three paired mice had a CA3 recording with two distinct nonzero distance classes including 200 µm after the primary screen. Keep the joint G and I test. Also score the near-minus-far held-out lag-curve MSE against a zero gradient at all training lags. Replace site frequencies in the fitted spatial model by the same pooled training geometry for both areas as a diagnostic. For unit removal, use matched population size before and after each screen. The few versus apart comparison samples one unit per occupied shank in expectation, additionally changing the weights of shanks with many units. Do not extrapolate these comparisons to an anatomical length.
+
+## Exploratory control after inspecting pair counts and animal variation
+
+The main pair comparison weights units on crowded shanks more heavily within the same-shank class. In CA3, keep shanks with at least two nonconstant units, choose a shank uniformly for the within-shank correlation and a pair of shanks uniformly for the between-shank correlation. Average over distinct cell pairs in each draw. This gives identical cell marginals in both arms. Report both screening levels and each date set separately. Also report leave-one-mouse means and omit the two largest decreases in the four-group discrepancy as an influence check. Neither diagnostic changes the length choice or the primary forecasts.

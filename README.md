@@ -159,6 +159,8 @@ Jercog 的两个作者条件都产生 UP/DOWN 交替，不能直接映射到 Wak
 
 [独立皮层参照与单源模型检验](research/cortical_reference/REPORT_zh.md) 同步前扣带场电位能解释一只大鼠部分 NREM 海马放电波动，缺少明确的 DG 标签。7 只 DG–CA3 配对鼠的同窗活动偏离单个线性共同源预测，差异对 CA3 的空间分群尤其敏感。尚无法定位为 DG 自主产生的慢动力学。
 
+[CA3 空间相关与临界距离](research/spatial_length/REPORT_zh.md) 对 7 只鼠、39 场记录筛查疑似重复单元。每杆最多取一个单元时，NREM 脑区差和 CA3 的 REM 窗口效应仍在。加入跨杆衰减长度未同时改善两项预测。
+
 ## Methodology | 估计方法与解释范围
 
 主要分析复用 [Sooter 等人的 PNAS 论文](https://doi.org/10.1073/pnas.2526984123) 对应的 [MATLAB 工具包](https://github.com/sam-sooter/prox_crit_toolkit)。
