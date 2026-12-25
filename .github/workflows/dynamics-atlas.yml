@@ -29,7 +29,7 @@ jobs:
             /scripts/ci/trace_solver.m
             /research/criticality_dynamics_atlas/fit_native_d2.m
             /research/dg_ca3_rem/results/*.json
-            /research/sleep_drift/results/drift.json
+            /research/sleep_drift/results/*.json
             /research/paired_regions/results/*.json
             /research/nrem_calibration/results/ncal.json
             /research/shared_timescales/results/parts.json
@@ -76,6 +76,7 @@ jobs:
             matlab-dynamics-atlas-native-pair-dg-dc-*) input=research/dg_ca3_rem/results/dc.json ;;
             matlab-dynamics-atlas-native-pair-dg-four-*) input=research/dg_ca3_rem/results/four.json ;;
             matlab-dynamics-atlas-native-pair-dg-*) input=research/dg_ca3_rem/results/dg.json ;;
+            matlab-dynamics-atlas-native-pair-drift-detail-*) input=research/sleep_drift/results/detail.json ;;
             matlab-dynamics-atlas-native-pair-drift-*) input=research/sleep_drift/results/drift.json ;;
             matlab-dynamics-atlas-native-pair-repeat-*) input=research/paired_regions/results/repeat.json ;;
             matlab-dynamics-atlas-native-pair-*) input=research/paired_regions/results/pair.json ;;
