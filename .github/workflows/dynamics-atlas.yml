@@ -52,6 +52,7 @@ jobs:
             matlab-dynamics-atlas-native-method-*) input=research/method_extension/results/method.json ;;
             matlab-dynamics-atlas-native-model-*) input=research/method_extension/results/model.json ;;
             matlab-dynamics-atlas-native-partial-*) input=research/method_extension/results/partial.json ;;
+            matlab-dynamics-atlas-native-off-*) input=research/off_memory/results/off.json ;;
           esac
           echo "ATLAS_NATIVE_INPUT=$input" >> "$GITHUB_ENV"
           sha=$(sha256sum "$input" | cut -d' ' -f1)

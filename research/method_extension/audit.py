@@ -17,20 +17,20 @@ sys.path.insert(0, str(HERE.parent/"criticality_dynamics_atlas"))
 from summarize import PIN, fit_ok
 
 
-def table(name, rows):
-    with (R/name).open("w", newline="") as stream:
+def table(name, rows, folder=R):
+    with (folder/name).open("w", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=rows[0], lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
 
 
-def verified(batch, path):
-    receipt = R/f"{batch}_receipt.json"
+def verified(batch, path, folder=R):
+    receipt = folder/f"{batch}_receipt.json"
     rc = json.loads(receipt.read_text())
     assert sha256(path.read_bytes()).hexdigest() == rc["digest"].removeprefix("sha256:")
     with ZipFile(path) as z:
         data = json.loads(z.read("native-d2-fits.json"))
-    raw = (R/f"{batch}.json").read_bytes()
+    raw = (folder/f"{batch}.json").read_bytes()
     assert data["input_sha256"] == sha256(raw).hexdigest()
     assert (str(rc["id"]), rc["commit"]) == (str(data["run_id"]), data["commit"])
     assert data["toolkit_commit"] == PIN and "R2024b" in data["matlab"]
@@ -53,7 +53,7 @@ def verified(batch, path):
                              kurtosis_warning=abs(k)>1 if k is not None else None,
                              acf_warning=ac>.1 if ac is not None else None))
     assert max(errors) < 1e-7
-    table(batch+"_fits.csv", rows)
+    table(batch+"_fits.csv", rows, folder)
     rc.update(matlab=data["matlab"], toolkit=PIN, input_sha256=data["input_sha256"],
               fits=len(rows), valid=sum(r["valid"] for r in rows), max_ar_error=max(errors))
     values = {(r["id"],r["order"]): r["d2"] for r in rows}

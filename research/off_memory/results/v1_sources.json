@@ -1,0 +1,145 @@
+[
+  {
+    "session": "YMV02",
+    "md5": "afb9eb7f11ecf5b8d74ef78ef3a7530b",
+    "sha256": "ff9e918fdbc9a7f9ce836b4603135f7b050982e9dcdcdea938b8e0da151b7964",
+    "units": 85,
+    "seconds": {
+      "NREM": 3277.0,
+      "REM": 248.0,
+      "WAKE": 2117.0
+    }
+  },
+  {
+    "session": "YMV07",
+    "md5": "11920b83cd5e3f43cc5ab711d38bf217",
+    "sha256": "131a6519e4db2bcae647145c7d471e246cfc5a4c269c6490422866f943acbf27",
+    "units": 68,
+    "seconds": {
+      "NREM": 3347.0,
+      "REM": 506.0,
+      "WAKE": 3615.0
+    }
+  },
+  {
+    "session": "YMV08",
+    "md5": "3d0773eef1e682a1d014196267d7310f",
+    "sha256": "b8c3d4a8160f1c701fe51ee08efdad5ef789211f78856aae7fae6d764f20715b",
+    "units": 86,
+    "seconds": {
+      "NREM": 5181.0,
+      "REM": 709.0,
+      "WAKE": 2732.0
+    }
+  },
+  {
+    "session": "YMV09",
+    "md5": "3d4c9fd3a93ed13460e8780c88a93361",
+    "sha256": "5963637012eb196d21bb41f587e99231f403da46aabc9874aee8050baefeea13",
+    "units": 62,
+    "seconds": {
+      "NREM": 11114.0,
+      "REM": 1161.0,
+      "WAKE": 4362.0
+    }
+  },
+  {
+    "session": "YMV10",
+    "md5": "561c9d51c60d51e502bf70a48f7c96af",
+    "sha256": "ddb1367191e212bc428ce9eb90204c15a7814f491e1c746e3136fd26e457745b",
+    "units": 34,
+    "seconds": {
+      "NREM": 8811.0,
+      "REM": 268.0,
+      "WAKE": 2742.0
+    }
+  },
+  {
+    "session": "YMV11",
+    "md5": "976d752c9f93a216e578f04331423f7f",
+    "sha256": "7c371d21eeb6923e92951330131a9fd4f31b335ca6548f7b87e04b1b1ca87b69",
+    "units": 54,
+    "seconds": {
+      "NREM": 6288.0,
+      "REM": 414.0,
+      "WAKE": 7715.0
+    }
+  },
+  {
+    "session": "YMV12",
+    "md5": "7c69141a0b8971fda73097db45170a14",
+    "sha256": "d57c74b25152170bf7845a857b0b581ee514dd77ee93235b7b9f527ae2690d35",
+    "units": 48,
+    "seconds": {
+      "NREM": 5041.0,
+      "REM": 457.0,
+      "WAKE": 9198.0
+    }
+  },
+  {
+    "session": "YMV13",
+    "md5": "9d5984eb08b322b08797f2455d471665",
+    "sha256": "813ef14db4c49be1de52f89ed075ec63c41039f691de5e50ca7471e83ad0ed98",
+    "units": 69,
+    "seconds": {
+      "NREM": 10205.0,
+      "REM": 1119.0,
+      "WAKE": 4075.0
+    }
+  },
+  {
+    "session": "YMV14",
+    "md5": "297b2868960aef335afbd38dd202f3f6",
+    "sha256": "9bc20d621c3ce70745d9cad8e7d07e7e5cdf6a257633bbb920ae6d0bccbbb4bc",
+    "units": 68,
+    "seconds": {
+      "NREM": 8030.0,
+      "REM": 935.0,
+      "WAKE": 4985.0
+    }
+  },
+  {
+    "session": "YMV15",
+    "md5": "5184fc8dca11b8b8aed4db0aa7ea1cc3",
+    "sha256": "60f57a4b6225e351a09273ec65c5776226e5a5bfbcc676c7c42a6a6ae86ad89c",
+    "units": 72,
+    "seconds": {
+      "NREM": 10859.0,
+      "REM": 1224.0,
+      "WAKE": 3258.0
+    }
+  },
+  {
+    "session": "YMV16",
+    "md5": "94e7c3b54461cf760f7175b735396acd",
+    "sha256": "7180e459cd8269a36844b6b295cdec7ca790298456d1befb0a27db453db07ba6",
+    "units": 45,
+    "seconds": {
+      "NREM": 11743.0,
+      "REM": 1222.0,
+      "WAKE": 3175.0
+    }
+  },
+  {
+    "session": "YMV17",
+    "md5": "8c23ce09cc68d7100c460d2f9d17e18b",
+    "sha256": "6da1ef345f9bddb981c08467448a2c2ea30964910699b8a3da666f377a4533fe",
+    "units": 73,
+    "seconds": {
+      "NREM": 12299.0,
+      "REM": 1301.0,
+      "WAKE": 3804.0
+    }
+  },
+  {
+    "session": "YMV18",
+    "md5": "ec23afe35de3eb4d9f19c1323dfc52f6",
+    "sha256": "cce81a73a178ad97e887b7d314ef6a0f7af985ed8e9345e916dc35155eaa7305",
+    "units": 102,
+    "seconds": {
+      "NREM": 9064.0,
+      "REM": 1012.0,
+      "WAKE": 11439.0
+    }
+  }
+]
