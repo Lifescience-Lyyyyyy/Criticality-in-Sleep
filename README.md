@@ -157,6 +157,8 @@ Jercog 的两个作者条件都产生 UP/DOWN 交替，不能直接映射到 Wak
 
 [实测慢波参照与跨神经元群体验证](research/slow_reference/REPORT_zh.md) 在 7 只小鼠的 38 场 NREM 中，DG 对门区相对慢波功率的归一化响应约为 CA3 的 2.25 倍，但两区留出解释率均低于 4%。控制参照与 CA3 后，分开的 DG 神经元群在同一 5 秒窗内仍有一致波动。跨秒持续性对时间对齐敏感，来源仍未确定。
 
+[独立皮层参照与单源模型检验](research/cortical_reference/REPORT_zh.md) 同步前扣带场电位能解释一只大鼠部分 NREM 海马放电波动，缺少明确的 DG 标签。7 只 DG–CA3 配对鼠的同窗活动偏离单个线性共同源预测，差异对 CA3 的空间分群尤其敏感。尚无法定位为 DG 自主产生的慢动力学。
+
 ## Methodology | 估计方法与解释范围
 
 主要分析复用 [Sooter 等人的 PNAS 论文](https://doi.org/10.1073/pnas.2526984123) 对应的 [MATLAB 工具包](https://github.com/sam-sooter/prox_crit_toolkit)。

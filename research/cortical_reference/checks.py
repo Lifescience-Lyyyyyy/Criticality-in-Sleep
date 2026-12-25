@@ -50,3 +50,18 @@ for row in pd.read_csv(R/"single.csv").itertuples():
     p=np.mean([abs(np.dot(x,signs))>=abs(x.sum())-1e-12 for signs in product([-1,1],repeat=len(x))])
     assert np.allclose([row.lo,row.hi,row.p,row.positive],[min(loo),max(loo),p,(x>0).sum()])
 print("Verified input digests, common block masks, animal weighting, omissions and exact tests.")
+
+
+x=pd.read_csv(R/"matched_sessions.csv")
+assert len(x)==29*2*4 and (x.groupby("asset").k.nunique()==1).all()
+y=x.groupby(["window","animal","separate"]).delta.mean().unstack()
+z=pd.read_csv(R/"matched_animals.csv").set_index(["window","animal"])
+assert np.allclose(y,z[y.columns])
+assert np.allclose(y.both,pd.read_csv(R/"site_animals.csv").delta)
+verify(x[x.window=="same"],["animal","separate"],"localization",["dg","ca3","delta","across"])
+p=animals.pivot(index=["group","animal"],columns="condition",values=metrics)
+extra=pd.read_csv(R/"added.csv").set_index(["group","animal"])
+for col in extra:
+    name,baseline=col.split("_vs_")
+    assert np.allclose(p[(name,"both")]-p[(name,baseline)],extra[col])
+print("Verified matched subsets and incremental results.")
