@@ -6,7 +6,7 @@ import pandas as pd
 import numpy as np
 
 R = Path(__file__).resolve().parent/"results"
-for name in ("inputs","score_inputs"):
+for name in ("inputs","score_inputs","repeat_score_inputs"):
     for path, expected in json.loads((R/f"{name}.json").read_bytes()).items():
         assert sha256((R.parents[2]/path).read_bytes()).hexdigest() == expected, path
 rc = json.loads((R/"pair_receipt.json").read_bytes())
@@ -36,3 +36,25 @@ for t in scores.itertuples():
     assert t.n == len(e) == e.subject.nunique()
     assert np.allclose(e[["curve","d5","d10"]].mean(),[t.curve,t.d5,t.d10])
 print("17 subjects, 266 files, two AR orders and",len(scores),"error summaries checked.")
+
+from collections import Counter
+import re
+
+other = json.loads((R/"repeat_sources.json").read_bytes())
+second = json.loads((R/"repeat_receipt.json").read_bytes())
+assert sha256((R/"repeat.json").read_bytes()).hexdigest()==second["input_sha256"]
+assert second["valid"]==87 and second["fits"]==88
+assert Counter(r["ds"] for r in other)=={"000003":7,"000213":4}
+first = {r["subject"]:r for r in sources if r["ds"] in {"000003","000213"}}
+assert set(first)=={r["subject"] for r in other}
+for r in other:
+    f = first[r["subject"]]
+    pattern = r"(\d{6})_" if r["ds"]=="000003" else r"(20\d{6})-"
+    assert f["ds"]==r["ds"] and f["sha256"]!=r["sha256"]
+    assert re.search(pattern,r["path"])[1]!=re.search(pattern,f["path"])[1]
+cross = pd.read_csv(R/"repeat_errors.csv")
+assert len(cross)==33 and set(cross.subject)==set(first)
+assert not cross.duplicated(["subject","model"]).any()
+assert list(cross[cross.d5.isna()].subject)==["YutaMouse57"]*3
+assert cross[["curve","d10"]].notna().all().all()
+print("11 paired dates, 87/88 valid fits, 33 predictions with complete-case scoring per order.")

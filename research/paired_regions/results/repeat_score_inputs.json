@@ -1,0 +1,8 @@
+{
+  "research/paired_regions/score_repeat.py": "6d5aa5d80e50a993a36b4b8524c3117e5174db4e4a7aeed21b434edaf3b942e7",
+  "research/paired_regions/score.py": "e380b52c4e32a304cfc871d6e06c01a1b9c756368c842d5097203bfdfcddb590",
+  "research/paired_regions/results/pair.json": "0c3358ed47d407caec33c95f17bdc4e74d22869713a2243ed8f7c697865383a4",
+  "research/paired_regions/results/pair_fits.csv": "9598cf8802c540a98d2db52f608a524a835c841f2783a640c723479718b0f8c5",
+  "research/paired_regions/results/repeat.json": "58d708635cfc75b40ad547468630902274508d1e0f31796b8bc938707630fa63",
+  "research/paired_regions/results/repeat_fits.csv": "19b9c4753f617cc3cf32fe28d909ab0c9fc10efc69e0c3690001ba2ceb5b459d"
+}
