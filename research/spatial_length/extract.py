@@ -85,7 +85,7 @@ def extract(r):
     for a in AREAS:
         ix=np.flatnonzero(region==a)
         if "ids" in r:
-            assert list(map(str,ids[ix]))==r["ids"][a] or set(map(str,ids[ix]))==set(r["ids"][a])
+            assert set(map(str,ids[ix]))==set(r["ids"][a])
             ix=[int(np.flatnonzero(ids==int(k))[0]) for k in r["ids"][a]]
         flags={"clean":set(),"strict":set()}
         for i,j in combinations(ix,2):
@@ -107,7 +107,7 @@ def extract(r):
         for i in ix:
             units.append(dict(asset=uid,area=a,unit=int(ids[i]),shank=int(h[i]),template=i in tpl,
                               clean=i not in flags["clean"],strict=i in tpl and i not in flags["strict"]))
-        for s in STATES:
+        for s in r['starts']:
             t=np.array(r["starts"][s])[:,None]+np.arange(501)*.04-1e-10
             x=np.stack([np.diff(np.searchsorted(spike[i],t),axis=1) for i in ix],axis=2)
             assert x.shape==(r["blocks"],500,len(ix)) and x.max()<256
@@ -150,7 +150,11 @@ if __name__=="__main__":
             r.update(ids=t["ids"],starts=t["times"],ref={a+"_"+s:ref["_".join((r["animal"],a,s,"matched"))]
                                                          for a in AREAS for s in STATES})
     assert len({r["asset"] for r in rows})==21
-    with ProcessPoolExecutor(4) as pool:
+    for r in read("reserved"):
+        if r["day"]=="other":
+            rows.append(dict(r,starts={"NREM":r["starts"]},arrays={a+"_NREM":r["arrays"][a] for a in AREAS}))
+    assert len({r["asset"] for r in rows})==39
+    with ProcessPoolExecutor(6) as pool:
         out=list(pool.map(recover,rows))
     Path("manifest.json").write_text(json.dumps([v[0] for v in out],indent=2)+"\n")
     for i,key in [(1,"units"),(2,"qc")]:
