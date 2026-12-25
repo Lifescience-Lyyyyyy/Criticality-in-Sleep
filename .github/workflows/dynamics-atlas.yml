@@ -55,6 +55,7 @@ jobs:
             matlab-dynamics-atlas-native-off-*) input=research/off_memory/results/off.json ;;
             matlab-dynamics-atlas-native-factor-*) input=research/synchrony_persistence/results/factor.json ;;
             matlab-dynamics-atlas-native-transfer-*) input=research/synchrony_persistence/results/transfer.json ;;
+            matlab-dynamics-atlas-native-recovery-*) input=research/synchrony_persistence/results/recovery.json ;;
           esac
           echo "ATLAS_NATIVE_INPUT=$input" >> "$GITHUB_ENV"
           sha=$(sha256sum "$input" | cut -d' ' -f1)
