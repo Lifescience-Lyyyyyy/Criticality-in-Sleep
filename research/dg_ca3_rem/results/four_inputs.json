@@ -1,0 +1,14 @@
+{
+  "research/dg_ca3_rem/score_four.py": "b45fcd9746973079439ebc785b8abec384f21eae0994cd9233364b020c84e670",
+  "research/dg_ca3_rem/results/four.json": "3307126d303fc0aa593237057427bb714474206e34ac2e24a23a60572fa4f502",
+  "research/dg_ca3_rem/results/four_fits.csv": "2e5ab89edce9467a0743216c672a98a26eeff58d9c9d132bd6cfd85e7da9cdb3",
+  "research/dg_ca3_rem/score_center.py": "95f709e57069e53c4904ab19cd48a67b7a7e2333a26ea069a90d34426f3eaa24",
+  "research/dg_ca3_rem/score.py": "5a58cb84b0132d7c807f4c954dca8ae7779689ca3978e02a5853c5dc007d5c10",
+  "research/dg_ca3_rem/results/dc.json": "396ae8a00c7ab1d37c7948c67020b6060fb1ae5578b31576698103f7a8cbcff9",
+  "research/dg_ca3_rem/results/dc_fits.csv": "4f081e9b68231c0efb4a9700b0cdcb321d319765d41feaa1a9f0e2fc9130a825",
+  "research/dg_ca3_rem/results/dg.json": "c08c4231826a5a6429debded6182b8fe548231ebcf104b18153e15f2d5307714",
+  "research/dg_ca3_rem/results/dg_fits.csv": "c85bb3c4a2f7d878f98c1e043801f688aec76f93d468a3704ab03440de69506d",
+  "research/dg_ca3_rem/results/spectra.csv": "3bf9472be668d6502b0d201ec9be8769c9fa72af68ec691f17a21d676720184c",
+  "research/paired_regions/results/pair_fits.csv": "9598cf8802c540a98d2db52f608a524a835c841f2783a640c723479718b0f8c5",
+  "research/paired_regions/results/repeat_fits.csv": "19b9c4753f617cc3cf32fe28d909ab0c9fc10efc69e0c3690001ba2ceb5b459d"
+}

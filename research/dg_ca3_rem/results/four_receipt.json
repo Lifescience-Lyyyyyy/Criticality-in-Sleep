@@ -1,0 +1,12 @@
+{
+  "id": 51768848532,
+  "commit": "83dc70dd2663d8adb5073c69d50b0021e3c0b426",
+  "artifact_id": 17842143024,
+  "digest": "sha256:deea8ec4830bc82654042f9e573efb53120d17e8cc803bdb66bd5c26452cee15",
+  "matlab": "24.2.0.3361896 (R2024b) Update 10",
+  "toolkit": "f26c782dca3b1c9ab18cc92c6449591c44e0d507",
+  "input_sha256": "3307126d303fc0aa593237057427bb714474206e34ac2e24a23a60572fa4f502",
+  "fits": 560,
+  "valid": 560,
+  "max_ar_error": 1.1102230246251565e-16
+}
