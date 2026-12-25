@@ -32,14 +32,19 @@ def v1(row, states):
         yield meta,blocks
 
 
-def match(a,b,guard=0):
-    # a is the detector. No held-out middle or post count enters selection.
+def detect(a,guard=0):
     start,end=np.flatnonzero(np.diff(np.r_[False,a==0,False])).reshape(-1,2).T
     pad=2+guard
     ok=(end-start>=2)&(end-start<=10)&(start>=pad)&(end+pad<=len(a))
     start,end=start[ok],end[ok]
     flanked=(a[start-2]>0)&(a[end+1]>0)
-    start,end=start[flanked],end[flanked]
+    return start[flanked],end[flanked]
+
+
+def match(a,b,guard=0):
+    # No held-out middle or post count enters selection.
+    start,end=detect(a,guard)
+    pad=2+guard
     c=np.r_[0,b.cumsum()]
     z=np.r_[0,(a==0).cumsum()]
     taken=np.zeros(len(a),bool)
