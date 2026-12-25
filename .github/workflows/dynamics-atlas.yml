@@ -16,11 +16,11 @@ jobs:
       OPENBLAS_NUM_THREADS: '1'
     steps:
       - uses: actions/checkout@v4
-        if: ${{ !startsWith(github.ref, 'refs/tags/matlab-dynamics-atlas-native-parts-') }}
+        if: ${{ !(startsWith(github.ref, 'refs/tags/matlab-dynamics-atlas-native-parts-') || startsWith(github.ref, 'refs/tags/matlab-dynamics-atlas-native-ncal-')) }}
         with:
           persist-credentials: false
       - uses: actions/checkout@v4
-        if: startsWith(github.ref, 'refs/tags/matlab-dynamics-atlas-native-parts-')
+        if: (startsWith(github.ref, 'refs/tags/matlab-dynamics-atlas-native-parts-') || startsWith(github.ref, 'refs/tags/matlab-dynamics-atlas-native-ncal-'))
         timeout-minutes: 4
         with:
           persist-credentials: false
@@ -28,7 +28,7 @@ jobs:
           sparse-checkout: |
             /scripts/ci/trace_solver.m
             /research/criticality_dynamics_atlas/fit_native_d2.m
-            /research/shared_timescales/results/parts.json
+            /research/${{ startsWith(github.ref, 'refs/tags/matlab-dynamics-atlas-native-ncal-') && 'nrem_calibration/results/ncal.json' || 'shared_timescales/results/parts.json' }}
       - uses: actions/checkout@v4
         with:
           repository: sam-sooter/prox_crit_toolkit
@@ -68,6 +68,7 @@ jobs:
             matlab-dynamics-atlas-native-transfer-*) input=research/synchrony_persistence/results/transfer.json ;;
             matlab-dynamics-atlas-native-recovery-*) input=research/synchrony_persistence/results/recovery.json ;;
             matlab-dynamics-atlas-native-parts-*) input=research/shared_timescales/results/parts.json ;;
+            matlab-dynamics-atlas-native-ncal-*) input=research/nrem_calibration/results/ncal.json ;;
           esac
           echo "ATLAS_NATIVE_INPUT=$input" >> "$GITHUB_ENV"
           sha=$(sha256sum "$input" | cut -d' ' -f1)
