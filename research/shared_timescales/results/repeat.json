@@ -1,0 +1,18 @@
+{
+  "first": "51757571348",
+  "second": "51758271645",
+  "comparisons": 756,
+  "max_difference": 6.307725453069679e-09,
+  "identical_rows": false,
+  "flag0": [
+    [
+      "split_CA1_e14_1m1_REM",
+      "fit",
+      0,
+      1,
+      1.031863483547113e-11
+    ]
+  ],
+  "over_1e_minus_6": 0,
+  "median_difference": 1.1646461572922817e-11
+}

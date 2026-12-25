@@ -1,0 +1,11 @@
+{
+  "research/shared_timescales/score.py": "2e65febf55527e6db83e31fb739b1a9184adbeaa64266a3adcb5282687a33c4e",
+  "research/shared_timescales/pairing.py": "9d9cf696143802ecae918153eeac131696c33835b81b058cc08d0f22370ef5f5",
+  "research/shared_timescales/results/components.json": "984da4562d70f342e180c1fbf4d1c397e1d0fc4bf8afe710474e3b050fa580e4",
+  "research/shared_timescales/results/parts.json": "ea8b098134a1206deffce98c5039f9d9cf7b60f077b79adf73e51f8dd49cdaaf",
+  "research/shared_timescales/results/parts_fits.csv": "5113038f1f5980272cded80505f8bf4bb18919bf643b815acc9e7f868285afba",
+  "research/off_memory/results/off.json": "8e86a37ec70c17493ed453139e9b26914f32ae3e51d844cd4317266921edfa13",
+  "research/off_memory/results/off_fits.csv": "d5f3784af674c5e785346c7ff113810d118d4b8450c91435cc3371e782ad5941",
+  "research/synchrony_persistence/results/recovery.json": "5717453b41de1751ecadc5264e6ec04f7b0a08b64fe3f6bd2c462ce44f8d8c52",
+  "research/synchrony_persistence/results/recovery_fits.csv": "c50f3d5f9865762fc2871f393e2274721070e3d1d4ed88b155c03c0b70b19e7a"
+}
