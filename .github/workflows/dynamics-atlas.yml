@@ -32,6 +32,7 @@ jobs:
             /research/sleep_drift/results/*.json
             /research/nrem_waves/results/waves.json
             /research/nrem_waves/results/held.json
+            /research/depth_gain/results/depth.json
             /research/spatial_length/results/space.json
             /research/slow_gain/results/gain.json
             /research/feedback_modes/results/modes.json
@@ -90,6 +91,7 @@ jobs:
             matlab-dynamics-atlas-native-pair-rateparts-*) input=research/rate_parts/results/components.json ;;
             matlab-dynamics-atlas-native-pair-triad-*) input=research/three_model/results/triad.json ;;
             matlab-dynamics-atlas-native-pair-modes-*) input=research/feedback_modes/results/modes.json ;;
+            matlab-dynamics-atlas-native-pair-depth-*) input=research/depth_gain/results/depth.json ;;
             matlab-dynamics-atlas-native-pair-space-*) input=research/spatial_length/results/space.json ;;
             matlab-dynamics-atlas-native-pair-gain-*) input=research/slow_gain/results/gain.json ;;
             matlab-dynamics-atlas-native-pair-waves-held-*) input=research/nrem_waves/results/held.json ;;
