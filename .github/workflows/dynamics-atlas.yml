@@ -70,6 +70,7 @@ jobs:
             matlab-dynamics-atlas-native-parts-*) input=research/shared_timescales/results/parts.json ;;
             matlab-dynamics-atlas-native-ncal-*) input=research/nrem_calibration/results/ncal.json ;;
             matlab-dynamics-atlas-native-pair-dg-dc-*) input=research/dg_ca3_rem/results/dc.json ;;
+            matlab-dynamics-atlas-native-pair-dg-four-*) input=research/dg_ca3_rem/results/four.json ;;
             matlab-dynamics-atlas-native-pair-dg-*) input=research/dg_ca3_rem/results/dg.json ;;
             matlab-dynamics-atlas-native-pair-repeat-*) input=research/paired_regions/results/repeat.json ;;
             matlab-dynamics-atlas-native-pair-*) input=research/paired_regions/results/pair.json ;;
