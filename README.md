@@ -153,6 +153,8 @@ Jercog 的两个作者条件都产生 UP/DOWN 交替，不能直接映射到 Wak
 
 [CA3 的状态差与 DG 的慢波动](research/feedback_modes/REPORT_zh.md) 分别调节局部反馈强度、持续时间和节律。五阶模型纠正了两组外部 CA3 的窗口效应方向，误差低于旧模型，仍高于训练鼠均值。新增同鼠记录和 5 秒窗口显示，NREM 下从 20 秒缩至 5 秒时，两区间的共同放电波动差仍被低估。
 
+[不同增益还是 DG 的额外慢过程？](research/slow_gain/REPORT_zh.md) 在 39 场同录、约 46.8 小时预留 NREM 上检验两种模型。不同增益的联合误差低约 2%，但跨区同步未稳定胜出。两种模型都改善了原来低估的 20→5 秒脑区差，并保留了两个外部 CA3 队列的 REM 窗口效应。
+
 ## Methodology | 估计方法与解释范围
 
 主要分析复用 [Sooter 等人的 PNAS 论文](https://doi.org/10.1073/pnas.2526984123) 对应的 [MATLAB 工具包](https://github.com/sam-sooter/prox_crit_toolkit)。
