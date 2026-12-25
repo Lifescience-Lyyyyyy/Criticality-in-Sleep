@@ -1,0 +1,184 @@
+[
+  {
+    "day": "first",
+    "animal": "YutaMouse39",
+    "m": 19,
+    "blocks": 18,
+    "asset": "4eb943cc-1c34-4ea2-be7e-f13f48cabf65",
+    "sha256": "a2db9ddbd10349976b8133c28702fae8df149ca39a82c6a4af35c02b2033ece4",
+    "units": [
+      27,
+      19
+    ],
+    "error": 0.0
+  },
+  {
+    "day": "first",
+    "animal": "YutaMouse41",
+    "m": 24,
+    "blocks": 30,
+    "asset": "d4a69a89-0841-4632-a3ee-149eb3dc12af",
+    "sha256": "bcfa7f6e1bc887dca2e94053c3153646babe49c1ad93ce8bbfd20009b7e0619e",
+    "units": [
+      58,
+      24
+    ],
+    "error": 0.0
+  },
+  {
+    "day": "first",
+    "animal": "YutaMouse42",
+    "m": 37,
+    "blocks": 14,
+    "asset": "0a38ae06-578b-4c5d-b8a3-e64d4256a794",
+    "sha256": "7bb4cc2a23642477495357cca501e631766f3db1b34af0418e060576d42d39b2",
+    "units": [
+      37,
+      41
+    ],
+    "error": 0.0
+  },
+  {
+    "day": "first",
+    "animal": "YutaMouse54",
+    "m": 37,
+    "blocks": 30,
+    "asset": "587ba99f-e634-40ca-a702-a6ab53f445ef",
+    "sha256": "e9ce1ffda5eae142476b237b0b20a12cd9d1471aeb0791837232207775739fe9",
+    "units": [
+      37,
+      47
+    ],
+    "error": 0.0
+  },
+  {
+    "day": "first",
+    "animal": "YutaMouse55",
+    "m": 16,
+    "blocks": 22,
+    "asset": "c3e2face-a123-4b02-8585-19a834fd4801",
+    "sha256": "d97a4a00eff2a3668cfad36d4431f693b665e48a9c08a19656d46013f57a9c4e",
+    "units": [
+      16,
+      16
+    ],
+    "error": 0.0
+  },
+  {
+    "day": "first",
+    "animal": "YutaMouse56",
+    "m": 20,
+    "blocks": 30,
+    "asset": "23da9f6d-7a04-4748-b051-a5f11bf404d9",
+    "sha256": "d9b7ed52a4d0960d15e34ee3926131baf6ce3782fd18cfd505caafdf712d4558",
+    "units": [
+      55,
+      20
+    ],
+    "error": 0.0
+  },
+  {
+    "day": "first",
+    "animal": "YutaMouse57",
+    "m": 33,
+    "blocks": 26,
+    "asset": "375cbd1f-9b14-4b9e-9f72-57a9d033bc7e",
+    "sha256": "e6ba8a77a6c627b1a3853a02ac8cd6b6292e9dac20f6a732093b0465b72d8ff9",
+    "units": [
+      50,
+      33
+    ],
+    "error": 0.0
+  },
+  {
+    "day": "repeat",
+    "animal": "YutaMouse39",
+    "m": 15,
+    "blocks": 30,
+    "asset": "8e607018-2a1d-4290-8bb2-4d9f127e2c62",
+    "sha256": "03f4714efd771a5db3d5cd1c2ab5a014be2c3bf618e8c995f9d550ef8180fa9e",
+    "units": [
+      26,
+      15
+    ],
+    "error": 0.0
+  },
+  {
+    "day": "repeat",
+    "animal": "YutaMouse41",
+    "m": 22,
+    "blocks": 22,
+    "asset": "2c9f51f6-de11-4029-88f6-d9b34b7b7692",
+    "sha256": "c67a46d105594588b043885a945fcd674efa8f43ad7c11f634c22a2a839cb8f0",
+    "units": [
+      22,
+      51
+    ],
+    "error": 0.0
+  },
+  {
+    "day": "repeat",
+    "animal": "YutaMouse42",
+    "m": 34,
+    "blocks": 30,
+    "asset": "636cf2d5-458c-492d-bca1-e647402ffa53",
+    "sha256": "dcb94d3894e7141ef21b960dc6e30d36afa844646008427ae55893eb993d0de7",
+    "units": [
+      41,
+      34
+    ],
+    "error": 0.0
+  },
+  {
+    "day": "repeat",
+    "animal": "YutaMouse54",
+    "m": 17,
+    "blocks": 22,
+    "asset": "4f204d27-4e78-4f89-8973-206e9d046fae",
+    "sha256": "f09288dc67d23fcdd44a2af308776b3ae4fbe4a81a0709c29b1c1c7fe8df657e",
+    "units": [
+      37,
+      17
+    ],
+    "error": 0.0
+  },
+  {
+    "day": "repeat",
+    "animal": "YutaMouse55",
+    "m": 15,
+    "blocks": 30,
+    "asset": "a7ad4317-43a3-4024-99b8-cbcfa8709f1c",
+    "sha256": "62fa97dc08f92ba5f1b2506e9a57795b8e7c68c618c9056e5e2050b37fa27cfa",
+    "units": [
+      15,
+      18
+    ],
+    "error": 0.0
+  },
+  {
+    "day": "repeat",
+    "animal": "YutaMouse56",
+    "m": 10,
+    "blocks": 14,
+    "asset": "0ea6263e-cb56-483c-8334-6ae5fffce467",
+    "sha256": "e4bdf4f4fe5a065e02cfeed423eaeb90e294d90ba1b3a1d135c9c0672c1156f6",
+    "units": [
+      64,
+      10
+    ],
+    "error": 0.0
+  },
+  {
+    "day": "repeat",
+    "animal": "YutaMouse57",
+    "m": 21,
+    "blocks": 14,
+    "asset": "37731998-3fd3-4e43-9c5b-88208833e3ed",
+    "sha256": "808489c75fb52216448d073bb5fcee3ae3a436a9b3154a3c3b02f90a5c9ade75",
+    "units": [
+      60,
+      21
+    ],
+    "error": 0.0
+  }
+]
