@@ -1,0 +1,5 @@
+pair,term,n,rms,p,holm
+DG-CA3,interaction,7,0.1117294,0.015625,0.0625
+hpc-ls,interaction,4,0.109495802,0.25,0.75
+DG-CA3,stable,7,0.01913181657,0.484375,0.96875
+hpc-ls,stable,4,0.04683327431,0.5,0.96875
