@@ -1,0 +1,107 @@
+[
+ {
+  "bad_n": [],
+  "bad_w": [],
+  "asset": "81f334e1-9fb0-4d34-9fd5-c5946b4d38f4",
+  "channel": 118,
+  "electrode": 118,
+  "nrem": 271,
+  "wake": 858,
+  "nrem_rel": 0.5851912422938744,
+  "wake_rel": 0.3934431340649766,
+  "digest": "d7dc649f05bd2fb4a6015346b0b73747714206c2b44733924bea36653ca2d044"
+ },
+ {
+  "bad_n": [],
+  "bad_w": [],
+  "asset": "81f334e1-9fb0-4d34-9fd5-c5946b4d38f4",
+  "channel": 102,
+  "electrode": 102,
+  "nrem": 271,
+  "wake": 858,
+  "nrem_rel": 0.468610289009471,
+  "wake_rel": 0.33300380422782916,
+  "digest": "459be7582589a7046cc59b04452afcdf21c64e0fe66e1e01b9083e5ba7c03a17"
+ },
+ {
+  "asset": "74f83dba-bee0-453f-a96e-fa5fc6cbb9fe",
+  "channel": 118,
+  "electrode": 118,
+  "nrem": 372,
+  "wake": 900,
+  "bad_n": [
+   366
+  ],
+  "bad_w": [
+   791
+  ],
+  "nrem_rel": 0.5973087268459504,
+  "wake_rel": 0.4137192401323,
+  "digest": "2c7193f4816a57380bbea3bf0953bb32c3be48f930e7aee4a6e1224481243824"
+ },
+ {
+  "asset": "74f83dba-bee0-453f-a96e-fa5fc6cbb9fe",
+  "channel": 102,
+  "electrode": 102,
+  "nrem": 372,
+  "wake": 901,
+  "bad_n": [
+   366
+  ],
+  "bad_w": [],
+  "nrem_rel": 0.49366513847697235,
+  "wake_rel": 0.3551877943925311,
+  "digest": "99550adebf21526743a6e52cc264091d6978327d2666c8cf554e5f3bce856639"
+ },
+ {
+  "bad_n": [],
+  "bad_w": [],
+  "asset": "f210584c-a426-41b7-aa46-4d2d6a689def",
+  "channel": 118,
+  "electrode": 118,
+  "nrem": 206,
+  "wake": 1350,
+  "nrem_rel": 0.587551853156466,
+  "wake_rel": 0.4208394208799328,
+  "digest": "40a052aaa445e0cc6b406f88da53c15c2cc3089b617d27da935611e58327b10a"
+ },
+ {
+  "bad_n": [],
+  "bad_w": [],
+  "asset": "f210584c-a426-41b7-aa46-4d2d6a689def",
+  "channel": 102,
+  "electrode": 102,
+  "nrem": 206,
+  "wake": 1350,
+  "nrem_rel": 0.5010183472705161,
+  "wake_rel": 0.365216962746195,
+  "digest": "3ee3e8c8fc1bf9eb10e8501f8f4effcd3d30b26c90676a94de4ce893c57df5a0"
+ },
+ {
+  "asset": "70edd2a2-d74c-4bbf-8903-8ffc63ad3f1d",
+  "channel": 118,
+  "electrode": 118,
+  "nrem": 201,
+  "wake": 1089,
+  "bad_n": [],
+  "bad_w": [
+   336,
+   464
+  ],
+  "nrem_rel": 0.5552185287477418,
+  "wake_rel": 0.41523165193948686,
+  "digest": "9fcee244b116a635b801dc89a29c835f94df653612bc8c66d54cf3e93fde916d"
+ },
+ {
+  "bad_n": [],
+  "bad_w": [],
+  "asset": "70edd2a2-d74c-4bbf-8903-8ffc63ad3f1d",
+  "channel": 102,
+  "electrode": 102,
+  "nrem": 201,
+  "wake": 1091,
+  "nrem_rel": 0.47784678875527137,
+  "wake_rel": 0.37395727480785085,
+  "digest": "2ee4c20264247f5165d7ddabde88782d0c8063d40f3a5cd89c76729f8d92d020"
+ }
+]
