@@ -149,6 +149,8 @@ Jercog 的两个作者条件都产生 UP/DOWN 交替，不能直接映射到 Wak
 
 [从放电预测回到临界距离](research/rate_parts/REPORT_zh.md) 对同录的 DG 与 CA3 重新拟合临界距离。五阶 NREM 下，20 秒缩至 2 秒时，DG 比 CA3 多增加 0.231 和 0.237 bits/s。只去除跨区同步变化后仍剩 0.196 和 0.204。四项分解中，同区不同单元慢速共同变化的平均贡献最大。7 只小鼠的四项检验经 Holm 校正均未达到 0.05，尚需独立动物验证。
 
+[三参数模型与独立动物验证](research/three_model/REPORT_zh.md) 分别调节全局输入、局部反馈和单元记忆。模型只重现了约四分之一的 NREM 窗口响应脑区差，未通过统一预测检验。独立的两个 CA3 队列中，缩短去均值窗口后，五阶临界距离在 REM 中比 NREM 增加更多（12/12 只，十阶为 11/12）。这些外部动物仅提供单区验证。
+
 ## Methodology | 估计方法与解释范围
 
 主要分析复用 [Sooter 等人的 PNAS 论文](https://doi.org/10.1073/pnas.2526984123) 对应的 [MATLAB 工具包](https://github.com/sam-sooter/prox_crit_toolkit)。
