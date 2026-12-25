@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 
 R = Path(__file__).resolve().parent/"results"
-for name in ["inputs","score_inputs"]:
+for name in ["inputs","score_inputs","held_inputs"]:
     for f,h in json.loads((R/(name+".json")).read_bytes()).items():
         assert sha256((R.parents[2]/f).read_bytes()).hexdigest()==h
 
@@ -39,3 +39,29 @@ summary = pd.read_csv(R/"summary.csv").set_index(keys).sort_index()
 assert (summary.n==7).all()
 assert np.allclose(summary.drop(columns="n"),s.groupby(keys).mean(numeric_only=True))
 print("Verified inputs, MATLAB fits, prior endpoints and animal-level decompositions.")
+
+receipt("held",392)
+t = pd.read_csv(R/"readout.csv")
+assert len(t)==224 and np.isfinite(t.r2).all()
+for row in t.itertuples():
+    train = t[(t.day=="first")&(t.source=="data")&(t.area==row.area)&(t.state==row.state)&
+              (t.model==row.model)&(t.animal!=row.animal)]
+    assert train.animal.nunique()==len(train)==6 and np.isclose(row.gain,train.xy.sum()/train.xx.sum())
+    assert np.isclose(row.r2,2*row.gain*row.xy-row.gain**2*row.xx)
+h = pd.read_csv(R/"held_animals.csv")
+assert len(h)==28 and not h.duplicated(["animal","day","order"]).any()
+for model in ("wave","step"):
+    assert np.allclose(h[model+"_extra"],h.data-h["data_"+model]-h.phase+h["phase_"+model])
+u = pd.read_csv(R/"held_summary.csv").set_index(["day","order"])
+assert np.allclose(u,h.groupby(["day","order"]).mean(numeric_only=True))
+print("Verified 224 disjoint rate readouts, leave-one-mouse-out gains and split-population scores.")
+
+past = pd.read_csv(R/"history.csv")
+assert len(past)==56 and not past.duplicated(["animal","day","area","state"]).any()
+assert np.allclose(past.older,past.history-past.recent)
+assert np.allclose(past.common,past.both-past.history)
+assert np.allclose(past.adaptive,past.step_past-past.history)
+assert np.allclose(past.adaptive_cond,past["all"]-past.both)
+future = pd.read_csv(R/"transfer.csv")
+assert len(future)==70 and np.allclose(future.paired_error,(future["first"]-future.target).abs())
+print("Verified history and cross-date comparisons.")
