@@ -2,8 +2,8 @@
 import json
 import numpy as np
 import pandas as pd
-from score import AREAS, KEYS
-from response import projection, matched, center, banks, weights, windows
+from score import AREAS, KEYS, populations
+from response import projection, matched, center, weights, windows
 
 
 def cross(y0,y1,x0,x1,w):
@@ -34,43 +34,28 @@ def score(row):
             extra = [windows(z[k]) for k in ("cortex","CA1")]
         else:
             fields = [-center(z["relative"]),center(z["absolute"])]
-    rng = np.random.default_rng(int(key[:8],16))
-    for subset in (["all"] if ext else ["all","off_shank","separate"]):
-        x = raw.copy()
-        pools = {}
-        if subset=="off_shank":
-            x = {a:x[a][:,:,np.array(row[a])!=row["shank"]] for a in AREAS}
-        if subset=="separate":
-            pools = {a:banks(np.array(row[a])) for a in AREAS}
-            k = min(len(g) for pair in pools.values() for g in pair)
-        else:
-            k = min(x[a].shape[2]//2 for a in AREAS)
-        if k<2:
-            continue
-        series = {a:windows(x[a]) for a in AREAS}
-        for a,b in (AREAS,AREAS[::-1]):
-            w = weights(x[a].shape[2],k,rng,pools.get(a))
-            base = dict(day=row["day"],animal=row["animal"],asset=key,subset=subset,area=a)
-            full,y0,y1 = series[a]
-            p = [q.mean(2,keepdims=True) for q in series[b]]
-            def ref(i,n):
-                refs = [q[i].mean(2) for q in extra] if ext else fields[:n]
-                return np.dstack(refs+[p[i]])
-            def result(name,val):
-                return dict(base,model=name,net=val)
-            yield result("original",cross(y0,y1,ref(0,1),ref(0,1),w))
-            yield result("segmented",cross(y0,y1,p[1],p[2],w))
-            yield result("joint",cross(y0,y1,ref(1,1),ref(2,1),w))
-            if not ext:
-                yield result("both",cross(y0,y1,ref(1,2),ref(2,2),w))
-                yield result("both_full",cross(full,full,ref(0,2),ref(0,2),w))
-            if subset=="all":
-                def one(name):
-                    q = x[name].reshape(len(x[name]),4,5,25,-1)
-                    return center(q.sum(3).astype(float))
-                y,h = one(a),one(b).mean(3,keepdims=True)
-                for d in range(1,5):
-                    yield result("gap"+str(d-1),cross(y[:,:,0],y[:,:,d],h[:,:,0],h[:,:,d],w))
+    for subset,x,series,a,b,_,w in populations(row,raw):
+        base = dict(day=row["day"],animal=row["animal"],asset=key,subset=subset,area=a)
+        full,y0,y1 = series[a]
+        p = [q.mean(2,keepdims=True) for q in series[b]]
+        def ref(i,n):
+            refs = [q[i].mean(2) for q in extra] if ext else fields[:n]
+            return np.dstack(refs+[p[i]])
+        def result(name,val):
+            return dict(base,model=name,net=val)
+        yield result("original",cross(y0,y1,ref(0,1),ref(0,1),w))
+        yield result("segmented",cross(y0,y1,p[1],p[2],w))
+        yield result("joint",cross(y0,y1,ref(1,1),ref(2,1),w))
+        if not ext:
+            yield result("both",cross(y0,y1,ref(1,2),ref(2,2),w))
+            yield result("both_full",cross(full,full,ref(0,2),ref(0,2),w))
+        if subset=="all":
+            def one(name):
+                q = x[name].reshape(len(x[name]),4,5,25,-1)
+                return center(q.sum(3).astype(float))
+            y,h = one(a),one(b).mean(3,keepdims=True)
+            for d in range(1,5):
+                yield result("gap"+str(d-1),cross(y[:,:,0],y[:,:,d],h[:,:,0],h[:,:,d],w))
 
 
 def gains():

@@ -47,3 +47,26 @@ for k,group in m.groupby(KEYS):
         loo = [group.drop(i).net.mean() for i in group.index]
         assert np.allclose([min(loo),max(loo)],[u.net_min,u.net_max])
 print("Verified input digests, eligible blocks, population matching, mouse means and omissions.")
+
+
+a = pd.read_csv(R/"aligned_sessions.csv")
+f = pd.read_csv(R/"fields_sessions.csv")
+def anchor(left,right,k,j):
+    d = left.merge(right,on=["asset","area","subset"],validate="1:1",suffixes=("_first","_last"))
+    assert len(d)==len(left)==len(right) and np.allclose(d[k],d[j],atol=1e-10)
+anchor(a[a.model=="original"],s[s.reference=="joint"],"net_first","gap_net")
+anchor(a[(a.model=="segmented")&(a.subset=="all")&(a.day!="unstaged")],
+       f.assign(subset="all"),"net","opposite")
+for x,keys,cols,path in [(a,["day","subset","area","animal","model"],["net"],"aligned_animals"),
+                         (f,["day","area","animal"],["opposite","relative","absolute","both"],"fields_animals")]:
+    all_days = pd.concat([x,x[x.day!="unstaged"].assign(day="combined")])
+    calc = all_days.groupby(keys)[cols].mean()
+    kept = pd.read_csv(R/(path+".csv")).set_index(keys)[cols].sort_index()
+    pd.testing.assert_frame_equal(calc,kept,check_exact=False,atol=1e-11)
+for row in pd.read_csv(R/"gains.csv").dropna(subset=["ratio"]).itertuples():
+    g = m[(m.day==row.day)&(m.subset==row.subset)&(m.reference==row.reference)]
+    v = g.pivot(index="animal",columns="area",values="scaled")
+    assert row.positive==(v.DG>v.CA3).sum()
+    ratios = [v.drop(i).DG.mean()/v.drop(i).CA3.mean() for i in v.index]
+    assert np.allclose([v.DG.mean()/v.CA3.mean(),min(ratios),max(ratios)],[row.ratio,row.lo,row.hi])
+print("Verified the two alignment anchors, per-animal sensitivity scores and gain ratios.")

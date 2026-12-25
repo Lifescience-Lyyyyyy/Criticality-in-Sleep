@@ -12,7 +12,7 @@
 
 本项目研究 Wake、NREM 和 REM 状态下，不同脑区的神经活动与临界态的距离如何变化，以及这些变化背后的动力学机制。以 Sooter 等人的信息论临界距离估计器为起点，从跨脑区实证研究出发，逐步开展方法推广、物理量分析和已有模型检验，最终探索能够解释经验结果的共同机制。
 
-[在线交互脑图谱](https://lifescience-lyyyyyy.github.io/Criticality-in-Sleep/) · [跨脑区研究汇总](reports/30_preliminary_research_summary.md) · [动力学图谱](research/criticality_dynamics_atlas/REPORT_zh.md) · [神经元级模型](research/neuron_rnn_criticality/REPORT_zh.md)
+[在线交互脑图谱](https://lifescience-lyyyyyy.github.io/Criticality-in-Sleep/) · [论文进度与主图安排](reports/32_manuscript_status.md) · [跨脑区研究汇总](reports/30_preliminary_research_summary.md) · [动力学图谱](research/criticality_dynamics_atlas/REPORT_zh.md) · [神经元级模型](research/neuron_rnn_criticality/REPORT_zh.md)
 
 ## Research Framework | 研究框架
 
@@ -33,7 +33,7 @@ flowchart TD
 | II. Method extension | 能否将临界距离估计推广至不同类型的神经信号？ | 已分离非高斯创新、慢输入及历史长度的影响，跨模态推广仍待检验 |
 | III. Physical variables | 临界距离与时间尺度、波动和群体动力学等物理量有什么关系？ | Empirical Atlas 第一轮已完成 |
 | IV. Published models | 已发表的神经动力学模型能否自然产生观察到的临界距离变化？ | Jercog 与 Bugnon 的基础复现及临界距离分析已完成 |
-| V. Unifying mechanistic model | 能否通过共同的动力学机制解释上述经验结果？ | NREM 的 DG–CA3 窗口响应差在两个日期均为正，同区慢速共同变化是当前最值得复核的成分 |
+| V. Unifying mechanistic model | 能否通过共同的动力学机制解释上述经验结果？ | DG 与 CA3 的窗口响应差可以跨日期复现，慢波响应与剩余群体波动已分开检验，生理来源待验证 |
 
 各模块围绕同一个研究问题展开。统一机制模型是待检验的研究目标，而不是预设结论。
 
@@ -154,6 +154,8 @@ Jercog 的两个作者条件都产生 UP/DOWN 交替，不能直接映射到 Wak
 [CA3 的状态差与 DG 的慢波动](research/feedback_modes/REPORT_zh.md) 分别调节局部反馈强度、持续时间和节律。五阶模型纠正了两组外部 CA3 的窗口效应方向，误差低于旧模型，仍高于训练鼠均值。新增同鼠记录和 5 秒窗口显示，NREM 下从 20 秒缩至 5 秒时，两区间的共同放电波动差仍被低估。
 
 [不同增益还是 DG 的额外慢过程？](research/slow_gain/REPORT_zh.md) 在 39 场同录、约 46.8 小时预留 NREM 上检验两种模型。不同增益的联合误差低约 2%，但跨区同步未稳定胜出。两种模型都改善了原来低估的 20→5 秒脑区差，并保留了两个外部 CA3 队列的 REM 窗口效应。
+
+[实测慢波参照与跨神经元群体验证](research/slow_reference/REPORT_zh.md) 在 7 只小鼠的 38 场 NREM 中，DG 对门区相对慢波功率的归一化响应约为 CA3 的 2.25 倍，但两区留出解释率均低于 4%。控制参照与 CA3 后，分开的 DG 神经元群在同一 5 秒窗内仍有一致波动。跨秒持续性对时间对齐敏感，来源仍未确定。
 
 ## Methodology | 估计方法与解释范围
 

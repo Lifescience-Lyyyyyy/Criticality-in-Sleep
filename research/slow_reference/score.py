@@ -10,16 +10,9 @@ METRICS = "hz scaled r2 wrong_r2 r null net gap gap_null gap_net".split()
 KEYS = ["day","subset","reference","area"]
 
 
-def measure(row):
+def populations(row,raw):
     key = row["asset"]
     ext = row["day"]=="unstaged"
-    with np.load(key+".npz") as z:
-        raw = {a:z[a] for a in AREAS}
-        if ext:
-            ref = {"cortex":windows(z["cortex"])[0].mean(2)}
-            other = windows(z["CA1"])[0].mean(2)
-        else:
-            ref = {"relative":-center(z["relative"]),"absolute":center(z["absolute"])}
     rng = np.random.default_rng(int(key[:8],16))
     for subset in (["all"] if ext else ["all","off_shank","separate"]):
         x = raw.copy()
@@ -35,22 +28,36 @@ def measure(row):
             continue
         series = {a:windows(x[a]) for a in AREAS}
         for a,b in (AREAS,AREAS[::-1]):
-            ys = series[a]
             w = weights(x[a].shape[2],k,rng,pools.get(a))
-            v = private(x[a])
-            primary = next(iter(ref))
-            controls = {name:t[:,:,None] for name,t in ref.items()}
-            if ext:
-                controls["cortex_CA1"] = np.stack([ref[primary],other],axis=2)
-            base = controls["cortex_CA1"] if ext else controls[primary]
-            controls["joint"] = np.dstack([base,series[b][0].mean(2)])
-            controls["opposite"] = series[b][0].mean(2,keepdims=True)
-            for name,design in dict(raw=None,**controls).items():
-                result = correlations(ys,design,w)
-                if design is not None:
-                    result.update(gain(ys[0],design,v))
-                yield dict(asset=key,animal=row["animal"],day=row["day"],area=a,subset=subset,
-                           units=x[a].shape[2],per_group=k,reference=name,**result)
+            yield subset,x,series,a,b,k,w
+
+
+def measure(row):
+    key = row["asset"]
+    ext = row["day"]=="unstaged"
+    with np.load(key+".npz") as z:
+        raw = {a:z[a] for a in AREAS}
+        if ext:
+            ref = {"cortex":windows(z["cortex"])[0].mean(2)}
+            other = windows(z["CA1"])[0].mean(2)
+        else:
+            ref = {"relative":-center(z["relative"]),"absolute":center(z["absolute"])}
+    for subset,x,series,a,b,k,w in populations(row,raw):
+        ys = series[a]
+        v = private(x[a])
+        primary = next(iter(ref))
+        controls = {name:t[:,:,None] for name,t in ref.items()}
+        if ext:
+            controls["cortex_CA1"] = np.stack([ref[primary],other],axis=2)
+        base = controls["cortex_CA1"] if ext else controls[primary]
+        controls["joint"] = np.dstack([base,series[b][0].mean(2)])
+        controls["opposite"] = series[b][0].mean(2,keepdims=True)
+        for name,design in dict(raw=None,**controls).items():
+            result = correlations(ys,design,w)
+            if design is not None:
+                result.update(gain(ys[0],design,v))
+            yield dict(asset=key,animal=row["animal"],day=row["day"],area=a,subset=subset,
+                       units=x[a].shape[2],per_group=k,reference=name,**result)
 
 
 def describe(x):
