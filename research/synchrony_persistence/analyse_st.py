@@ -1,6 +1,5 @@
 """Check pinned MATLAB results and tabulate paired factorial effects and transfer."""
 import csv
-from collections import defaultdict
 from itertools import product
 import json
 from pathlib import Path
@@ -67,14 +66,21 @@ def factorial(archive):
     table("grid.csv",cells,R)
     table("effects.csv",effects,R)
 
-def transfer(archive):
-    rows,values=fits("transfer",archive)
+def transfer(batch,archive):
+    rows,values=fits("transfer",archive if batch=="transfer" else None)
+    family=MODELS
+    if batch=="recovery":
+        more,extra=fits(batch,archive)
+        rows.extend(more)
+        values.update(extra)
+        family+=("baseline4","feedback")
     with (O/"off_fits.csv").open() as f:
         old={(r["id"],int(r["order"])):float(r["d2"]) for r in csv.DictReader(f) if r["d2"]}
     actual={(r["region"],r["subject"],r["magnitude"]):r for r in rows if r["mode"]=="joint"}
     subjects={g:sorted(s for a,s,t in actual if a==g and t=="Wake") for g in REGIONS}
     models={(r["model"],r["region"],r["subject"],r["magnitude"],r["kernel"]):r
             for r in rows if r["mode"] in ("loo","external","swap")}
+    shifted={r["original"]:r for r in rows if r["mode"]=="separate"}
     alignment,rot_summary=[],[]
     for g,p,t in product(REGIONS,ORDERS,STATES):
         group=[]
@@ -83,17 +89,28 @@ def transfer(archive):
             uid=x["original"]
             joint=values["joint_"+uid,p]
             separate=values["separate_"+uid,p]
-            group.append(dict(region=g,order=p,state=t,subject=sub,share=x["share"],fano=x["fano"],
+            # Recover the normalized cross-unit covariance from the two shift controls.
+            share=x["share"]
+            assert share>0
+            scale=x["bins"]/(x["bins"]-1)
+            rest=scale*shifted[uid]["gamma"][4]
+            cross=(scale*x["gamma"][4]-(1-share)*rest)/share
+            group.append(dict(region=g,order=p,state=t,subject=sub,share=share,fano=x["fano"],
+                              cross200=cross,rest200=rest,
                               observed=old[uid,p],joint=joint,separate=separate,
                               delta=separate-joint,boundary=joint-old[uid,p]))
         alignment.extend(group)
+        gap=stats([r["cross200"]-r["rest200"] for r in group])
         rot_summary.append(dict(region=g,order=p,state=t,share=np.mean([r["share"] for r in group]),
+                           cross200=np.mean([r["cross200"] for r in group]),
+                           rest200=np.mean([r["rest200"] for r in group]),
+                           gap200=gap["mean"],gap_low=gap["low"],gap_high=gap["high"],
                            **stats([r["delta"] for r in group])))
     table("alignment.csv",alignment,R)
     table("alignment_summary.csv",rot_summary,R)
     print("Max circular boundary effect",max(abs(x["boundary"]) for x in alignment))
     predictions,scores,contrasts=[],[],[]
-    for g,p,method,mode in product(REGIONS,ORDERS,MODELS,("loo","external")):
+    for g,p,method,mode in product(REGIONS,ORDERS,family,("loo","external")):
         meta=dict(region=g,order=p,model=method,mode=mode)
         group={}
         for sub in subjects[g]:
@@ -114,6 +131,8 @@ def transfer(archive):
             mae=np.mean([abs(x["predicted"]-x["observed"]) for x in group.values()]),
             state_mae=np.mean([abs(x["state_mean"]-x["observed"]) for x in group.values()]),
             blind_mae=np.mean([abs(x["blind"]-x["observed"]) for x in group.values()]),
+            rho200_mae=np.mean([abs(np.mean([group[i,t]["rho200_pred"]-group[i,t]["rho200_obs"]
+                                         for i in subjects[g]])) for t in STATES]),
             rho200_max_bias=max(abs(np.mean([group[i,t]["rho200_pred"]-group[i,t]["rho200_obs"]
                                               for i in subjects[g]])) for t in STATES)))
         for a,b in PAIRS:
@@ -143,7 +162,10 @@ def transfer(archive):
 if __name__=="__main__":
     import argparse
     cli=argparse.ArgumentParser()
-    cli.add_argument("batch",choices=["factor","transfer"])
+    cli.add_argument("batch",choices=["factor","transfer","recovery"])
     cli.add_argument("artifact",nargs="?")
     args=cli.parse_args()
-    (factorial if args.batch=="factor" else transfer)(args.artifact)
+    if args.batch=="factor":
+        factorial(args.artifact)
+    else:
+        transfer(args.batch,args.artifact)

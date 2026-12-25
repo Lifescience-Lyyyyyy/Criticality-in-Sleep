@@ -8,6 +8,7 @@ import numpy as np
 root=Path(__file__).resolve().parents[1]
 sys.path[:0]=[str(root/name) for name in ("criticality_dynamics_atlas","method_extension","off_memory")]
 from transfer import rotation_cov, fit_shape, LAGS
+from recovery import feedback, estimate
 
 
 def check():
@@ -29,6 +30,9 @@ def check():
     for mode,curve in [("single",.8**LAGS),("mixture",.4*np.exp(-LAGS)+.6*np.exp(-LAGS/30))]:
         pred,_=fit_shape(.65,.65*curve[:2],mode)
         np.testing.assert_allclose(pred,curve,atol=1e-5)
+    curve=.7*feedback((.4,.6,-.5))
+    pred,_=estimate(np.r_[.7,curve[:4]],"feedback")
+    np.testing.assert_allclose(pred,curve,atol=1e-6)
     print("Exact rotation and model checks passed")
 
 

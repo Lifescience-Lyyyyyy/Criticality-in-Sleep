@@ -1,6 +1,5 @@
 """Publication figures generated from the audited numeric tables."""
 import csv
-from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
@@ -8,7 +7,7 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
 import numpy as np
 
-from analyse_st import HERE,R,B,T,STATES,REGIONS,MODELS
+from analyse_st import HERE,R,B,T,STATES,REGIONS
 
 
 def read(name):
@@ -73,11 +72,11 @@ def validation():
     fig,axes=plt.subplots(2,3,figsize=(12.5,7.6),sharey="row")
     fig.subplots_adjust(top=.78,left=.085,right=.975,bottom=.095,hspace=.33,wspace=.18)
     fig.text(.065,.94,"Can the same dynamics account for three states?",size=17,weight="bold")
-    fig.text(.065,.89,"Group means   /   AR(5), 40 ms.   Each prediction excludes one entire session or animal, or all records of the target region.",size=10)
+    fig.text(.065,.89,"AR(5) means.   Models trained on 40–160 ms.   Each prediction excludes a session or animal, or the entire target region.",size=10)
     labels=[("single","loo","observed","Recorded",INK,"o-"),
-            ("single","loo","predicted","Single decay",RUST,"^-"),
-            ("mixture","loo","predicted","Two components",SEA,"s-"),
-            ("mixture","external","predicted","Two components, region held out",BLUE,"s--")]
+            ("baseline4","loo","predicted","Two decays",RUST,"^-"),
+            ("feedback","loo","predicted","Delayed feedback",SEA,"s-"),
+            ("feedback","external","predicted","Delayed feedback, region held out",BLUE,"s--")]
     for j,g in enumerate(REGIONS):
         for i in range(2):
             ax=axes[i,j]
