@@ -81,3 +81,22 @@ synth=table("synthetic").set_index("case")
 for k in names:
     assert synth.loc[k].idxmax()==k
 print("Verified 896 covariance masks and independently reassembled all four contributions from fits.")
+
+rc=json.load(open(R/"peercheck_receipt.json"))
+assert rc["input_sha256"]==sha256((R/"peercheck.json").read_bytes()).hexdigest()
+assert rc["valid"]==rc["fits"]==448 and table("peercheck_fits").valid.all()
+for path,h in json.load(open(R/"recheck_inputs.json")).items():
+    assert sha256((R.parents[2]/path).read_bytes()).hexdigest()==h
+k=["day","order","animal"]
+half=table("peer_animals").set_index(k)
+end=table("peer_endpoints").set_index(k+["area"])
+q=end.xs("DG",level="area")-end.xs("CA3",level="area")
+for label in ("base","other","joint","matched","equal","local","wrong"):
+    assert np.allclose(q.data2-q[label],half.loc[q.index,label])
+assert len(half)==28 and np.allclose(half.peer_after_other,half.other-half.joint)
+assert np.allclose(half.other_after_peer,half.local-half.joint)
+assert np.allclose(half.peer_matched,half.matched-half.equal)
+old=pd.read_csv(R.parents[1]/"nrem_waves/results/held_animals.csv").set_index(k)
+assert np.allclose(half.base,old.loc[half.index,"data"])
+assert np.allclose(half.groupby(level=[0,1]).mean(),table("peer_summary").set_index(["day","order"]).sort_index())
+print("Verified disjoint-unit endpoint replay and both conditional directions.")
