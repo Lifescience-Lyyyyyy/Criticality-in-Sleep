@@ -1,0 +1,132 @@
+{
+ "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11968106.1/elife-100196-data1.xlsx",
+ "sha256": "4fbe5cdffafe74a12a389634913c0b212ca4a4205fda8a2b5b280f1b42caca99",
+ "tabs": {
+  "Figure1": {
+   "shape": [
+    37,
+    13
+   ],
+   "head": [
+    [
+     "Figure 1C",
+     "Figure 1D"
+    ],
+    [
+     "Calcium activity of GCs",
+     "calcium oscillation"
+    ],
+    [
+     "Wake",
+     "NREM",
+     "REM",
+     "cycle/min"
+    ]
+   ]
+  },
+  "Figure2": {
+   "shape": [
+    15,
+    13
+   ],
+   "head": [
+    [
+     "Figure 2C",
+     "Figure 2D"
+    ],
+    [
+     "Calcium activity of MCs",
+     "calcium oscillation"
+    ],
+    [
+     "Wake",
+     "NREM",
+     "REM",
+     "cycle/min"
+    ]
+   ]
+  },
+  "Figure3": {
+   "shape": [
+    378,
+    21
+   ],
+   "head": [
+    [
+     "Figure 3D"
+    ],
+    [
+     "calcium activity of GCs (DF/F %)"
+    ],
+    [
+     "Motion",
+     "Quiet",
+     "NREM",
+     "MA"
+    ]
+   ]
+  },
+  "Figure4": {
+   "shape": [
+    33,
+    11
+   ],
+   "head": [
+    [
+     "Figure4C"
+    ],
+    [
+     "Wake",
+     "NREM",
+     "REM",
+     "MA"
+    ],
+    []
+   ]
+  },
+  "Figure5": {
+   "shape": [
+    19,
+    9
+   ],
+   "head": [
+    [
+     "Figure 5D",
+     "Figure 5 - figure supplements 1C"
+    ],
+    [
+     "DG-DRN correlation",
+     "Calcium activity (Z)"
+    ],
+    [
+     "Wake",
+     "NREM",
+     "REM",
+     "Wake",
+     "NREM"
+    ]
+   ]
+  },
+  "Figure6": {
+   "shape": [
+    46,
+    24
+   ],
+   "head": [
+    [
+     "Figure 6D"
+    ],
+    [
+     "Oscillation power",
+     "Oscillation amp"
+    ],
+    [
+     "WT",
+     "Htr1a",
+     "WT",
+     "Htr1a"
+    ]
+   ]
+  }
+ }
+}

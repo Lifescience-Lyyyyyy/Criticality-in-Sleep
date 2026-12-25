@@ -1,0 +1,8574 @@
+{
+ "nwb": {
+  "000638": 33,
+  "000165": 572,
+  "000233": 345,
+  "000718": 12,
+  "000065": 1,
+  "000061": 40,
+  "001704": 0,
+  "001771": 6,
+  "000451": 0,
+  "000987": 14,
+  "000696": 8,
+  "000218": 98,
+  "000044": 8,
+  "000059": 51,
+  "000552": 115,
+  "000213": 67,
+  "001695": 22,
+  "002096": 77,
+  "000003": 101
+ },
+ "rows": [
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "beaae98d-1c19-496a-a68e-78971df2286d",
+   "path": "sub-TS110-3/sub-TS110-3_ses-TS110-3_behavior+ecephys.nwb",
+   "sha": "477bf60cfce5995996b431cc196af83c74d4cd943cc859e9fabfb554d2afbade",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank7"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "Hil": 28,
+    "GC": 11,
+    "Mol": 25,
+    "LM": 25,
+    "Rad": 35,
+    "Pyr": 27,
+    "Or": 30,
+    "N/A": 272,
+    "CA3sr": 8,
+    "MEC1": 2,
+    "MEC2": 43,
+    "MEC3": 6
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "13d4e02f-fe82-43b1-ac06-52018f12651b",
+   "path": "sub-TS111-1/sub-TS111-1_ses-TS111-1_behavior+ecephys.nwb",
+   "sha": "500f7192ba20e6f87e591d25863b3bae183f89df3abfaf95dcd1d86556b76625",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank6"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "Mol": 30,
+    "LM": 25,
+    "Rad": 48,
+    "Pyr": 37,
+    "Or": 41,
+    "N/A": 154,
+    "LB": 9,
+    "Hil": 16,
+    "GC": 13,
+    "CA3sp": 6,
+    "CA3sr": 3,
+    "MEC2": 54,
+    "MEC3": 36,
+    "LEC3": 40
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "844e28a7-7915-4629-bc92-69d2c0943a82",
+   "path": "sub-TS111-2/sub-TS111-2_ses-TS111-2_behavior+ecephys.nwb",
+   "sha": "c406e6de1894c59e4d58e20c5330de81c41558ba42e0894c9cc32a6763c790a4",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "BehavioralEpochs",
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank6"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "N/A": 204,
+    "LM": 24,
+    "Rad": 45,
+    "Or": 33,
+    "LB": 10,
+    "Hil": 20,
+    "GC": 17,
+    "Mol": 25,
+    "Pyr": 25,
+    "CA3so": 3,
+    "CA3sp": 10,
+    "MEC1": 34,
+    "MEC2": 32,
+    "LEC2": 22,
+    "LEC3": 8
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "38a938ad-c892-482c-85de-a95699a3b524",
+   "path": "sub-TS112-0/sub-TS112-0_ses-TS112-0_behavior+ecephys.nwb",
+   "sha": "77514dcde5bb0d5e59c877aa3a1956a00c39ab02fc5fd3ebc1c53d485bc91b23",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "BehavioralEpochs",
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank5"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "LB": 14,
+    "Hil": 26,
+    "GC": 22,
+    "Mol": 27,
+    "LM": 18,
+    "Rad": 33,
+    "Pyr": 32,
+    "N/A": 185,
+    "CA3sp": 14,
+    "CA3sr": 21,
+    "Or": 20,
+    "MEC1": 5,
+    "MEC2": 33,
+    "MEC3": 56,
+    "LEC3": 6
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "013ee2b0-6f9f-4ed6-a188-5b0a92c0dae1",
+   "path": "sub-TS112-1/sub-TS112-1_ses-TS112-1_behavior+ecephys.nwb",
+   "sha": "c6444ef2345ccd46779f7513f9f41959374f09c7ea6ddbfe01bed29bb5ad54d9",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "BehavioralEpochs",
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "N/A": 60,
+    "LB": 11,
+    "Hil": 36,
+    "GC": 20,
+    "Mol": 23,
+    "LM": 36,
+    "Rad": 49,
+    "Pyr": 32,
+    "Or": 30,
+    "CA3sr": 7,
+    "LEC1": 32,
+    "LEC2": 73,
+    "LEC3": 103
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "e94d2568-743f-4f5e-86ab-a4e108ac3e44",
+   "path": "sub-TS113-1/sub-TS113-1_ses-TS113-1_behavior+ecephys.nwb",
+   "sha": "b5c1a5281b2b63fc1c6113aa2b8284407465a474cfb368c09a1af6724d28f846",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "BehavioralEpochs",
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank6"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "LB": 10,
+    "Hil": 35,
+    "GC": 18,
+    "Mol": 27,
+    "LM": 28,
+    "Rad": 33,
+    "Pyr": 40,
+    "Or": 40,
+    "N/A": 102,
+    "CA3sr": 7,
+    "MEC1": 35,
+    "MEC2": 50,
+    "MEC3": 36,
+    "LEC2": 26,
+    "LEC3": 25
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "8e383afe-73c3-4f3f-9ff2-172aeda2fdd4",
+   "path": "sub-TS113-2/sub-TS113-2_ses-TS113-2_behavior+ecephys.nwb",
+   "sha": "0a70b0ae015eb0a785518ddeeec648860676b49c13260adfb26e4f2321134edd",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "BehavioralEpochs",
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank5"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "N/A": 270,
+    "LB": 16,
+    "Hil": 29,
+    "GC": 16,
+    "Mol": 25,
+    "LM": 14,
+    "Rad": 16,
+    "Pyr": 17,
+    "Or": 18,
+    "CA3sp": 6,
+    "CA3sr": 8,
+    "MEC1": 11,
+    "LEC1": 36,
+    "LEC2": 30
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "eb207bd4-5858-4c89-9b54-8f91b2eb9e72",
+   "path": "sub-TS114-0/sub-TS114-0_ses-TS114-0_behavior+ecephys.nwb",
+   "sha": "c6ae8a4558b751129734b864607dc898e1cccb6c07e14a08006955b46bce874e",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank4",
+    "shank7"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "LB": 20,
+    "Hil": 29,
+    "GC": 23,
+    "Mol": 30,
+    "LM": 27,
+    "Rad": 48,
+    "Pyr": 35,
+    "Or": 18,
+    "N/A": 214,
+    "CA3sp": 8,
+    "CA3sr": 8,
+    "MEC1": 28,
+    "MEC2": 24
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "9ceeaf0c-ef94-4f3f-8f8d-70859daf6b19",
+   "path": "sub-TS114-1/sub-TS114-1_ses-TS114-1_behavior+ecephys.nwb",
+   "sha": "a0ebe4ac69aba70f74ed9e3acd406aa4441ca9a2452294232bbbc58af0f84922",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "BehavioralEpochs",
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank6"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "LB": 13,
+    "Hil": 20,
+    "GC": 14,
+    "Mol": 25,
+    "LM": 21,
+    "Rad": 41,
+    "Pyr": 36,
+    "Or": 22,
+    "N/A": 120,
+    "CA3so": 3,
+    "CA3sp": 12,
+    "CA3sr": 21,
+    "MEC1": 35,
+    "MEC2": 55,
+    "MEC3": 34,
+    "LEC2": 7,
+    "LEC3": 33
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "fbf7c2eb-8fda-4e81-ba3f-c199ba271c98",
+   "path": "sub-TS114-2/sub-TS114-2_ses-TS114-2_behavior+ecephys.nwb",
+   "sha": "022276692fbf43558532c255b008fd4eb122f8bb5a8796925ee44fb7c06e6b0c",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank5"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "N/A": 180,
+    "LB": 10,
+    "Hil": 21,
+    "GC": 20,
+    "Mol": 17,
+    "LM": 23,
+    "Rad": 16,
+    "Pyr": 25,
+    "Or": 16,
+    "CA3sp": 13,
+    "CA3sr": 4,
+    "MEC1": 17,
+    "MEC2": 22,
+    "LEC1": 45,
+    "LEC2": 83
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "cbbd3125-abcb-407e-ab76-e75a915e0301",
+   "path": "sub-TS114-3/sub-TS114-3_ses-TS114-3_behavior+ecephys.nwb",
+   "sha": "d49f4c1f9bf82b4e9c4fa587137b7726d5b95408cf16e7883056444dae5d23c0",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank4",
+    "shank6"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "N/A": 127,
+    "LB": 19,
+    "Hil": 41,
+    "GC": 17,
+    "Mol": 35,
+    "LM": 32,
+    "Rad": 27,
+    "Pyr": 36,
+    "Or": 26,
+    "CA3sp": 8,
+    "CA3sr": 4,
+    "MEC1": 26,
+    "MEC2": 39,
+    "MEC3": 25,
+    "LEC2": 28,
+    "LEC3": 22
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "7fdf54ac-80a8-43b5-9f0c-c3de523994a3",
+   "path": "sub-TS115-1/sub-TS115-1_ses-TS115-1_behavior+ecephys.nwb",
+   "sha": "5da20565083e7e0dc2272d1779d20cd5c42655b44cc17c49a5e4f3b464826252",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank4",
+    "shank5"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "LB": 8,
+    "Hil": 27,
+    "GC": 15,
+    "Mol": 11,
+    "LM": 16,
+    "Rad": 15,
+    "Pyr": 17,
+    "Or": 18,
+    "N/A": 202,
+    "CA3sp": 7,
+    "CA3sr": 11,
+    "MEC1": 27,
+    "MEC2": 53,
+    "MEC3": 25,
+    "LEC1": 25,
+    "LEC2": 20,
+    "LEC3": 15
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "8ed9fc47-fab0-4ad5-916f-58f823feb675",
+   "path": "sub-TS115-2/sub-TS115-2_ses-TS115-2_behavior+ecephys.nwb",
+   "sha": "382828718e2b129cdc89554a639f2db4fdede1250327c588b3407a391091fc3c",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank5"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "Hil": 39,
+    "GC": 21,
+    "Mol": 28,
+    "LM": 27,
+    "Rad": 45,
+    "Pyr": 34,
+    "Or": 40,
+    "LB": 2,
+    "CA3sp": 3,
+    "CA3sr": 3,
+    "N/A": 82,
+    "MEC1": 20,
+    "MEC2": 18,
+    "MEC3": 15,
+    "LEC2": 20,
+    "LEC3": 115
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "d0f00ffa-c65d-4cba-8bde-50433211a247",
+   "path": "sub-TS116-0/sub-TS116-0_ses-TS116-0_behavior+ecephys.nwb",
+   "sha": "4299bcbedc8a480fa5898061bb0e2757a4df20a9aad6aefd2c5f83836c249f2b",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "BehavioralEpochs",
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank6"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "Mol": 43,
+    "LM": 20,
+    "Rad": 37,
+    "Pyr": 33,
+    "Or": 33,
+    "N/A": 131,
+    "LB": 13,
+    "Hil": 20,
+    "GC": 17,
+    "CA3sr": 11,
+    "MEC1": 49,
+    "MEC2": 37,
+    "LEC1": 35,
+    "LEC2": 33
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "6df660de-4839-413e-9d19-b843edaa27ea",
+   "path": "sub-TS116-1/sub-TS116-1_ses-TS116-1_behavior+ecephys.nwb",
+   "sha": "4eddd0533068a93a56be67ea92801fa2b2d457da8b5e855c0c30f7003746432a",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank5"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "N/A": 147,
+    "LB": 21,
+    "Hil": 28,
+    "GC": 18,
+    "Or": 35,
+    "Mol": 29,
+    "LM": 15,
+    "Rad": 21,
+    "Pyr": 22,
+    "CA3sp": 5,
+    "CA3sr": 6,
+    "MEC1": 35,
+    "MEC2": 65,
+    "LEC1": 4,
+    "LEC2": 41,
+    "LEC3": 20
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "a174a872-fde9-4e7f-8112-160cb63c4cc8",
+   "path": "sub-TS116-2/sub-TS116-2_ses-TS116-2_behavior+ecephys.nwb",
+   "sha": "98ea4f55ed46d353044a51d292b9011edd3461116a398cc2db2fd0e935e65482",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank6"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "Mol": 38,
+    "LM": 23,
+    "Rad": 50,
+    "Pyr": 37,
+    "Or": 48,
+    "N/A": 100,
+    "LB": 8,
+    "Hil": 20,
+    "GC": 11,
+    "CA3sp": 3,
+    "CA3sr": 4,
+    "MEC2": 45,
+    "MEC3": 30,
+    "MEC1": 15,
+    "LEC2": 11,
+    "LEC3": 69
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "e7635a9b-cb75-4c6b-a1f1-e6664073304d",
+   "path": "sub-TS116-3/sub-TS116-3_ses-TS116-3_behavior+ecephys.nwb",
+   "sha": "009f34b54b2efd1a43ce7e46a65a3416507fe1d0d27c99e7ae7712539edb78ad",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank5"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "LB": 8,
+    "Hil": 17,
+    "GC": 14,
+    "Mol": 18,
+    "LM": 24,
+    "Rad": 43,
+    "Pyr": 34,
+    "Or": 44,
+    "N/A": 115,
+    "CA3sp": 8,
+    "CA3sr": 2,
+    "MEC1": 20,
+    "MEC2": 44,
+    "MEC3": 38,
+    "LEC2": 25,
+    "LEC3": 58
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "723458a0-dac8-43c4-942b-33770c511510",
+   "path": "sub-TS117-0/sub-TS117-0_ses-TS117-0_behavior+ecephys.nwb",
+   "sha": "435d5b5c429ae601ac63fd6169cbc9b897f1d92534fdc4d3ffcfbac4827b8be7",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank6"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "GC": 32,
+    "Mol": 49,
+    "LM": 8,
+    "Rad": 14,
+    "Pyr": 23,
+    "Or": 25,
+    "N/A": 149,
+    "LB": 16,
+    "Hil": 46,
+    "MEC1": 30,
+    "MEC2": 34,
+    "MEC3": 36,
+    "LEC1": 10,
+    "LEC2": 18,
+    "LEC3": 22
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "1b269d35-d4b9-411f-a73b-d0456be7112e",
+   "path": "sub-TS117-1/sub-TS117-1_ses-TS117-1_behavior+ecephys.nwb",
+   "sha": "f91e7e4130c0075e9677aaaf62d38997bf6fb56c51e1f05afa9730cc213f838a",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank7"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "N/A": 146,
+    "LB": 10,
+    "Hil": 33,
+    "GC": 14,
+    "Mol": 31,
+    "LM": 25,
+    "Rad": 46,
+    "Pyr": 32,
+    "Or": 37,
+    "CA3sr": 8,
+    "MEC1": 54,
+    "MEC2": 26,
+    "LEC1": 25,
+    "LEC2": 25
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "0c1f0bfc-a08e-4f31-9c57-d6483389a757",
+   "path": "sub-TS118-0/sub-TS118-0_ses-TS118-0_behavior+ecephys.nwb",
+   "sha": "8795ee6f02b0332678e743d8457845a8b3d194fb3c2110ca007eb9709e9a976e",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank5"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "N/A": 146,
+    "LM": 26,
+    "Rad": 44,
+    "Pyr": 36,
+    "Or": 37,
+    "LB": 8,
+    "Hil": 20,
+    "GC": 13,
+    "Mol": 23,
+    "CA3sp": 4,
+    "CA3sr": 4,
+    "MEC1": 42,
+    "MEC2": 38,
+    "LEC1": 33,
+    "LEC2": 38
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "b68b3831-61b5-4813-8dab-4a77a7070965",
+   "path": "sub-TS118-2/sub-TS118-2_ses-TS118-2_behavior+ecephys.nwb",
+   "sha": "b32d177073eb63877816c394077aeda50ead4b12997d603a827a8a79a2e0233b",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank5"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "Mol": 41,
+    "LM": 32,
+    "Rad": 46,
+    "Pyr": 35,
+    "Or": 39,
+    "N/A": 132,
+    "LB": 4,
+    "Hil": 19,
+    "GC": 11,
+    "MEC1": 40,
+    "MEC2": 40,
+    "MEC3": 10,
+    "LEC1": 63
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "38272d3e-c879-4935-b5bb-75a04eb9d7e1",
+   "path": "sub-TS118-3/sub-TS118-3_ses-TS118-3_behavior+ecephys.nwb",
+   "sha": "0f03888fe5cda6e801ef7280ae2fed753015014cec8e4ebe49216cffb6255808",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank2",
+    "shank5"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "N/A": 193,
+    "LB": 11,
+    "Hil": 25,
+    "GC": 20,
+    "Mol": 18,
+    "LM": 18,
+    "Rad": 18,
+    "Pyr": 27,
+    "Or": 33,
+    "MEC1": 43,
+    "MEC2": 44,
+    "LEC1": 14,
+    "LEC2": 48
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "d050130c-23ab-47e0-967f-285fafd7684b",
+   "path": "sub-TS118-4/sub-TS118-4_ses-TS118-4_behavior+ecephys.nwb",
+   "sha": "b368f7156b993217218693126d551a444183a80a12e9a3cb86cef315aeb6cf93",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank6"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "GC": 19,
+    "Mol": 27,
+    "LM": 20,
+    "Rad": 66,
+    "Pyr": 38,
+    "Or": 43,
+    "N/A": 80,
+    "LB": 4,
+    "Hil": 15,
+    "MEC1": 30,
+    "MEC2": 50,
+    "MEC3": 30,
+    "LEC1": 2,
+    "LEC2": 45,
+    "LEC3": 43
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "e9bcdc46-02d4-4d69-8658-e7ee95117207",
+   "path": "sub-TS86-1/sub-TS86-1_ses-TS86-1_behavior+ecephys.nwb",
+   "sha": "2d0a406ee99e7f786564c9dcafbd071f47e6f48f6135b3db79eaf37ab11484ae",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank7"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "N/A": 208,
+    "LB": 12,
+    "Hil": 25,
+    "GC": 12,
+    "Mol": 33,
+    "LM": 26,
+    "Rad": 43,
+    "Pyr": 35,
+    "Or": 28,
+    "CA3sp": 8,
+    "CA3sr": 10,
+    "MEC1": 21,
+    "MEC2": 15,
+    "LEC1": 21,
+    "LEC2": 15
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "fea1a7c9-ab85-446c-a3d8-5765c56ac812",
+   "path": "sub-TS86-2/sub-TS86-2_ses-TS86-2_behavior+ecephys.nwb",
+   "sha": "6b6a3cd31386a787b53211a71385e613eb82c8d079c5563f5467404b88abf7db",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank2",
+    "shank5"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "N/A": 99,
+    "LB": 17,
+    "Hil": 36,
+    "GC": 20,
+    "Mol": 28,
+    "LM": 26,
+    "Rad": 41,
+    "Pyr": 33,
+    "Or": 14,
+    "CA3sp": 10,
+    "CA3sr": 8,
+    "MEC1": 35,
+    "MEC2": 65,
+    "LEC1": 7,
+    "LEC2": 73
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "4555f03a-1278-44f5-8f1a-22d211669be2",
+   "path": "sub-TS88-3/sub-TS88-3_ses-TS88-3_behavior+ecephys.nwb",
+   "sha": "b5916941f6dcdb28f23f8778740a6d0452eeb6987b36b2503fb3d9bcadbd9372",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank6"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "LB": 7,
+    "Hil": 32,
+    "GC": 16,
+    "Mol": 25,
+    "LM": 19,
+    "Rad": 47,
+    "Pyr": 36,
+    "Or": 36,
+    "N/A": 176,
+    "MEC1": 42,
+    "MEC2": 54,
+    "LEC3": 22
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "3cbf64c7-b5d8-4e24-bd57-e33f83ea9964",
+   "path": "sub-TS89-1/sub-TS89-1_ses-TS89-1_behavior+ecephys.nwb",
+   "sha": "96292dbd8623c0206998219aff7c305a9c5003c2642b3d1fa7199b1819d72deb",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank4",
+    "shank6"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "LB": 2,
+    "Hil": 30,
+    "GC": 11,
+    "Mol": 14,
+    "LM": 17,
+    "Rad": 17,
+    "Pyr": 25,
+    "Or": 31,
+    "N/A": 145,
+    "CA3sp": 2,
+    "CA3sr": 21,
+    "MEC1": 39,
+    "MEC2": 61,
+    "MEC3": 16,
+    "LEC2": 30,
+    "LEC3": 51
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "cc27d635-197e-47d8-a2ea-9bdf92547db6",
+   "path": "sub-TS89-2/sub-TS89-2_ses-TS89-2_behavior+ecephys.nwb",
+   "sha": "fcb913fa058f0998020209f426283a1b25ecb4d5b06bfb32b33b3814e88dba95",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "BehavioralEpochs",
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank5"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "Hil": 9,
+    "GC": 11,
+    "Mol": 26,
+    "LM": 21,
+    "Rad": 31,
+    "Pyr": 23,
+    "Or": 30,
+    "N/A": 129,
+    "CA3sr": 2,
+    "MEC1": 34,
+    "MEC2": 59,
+    "MEC3": 35,
+    "LEC1": 5,
+    "LEC2": 53,
+    "LEC3": 44
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "891afa04-4483-4fee-a4b6-4823a6c1b79e",
+   "path": "sub-TS89-3/sub-TS89-3_ses-TS89-3_behavior+ecephys.nwb",
+   "sha": "e101cc91ba7f067c5d6e9128f279f3c635dbb3cbf82373a309cda8afbfd56fac",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank6"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "Hil": 21,
+    "GC": 10,
+    "Mol": 19,
+    "LM": 14,
+    "Rad": 31,
+    "Pyr": 27,
+    "Or": 31,
+    "N/A": 173,
+    "CA3sp": 16,
+    "CA3sr": 17,
+    "MEC1": 48,
+    "MEC2": 25,
+    "LEC1": 32,
+    "LEC2": 48
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "7786b7ef-d94b-436e-922c-989bc00cdd0d",
+   "path": "sub-TS90-0/sub-TS90-0_ses-TS90-0_behavior+ecephys.nwb",
+   "sha": "9328316e910a84a326de46297af1f4dc033858a1a73c8151333a81f07ea33b6b",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank4",
+    "shank5"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "LB": 2,
+    "Hil": 26,
+    "GC": 12,
+    "Mol": 32,
+    "LM": 27,
+    "Rad": 45,
+    "Pyr": 34,
+    "Or": 45,
+    "N/A": 45,
+    "MEC1": 32,
+    "MEC2": 50,
+    "MEC3": 42,
+    "LEC2": 64,
+    "LEC3": 56
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "8bef7656-cd7d-4f65-b115-aa1692829a80",
+   "path": "sub-TS90-2/sub-TS90-2_ses-TS90-2_behavior+ecephys.nwb",
+   "sha": "2a4694f20b42d8e9ddf9adfc23af02693f631aa228029dd637e23d246401e9a9",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank8"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "N/A": 117,
+    "LB": 11,
+    "Hil": 39,
+    "GC": 20,
+    "Mol": 25,
+    "LM": 26,
+    "Rad": 40,
+    "Pyr": 33,
+    "Or": 37,
+    "CA3sp": 3,
+    "CA3sr": 4,
+    "MEC1": 49,
+    "MEC2": 98,
+    "MEC3": 10
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "745663d3-e1a8-41ba-bca5-b02941e9c7de",
+   "path": "sub-TS91-1/sub-TS91-1_ses-TS91-1_behavior+ecephys.nwb",
+   "sha": "fbf724d31355e24b840a116e40d6a1d0dd5c4b87369eaa5faa1e760d109028d4",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank6"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "Hil": 25,
+    "GC": 12,
+    "Mol": 28,
+    "LM": 21,
+    "Rad": 33,
+    "Pyr": 34,
+    "Or": 40,
+    "N/A": 104,
+    "CA3sp": 13,
+    "CA3sr": 19,
+    "MEC1": 42,
+    "MEC2": 46,
+    "LEC1": 14,
+    "LEC2": 71,
+    "LEC3": 10
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000638",
+   "version": "0.250123.0354",
+   "asset": "7d689d53-101b-47ac-ae0a-adf7da2f1cae",
+   "path": "sub-TS91-2/sub-TS91-2_ses-TS91-2_behavior+ecephys.nwb",
+   "sha": "01cd410ec1e3b42b637f11bacf66a78891299400472d57702e8fc3a7c243eb9e",
+   "units": [
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "unit_type"
+   ],
+   "processing": [
+    "behavior",
+    "theta"
+   ],
+   "processing/behavior": [
+    "lick",
+    "position",
+    "reward",
+    "speed"
+   ],
+   "acquisition": [
+    "shank3",
+    "shank6"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "group",
+    "group_name",
+    "id",
+    "isBadChannel",
+    "isMaster",
+    "location"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "Hil": 11,
+    "GC": 9,
+    "Mol": 16,
+    "LM": 14,
+    "Rad": 22,
+    "Pyr": 24,
+    "Or": 30,
+    "N/A": 173,
+    "CA3sp": 27,
+    "CA3sr": 16,
+    "MEC1": 13,
+    "MEC2": 79,
+    "MEC3": 28,
+    "LEC2": 28,
+    "LEC3": 22
+   },
+   "session": "b'head fixed mouse running in VR'"
+  },
+  {
+   "ds": "000165",
+   "version": "0.211118.1526",
+   "asset": "975758da-2452-4df4-a072-a8eea5a85263",
+   "path": "sub-Adobo/sub-Adobo_ses-Adobo01_HomeCage_behavior+ecephys.nwb",
+   "sha": "c20b0962296f6045d06b8978d9b3fb5568d071544198d4101399614778725af3",
+   "units": [
+    "electrodes",
+    "id",
+    "spike_times",
+    "spike_times_index"
+   ],
+   "intervals": [],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "Position"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "label",
+    "location",
+    "reference",
+    "rel_x",
+    "rel_y",
+    "rel_z",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "ElectricalSeries"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "cc": 1,
+    "ca1-so": 3,
+    "ca1-pyr": 3,
+    "ca1-sr": 4,
+    "ca1-slm": 3,
+    "ca3-sr mua": 1,
+    "ca3-pyr": 2,
+    "ca3-so": 1,
+    "ca1-pyr 1 mua": 1,
+    "dg-mol": 3,
+    "dg-val gc": 3,
+    "ca3-sr": 1,
+    "dg-val hil": 1,
+    "dg-low mol": 2,
+    "deep-deep": 2,
+    "dg-val gc mua": 1
+   },
+   "session": "b'Home cage recording starting 1 hour after CNO injection'"
+  },
+  {
+   "ds": "000165",
+   "version": "0.211118.1526",
+   "asset": "3c6c90b4-555c-4dd8-941a-9773ee0165a6",
+   "path": "sub-Mantis/sub-Mantis_ses-Mantis01_HomeCage_behavior+ecephys.nwb",
+   "sha": "c609ba904a34b3d07fb103e00aefe107b8b501e5097062ee5ab138961f6b337d",
+   "units": [
+    "electrodes",
+    "id",
+    "spike_times",
+    "spike_times_index"
+   ],
+   "intervals": [],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "Position"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "label",
+    "location",
+    "reference",
+    "rel_x",
+    "rel_y",
+    "rel_z",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "ElectricalSeries"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "cortex": 6,
+    "cc": 2,
+    "alv": 1,
+    "ca1-so": 2,
+    "ca1-pyr": 2,
+    "ca1-pyr 1": 1,
+    "ca1-sr": 4,
+    "ca1-border": 1,
+    "ca1-slm": 3,
+    "dg-mol": 3,
+    "dg-gc": 4,
+    "ca3-pyr": 2,
+    "dg-low mol": 1
+   },
+   "session": "b'Home cage recording starting 1 hour after CNO injection'"
+  },
+  {
+   "ds": "000165",
+   "version": "0.211118.1526",
+   "asset": "6ad25c72-9f94-4fe0-9eac-c88ca688545d",
+   "path": "sub-Worf/sub-Worf_ses-Worf17-HomeCage_behavior+ecephys.nwb",
+   "sha": "875ed176818b672eac94f5a234336e2406eaa8bb9768a2082c2b3584fc8963ee",
+   "units": [
+    "electrodes",
+    "id",
+    "spike_times",
+    "spike_times_index"
+   ],
+   "intervals": [],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "Position"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "label",
+    "location",
+    "reference",
+    "rel_x",
+    "rel_y",
+    "rel_z",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "ElectricalSeries"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "cc": 1,
+    "ca1-so": 4,
+    "ca1-pyr": 2,
+    "ca1-sr": 4,
+    "ca1-slm": 3,
+    "dg-val mol": 3,
+    "ca3-sr": 1,
+    "ca3-pyr mua": 1,
+    "ca1-pyr mua": 1,
+    "dg-val hil mua": 1,
+    "dg-low mol": 2,
+    "deep-deep": 4,
+    "dg-val gc": 1,
+    "shallow": 2,
+    "ca1-pyr 1": 1,
+    "dg-mol": 1
+   },
+   "session": "b'Home cage recording starting 1 hour after CNO injection'"
+  },
+  {
+   "ds": "000233",
+   "version": "0.250624.0414",
+   "asset": "f1a4a5cc-e688-41d9-81cc-7f82317498e3",
+   "path": "sub-CGM1/sub-CGM1_ses-CGM1-0um-181130-112307_ecephys.nwb",
+   "sha": "1ddb4a691fc66a0da8d018a5c4d9f8f676a5ad1b57c1903ea030980bb2214d5d",
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "sleep_states"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [
+    "Accelerometer",
+    "ElectricalSeriesRaw",
+    "GlucoseLevel"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_name",
+    "filtering",
+    "gain_to_uV",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "rel_x",
+    "rel_y",
+    "shank_electrode_number",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "ElectricalSeriesLFP"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "unknown": 32
+   },
+   "session": "b'no description'"
+  },
+  {
+   "ds": "000233",
+   "version": "0.250624.0414",
+   "asset": "f839319d-415b-4d93-915f-fc4d87f7e34e",
+   "path": "sub-CGM36/sub-CGM36_ses-0um_0um_210221_091903_ecephys.nwb",
+   "sha": "210e2eb576db2dfdaa96b60923992e79ea401c478c8c2f52af0d181d096fe409",
+   "processing": [
+    "ecephys"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [
+    "Accelerometer",
+    "ElectricalSeriesRaw",
+    "GlucoseLevel"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_name",
+    "filtering",
+    "gain_to_uV",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "rel_x",
+    "rel_y",
+    "shank_electrode_number",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "ElectricalSeriesLFP"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "unknown": 10
+   },
+   "session": "b'Consult Supplementary Table 1 from the publication for more information about this session.'"
+  },
+  {
+   "ds": "000233",
+   "version": "0.250624.0414",
+   "asset": "beca2147-ab52-4a74-ad4f-dce1b98cd300",
+   "path": "sub-ros/sub-ros_ses-ros_210324_085014_ecephys.nwb",
+   "sha": "1f101cf936ae9ea4807b25c1abd5de6949aeef0d78777c1714bac936d23e0365",
+   "processing": [
+    "ecephys"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [
+    "Accelerometer",
+    "ElectricalSeriesRaw",
+    "GlucoseLevel"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_name",
+    "filtering",
+    "gain_to_uV",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "rel_x",
+    "rel_y",
+    "shank_electrode_number",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "ElectricalSeriesLFP"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "unknown": 64
+   },
+   "session": "b'Consult Supplementary Table 1 from the publication for more information about this session.'"
+  },
+  {
+   "ds": "000718",
+   "version": "0.261122.2159",
+   "asset": "c2ca0ae4-f5d1-4fed-948f-a727f5e8b5a2",
+   "path": "sub-Ca-EEG2-1/sub-Ca-EEG2-1_ses-FC_image+ophys.nwb",
+   "sha": "1d78673f830b29f5763407c77834a5668229806add723918e52e7b452272518f",
+   "processing": [
+    "behavior",
+    "ophys"
+   ],
+   "processing/behavior": [
+    "FreezingIntervals",
+    "MotionSeries"
+   ],
+   "acquisition": [
+    "OnePhotonSeries",
+    "Video Ca_EEG2-1_FC"
+   ],
+   "session": "b'Fear Conditioning session: after a baseline period of 2 min, mouse received three 2s foot shocks of 1.5, with an intershock interval of 1 min. Then, 30 s afte"
+  },
+  {
+   "ds": "000718",
+   "version": "0.261122.2159",
+   "asset": "0e9666e8-8269-4da3-ab80-d215f91b5a5d",
+   "path": "sub-Ca-EEG3-4/sub-Ca-EEG3-4_ses-NeutralExposure_image+ophys.nwb",
+   "sha": "c8a4f6a08abe8d08e9e36b4868f9a6abe0e7ac6bf9f1011d0f1166f5dcf6cf97",
+   "processing": [
+    "behavior",
+    "ophys"
+   ],
+   "processing/behavior": [
+    "FreezingIntervals",
+    "MotionSeries"
+   ],
+   "acquisition": [
+    "OnePhotonSeries",
+    "Video Ca_EEG3-4_NeutralExposure"
+   ],
+   "session": "b'Neutral Exposure session: mouse was exposed to a neutral context for 10 min to explore. Context: overhead external light, external fan off, box fan on, smooth"
+  },
+  {
+   "ds": "000718",
+   "version": "0.261122.2159",
+   "asset": "d00cc5c1-9e81-4bb9-ba06-8871af0e70da",
+   "path": "sub-Ca-EEG3-4/sub-Ca-EEG3-4_ses-Recall3_image+ophys.nwb",
+   "sha": "bc6c5583372f9c5848a700aa30e5e7cdb398e9504a0038e500cc34a9d4e3d355",
+   "processing": [
+    "behavior",
+    "ophys"
+   ],
+   "processing/behavior": [
+    "FreezingIntervals",
+    "MotionSeries"
+   ],
+   "acquisition": [
+    "OnePhotonSeries",
+    "Video Ca_EEG3-4_Recall3"
+   ],
+   "session": "b'Third Recall session: mouse was placed in Neutral context for 5 min. Context: overhead external light, external fan off, box fan on, smooth floor, white curve"
+  },
+  {
+   "ds": "000065",
+   "version": "draft",
+   "asset": "8584a5a3-a466-460f-9fd0-08fc0872773e",
+   "path": "sub-Kibbles/sub-Kibbles_behavior+ecephys.nwb",
+   "sha": "bbeeebe517d7a637609e3ff80e85169a26351412cc01270958095e61456cb8c7",
+   "intervals": [
+    "epochs"
+   ],
+   "processing": [
+    "analog",
+    "associated_files",
+    "behavior",
+    "camera_sample_frame_counts",
+    "sample_count",
+    "tasks",
+    "video_files"
+   ],
+   "processing/behavior": [
+    "behavioral_events",
+    "position"
+   ],
+   "acquisition": [
+    "e-series"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "bad_channel",
+    "channel_id",
+    "filtering",
+    "group",
+    "group_name",
+    "hwChan",
+    "id",
+    "imp",
+    "location",
+    "ntrode_id",
+    "probe_electrode",
+    "probe_shank",
+    "ref_elect_id",
+    "rel_x",
+    "rel_y",
+    "rel_z",
+    "x",
+    "y",
+    "z"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "None": 587
+   },
+   "session": "b'3 choice memory task'"
+  },
+  {
+   "ds": "000061",
+   "version": "0.250624.0426",
+   "asset": "5a9cc6f1-aeaf-46cc-aae7-ea27960236ea",
+   "path": "sub-Rat08/sub-Rat08_ses-Rat08-20130708_ecephys+image.nwb",
+   "sha": "c8354cd32f89d93779972d89d6185a98004e609fba3199dd2ac8327b2e594511",
+   "units": [
+    "electrode_group",
+    "id",
+    "location",
+    "shank_id",
+    "spike_times",
+    "spike_times_index"
+   ],
+   "intervals": [
+    "epochs",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "states"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [
+    "ElectricalSeries",
+    "Video: Rat08-20130708-02-run",
+    "Video: Rat08-20130708-04-run"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "shank_electrode_number",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "LFP"
+   ],
+   "units/location": {
+    "hpc": 9,
+    "cen": 64,
+    "bla": 15,
+    "ladl": 45,
+    "den": 24,
+    "pir": 9
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "unknown": 160
+   },
+   "session": "b\"The consolidation of context-dependent emotional memory requires communication between the hippocampusand the basolateral amygdala (BLA), but the mechanisms o"
+  },
+  {
+   "ds": "000061",
+   "version": "0.250624.0426",
+   "asset": "96cd3802-5f27-4d90-a0e5-b32e9173dc97",
+   "path": "sub-Rat09/sub-Rat09_ses-Rat09-20140404_ecephys+image.nwb",
+   "sha": "f8118799dd0e0e85f2e86181d13b49c56b204c8d768b9b38b5ba41a0fb49bec5",
+   "intervals": [
+    "epochs",
+    "trials"
+   ],
+   "processing": [
+    "ecephys"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [
+    "ElectricalSeries",
+    "Video: Rat09-20140404-01-prerun",
+    "Video: Rat09-20140404-03-run",
+    "Video: Rat09-20140404-05-postrun"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "shank_electrode_number",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "LFP"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "unknown": 127
+   },
+   "session": "b\"The consolidation of context-dependent emotional memory requires communication between the hippocampusand the basolateral amygdala (BLA), but the mechanisms o"
+  },
+  {
+   "ds": "000061",
+   "version": "0.250624.0426",
+   "asset": "b8c99ad3-ec53-43bf-bdab-536284cf305c",
+   "path": "sub-Rat11/sub-Rat11_ses-Rat11-20150403_ecephys+image.nwb",
+   "sha": "fa9d7cfab95548d6254e9be66762e3bd46698472f84efce87eae92865c1714d2",
+   "intervals": [
+    "epochs"
+   ],
+   "processing": [
+    "ecephys"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [
+    "Video: Rat11-20150403-01-run"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "shank_electrode_number",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "LFP"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "unknown": 160
+   },
+   "session": "b\"The consolidation of context-dependent emotional memory requires communication between the hippocampusand the basolateral amygdala (BLA), but the mechanisms o"
+  },
+  {
+   "ds": "001771",
+   "version": "draft",
+   "asset": "635165aa-b943-420b-891b-5730532cbedc",
+   "path": "sub-Neuropixels1-Rat1/sub-Neuropixels1-Rat1_image.nwb",
+   "sha": "eea05297282eddf87368791bb67a583196bad22b4472dfea60a0ffe9f3d98182",
+   "units": [
+    "Amplitude",
+    "ContamPct",
+    "KSLabel",
+    "KSLabel_repeat",
+    "id",
+    "original_cluster_id",
+    "spike_times",
+    "spike_times_index",
+    "unit_name"
+   ],
+   "processing": [
+    "behavior"
+   ],
+   "processing/behavior": [],
+   "acquisition": [
+    "Camera1_video",
+    "Camera2_video",
+    "Camera3_video",
+    "Camera4_video",
+    "Camera5_video",
+    "Camera6_video"
+   ],
+   "session": "b'Neuropixels1 and 3D pose during spontaneous exploration'"
+  },
+  {
+   "ds": "001771",
+   "version": "draft",
+   "asset": "ca408e3b-6033-483f-954d-be05bde85759",
+   "path": "sub-Neuropixels1-Rat1/sub-Neuropixels1-Rat1_ses-2026-02-13-1_image.nwb",
+   "sha": "8770f98c018daa28b27878358cbcd660d374939d83c2e1de185ee62c851acc4a",
+   "units": [
+    "Amplitude",
+    "ContamPct",
+    "KSLabel",
+    "KSLabel_repeat",
+    "id",
+    "original_cluster_id",
+    "spike_times",
+    "spike_times_index",
+    "unit_name"
+   ],
+   "processing": [
+    "behavior"
+   ],
+   "processing/behavior": [
+    "PoseEstimation_DANNCE",
+    "Skeletons"
+   ],
+   "acquisition": [
+    "Camera1_video",
+    "Camera2_video",
+    "Camera3_video",
+    "Camera4_video",
+    "Camera5_video",
+    "Camera6_video"
+   ],
+   "session": "b'Neuropixels1 and 3D pose during spontaneous exploration'"
+  },
+  {
+   "ds": "001771",
+   "version": "draft",
+   "asset": "02d73675-e11a-46a2-8442-878c32e180e3",
+   "path": "sub-Neuropixels1-Rat1/sub-Neuropixels1-Rat1_ses-2026-02-16-1_image.nwb",
+   "sha": "12cf5d9bcbf05347f284347d5815ea44c1cc8b31e556b4f5c5d650b7ace16eb9",
+   "units": [
+    "Amplitude",
+    "ContamPct",
+    "KSLabel",
+    "KSLabel_repeat",
+    "id",
+    "original_cluster_id",
+    "spike_times",
+    "spike_times_index",
+    "unit_name"
+   ],
+   "processing": [
+    "behavior"
+   ],
+   "processing/behavior": [
+    "PoseEstimation_DANNCE",
+    "Skeletons"
+   ],
+   "acquisition": [
+    "Camera1_video",
+    "Camera2_video",
+    "Camera3_video",
+    "Camera4_video",
+    "Camera5_video",
+    "Camera6_video"
+   ],
+   "session": "b'Neuropixels1 and 3D pose during spontaneous exploration'"
+  },
+  {
+   "ds": "000987",
+   "version": "0.261003.2342",
+   "asset": "36de62ce-1d87-4c5f-a5ab-604354aae7b2",
+   "path": "sub-A7801/sub-A7801_ses-20240509T185057_behavior+ecephys.nwb",
+   "sha": "cbb3d34b3ad3454bb4099c717a0eca6445fa9ab581c731d200e8861b14a21108",
+   "units": [
+    "electrode_group",
+    "group",
+    "id",
+    "location",
+    "spike_times",
+    "spike_times_index"
+   ],
+   "intervals": [
+    "DOWN",
+    "SWS",
+    "UP",
+    "epochs",
+    "position_time_support"
+   ],
+   "processing": [],
+   "acquisition": [
+    "CompassDirection",
+    "Position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "units/location": {
+    "RSC": 71
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "RSC": 64
+   },
+   "session": "b'Freely behaving mouse retrosplenial cortex data as it explores a partial circular arena, followed by the full circular arena. Exploration periods are interlea"
+  },
+  {
+   "ds": "000987",
+   "version": "0.261003.2342",
+   "asset": "0b2e639b-2eb7-457d-9dcb-9d047bdbaa06",
+   "path": "sub-A7803/sub-A7803_ses-20240509T212028_behavior+ecephys.nwb",
+   "sha": "70fa99faf7239bd78391ec6f978bf1595abd837f6cdb3380c930647fcc6908ad",
+   "units": [
+    "electrode_group",
+    "group",
+    "id",
+    "location",
+    "spike_times",
+    "spike_times_index"
+   ],
+   "intervals": [
+    "DOWN",
+    "SWS",
+    "UP",
+    "epochs",
+    "position_time_support"
+   ],
+   "processing": [],
+   "acquisition": [
+    "CompassDirection",
+    "Position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "units/location": {
+    "RSC": 58
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 32,
+    "RSC": 64
+   },
+   "session": "b'Freely behaving mouse retrosplenial cortex data with hippocampal LFP. Order of epochs \\xe2\\x80\\x93 sleep, square arena.'"
+  },
+  {
+   "ds": "000987",
+   "version": "0.261003.2342",
+   "asset": "2ecee928-e83c-49bf-9c35-437ce47cfbc6",
+   "path": "sub-A7803/sub-A7803_ses-20240509T224110_behavior+ecephys.nwb",
+   "sha": "e35e8eb0538aeb56e85be021941a3d3eccfc347db3e5302b6ca72427bfd309a1",
+   "units": [
+    "electrode_group",
+    "group",
+    "id",
+    "location",
+    "spike_times",
+    "spike_times_index"
+   ],
+   "intervals": [
+    "DOWN",
+    "SWS",
+    "UP",
+    "epochs",
+    "position_time_support"
+   ],
+   "processing": [],
+   "acquisition": [
+    "CompassDirection",
+    "Position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "units/location": {
+    "RSC": 42
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 32,
+    "RSC": 64
+   },
+   "session": "b'Freely behaving mouse retrosplenial cortex data with hippocampal LFP. Order of epochs \\xe2\\x80\\x93 sleep, square arena, circular arena, sleep, square arena, c"
+  },
+  {
+   "ds": "000696",
+   "version": "draft",
+   "asset": "967d26f0-0130-4e5f-a9fc-6c6a764b2452",
+   "path": "sub-TR11/sub-TR11_ecephys.nwb",
+   "sha": "58b849c1a13459d36ccdc79f4ae593007fa01fd07100b058362e4723abb67355",
+   "processing": [],
+   "acquisition": [
+    "ElectricalSeries",
+    "TimeSeries_analog_input",
+    "TimeSeries_aux_input",
+    "TimeSeries_digital_input"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "custom_channel_name",
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "imp_phase",
+    "location",
+    "native_channel_name",
+    "x",
+    "y",
+    "z"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "none": 512
+   },
+   "session": "b'cue swap across VR contexts'"
+  },
+  {
+   "ds": "000696",
+   "version": "draft",
+   "asset": "8193b909-e5d2-4770-86c4-5af3f806e515",
+   "path": "sub-TR15-512ch/sub-TR15-512ch_ecephys.nwb",
+   "sha": "f9aa3825e4110654856ce9e276e96d15ecad79c0ddc971ebfb1dae57b62fef18",
+   "processing": [],
+   "acquisition": [
+    "ElectricalSeries",
+    "TimeSeries_analog_input",
+    "TimeSeries_aux_input",
+    "TimeSeries_digital_input"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "custom_channel_name",
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "imp_phase",
+    "location",
+    "native_channel_name",
+    "x",
+    "y",
+    "z"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "none": 512
+   },
+   "session": "b'cue swap across VR contexts'"
+  },
+  {
+   "ds": "000696",
+   "version": "draft",
+   "asset": "4ebb4306-8f74-4f05-9381-b06376206b1c",
+   "path": "sub-TR8/sub-TR8_ecephys.nwb",
+   "sha": "34a0b52939f8f07d8ed06ebd6dbc97c72c9834a3698d4cf3b47181776bc5285b",
+   "processing": [],
+   "acquisition": [
+    "ElectricalSeries",
+    "TimeSeries_analog_input",
+    "TimeSeries_aux_input",
+    "TimeSeries_digital_input"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "custom_channel_name",
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "imp_phase",
+    "location",
+    "native_channel_name",
+    "x",
+    "y",
+    "z"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "none": 512
+   },
+   "session": "b'cue swap across VR contexts'"
+  },
+  {
+   "ds": "000218",
+   "version": "0.261110.1911",
+   "asset": "23a2a1c1-0b94-4164-9f98-42f1d88d0c49",
+   "path": "sub-DT1/sub-DT1_ses-DT1-rLS-20150723-1584um_ecephys.nwb",
+   "sha": "7b3753a01af842832f4146e189259f9b4d1af67640429179ab5277fea2433116",
+   "units": [
+    "cluster",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "max_waveform_channel",
+    "raw_waveform",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "unit_name"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "sleep_states"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "LSRipples",
+    "ripples_ls"
+   ],
+   "acquisition": [
+    "ElectricalSeries"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "ca1_channel",
+    "ca3_channel",
+    "channel_id",
+    "group",
+    "group_name",
+    "id",
+    "lfp_channel",
+    "location",
+    "ls_channel",
+    "ref_channel",
+    "region",
+    "ripple_detection_channel",
+    "shank_electrode_number",
+    "spike_group",
+    "theta_channel"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "ls": 74
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "lateral septal nucleus": 30,
+    "unknown": 4
+   },
+   "session": "b\"Rat DT1, recorded with two silicon probes in the right hemisphere, one in the lateral septal nucleus ('ls'), in the home cage before and after running on a ma"
+  },
+  {
+   "ds": "000218",
+   "version": "0.261110.1911",
+   "asset": "4f0d4a4e-a78e-48ec-a92d-d161e7bba78d",
+   "path": "sub-DT7/sub-DT7_ses-20170316-288um-0um-merge_ecephys.nwb",
+   "sha": "302e7d9dce3d6331eea42c3b96f14d6909867f2339624f955b7a624f237cc77b",
+   "units": [
+    "cluster",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "unit_name"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "sleep_states"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "ripplesALL"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "ca1_channel",
+    "ca3_channel",
+    "channel_id",
+    "group",
+    "group_name",
+    "id",
+    "lfp_channel",
+    "location",
+    "ls_channel",
+    "ref_channel",
+    "region",
+    "ripple_detection_channel",
+    "shank_electrode_number",
+    "spike_group",
+    "theta_channel"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "hpc": 45
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "hippocampal formation": 64,
+    "lateral septal nucleus": 64
+   },
+   "session": "b\"Rat DT7, recorded with two silicon probes in the right hemisphere, one in the hippocampal formation ('hpc') and one in the lateral septal nucleus ('ls'), in t"
+  },
+  {
+   "ds": "000218",
+   "version": "0.261110.1911",
+   "asset": "3193311f-2a48-4ef4-af9f-3330efe8e709",
+   "path": "sub-DT9/sub-DT9_ses-20170526-1116um-1000um-merge_behavior+ecephys.nwb",
+   "sha": "862672e610b30a348d3c29a0287e9f4d2f1792dbafccd1e5980142314e418dd4",
+   "units": [
+    "cluster",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "unit_name"
+   ],
+   "intervals": [
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "error_per_marker",
+    "head_orientation",
+    "position",
+    "trial_conditions"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "ls_ripples"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "ca1_channel",
+    "ca3_channel",
+    "channel_id",
+    "group",
+    "group_name",
+    "id",
+    "lfp_channel",
+    "location",
+    "ls_channel",
+    "ref_channel",
+    "region",
+    "ripple_detection_channel",
+    "shank_electrode_number",
+    "spike_group",
+    "theta_channel"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "ls": 20
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "lateral septal nucleus": 32,
+    "hippocampal formation": 64
+   },
+   "session": "b\"Rat DT9, recorded with two silicon probes in the right hemisphere, one in the lateral septal nucleus ('ls') and one in the hippocampal formation ('hpc'), in t"
+  },
+  {
+   "ds": "000044",
+   "version": "0.261106.0236",
+   "asset": "f7bb0103-a026-41ee-a856-a0d01f3fba71",
+   "path": "sub-Achilles/sub-Achilles_ses-Achilles-10252013_behavior+ecephys.nwb",
+   "sha": "eefecbc9517d69643124ca8e90ada9bb8042e25ab7d4c0620c82e7e010be25b0",
+   "units": [
+    "cell_type",
+    "cluster_id",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "hemisphere",
+    "id",
+    "spike_group",
+    "spike_times",
+    "spike_times_index"
+   ],
+   "intervals": [
+    "epochs",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "position",
+    "sleep_states",
+    "sleep_states_buzcode"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [
+    "accelerometer",
+    "neck_emg"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "bad_electrode",
+    "channel_id",
+    "group",
+    "group_name",
+    "hemisphere",
+    "id",
+    "location",
+    "shank_electrode_number",
+    "spike_group"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1 field of hippocampus": 120,
+    "unknown": 8
+   },
+   "session": "b\"Rat Achilles: a long PRE rest/sleep epoch in the home cage, a novel MAZE epoch running on a wooden 1.6 m linear platform, water-rewarded at both ends ('1.6m L"
+  },
+  {
+   "ds": "000044",
+   "version": "0.261106.0236",
+   "asset": "93803775-c322-4575-94b4-62f2ab9cda39",
+   "path": "sub-Cicero/sub-Cicero_ses-Cicero-09102014_behavior+ecephys.nwb",
+   "sha": "6852298bfeaa8bf403853479235bcb74de33515df744fcddb7a0291974dd4f55",
+   "units": [
+    "cell_type",
+    "cluster_id",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "hemisphere",
+    "id",
+    "spike_group",
+    "spike_times",
+    "spike_times_index"
+   ],
+   "intervals": [
+    "epochs"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "position",
+    "sleep_states",
+    "sleep_states_buzcode"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [
+    "accelerometer",
+    "neck_emg"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "bad_electrode",
+    "channel_id",
+    "group",
+    "group_name",
+    "hemisphere",
+    "id",
+    "location",
+    "shank_electrode_number",
+    "spike_group"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1 field of hippocampus": 120,
+    "unknown": 8
+   },
+   "session": "b\"Rat Cicero: a long PRE rest/sleep epoch in the home cage, a novel MAZE epoch running on a wooden 1 m diameter circular platform, water-rewarded at a predeterm"
+  },
+  {
+   "ds": "000044",
+   "version": "0.261106.0236",
+   "asset": "db52fc0e-391b-49ff-abf8-8c836c7534c9",
+   "path": "sub-Gatsby/sub-Gatsby_ses-Gatsby-08282013_behavior+ecephys.nwb",
+   "sha": "f1ed0318de17b2bb9db05175e99cd14a1fea04789bf935b97e09ecad4b3bdf31",
+   "units": [
+    "cell_type",
+    "cluster_id",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "hemisphere",
+    "id",
+    "spike_group",
+    "spike_times",
+    "spike_times_index"
+   ],
+   "intervals": [
+    "epochs"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "position",
+    "sleep_states",
+    "sleep_states_buzcode"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [
+    "accelerometer",
+    "neck_emg"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "bad_electrode",
+    "channel_id",
+    "group",
+    "group_name",
+    "hemisphere",
+    "id",
+    "location",
+    "shank_electrode_number",
+    "spike_group"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1 field of hippocampus": 128
+   },
+   "session": "b\"Rat Gatsby: a long PRE rest/sleep epoch in the home cage, a novel MAZE epoch running on a wooden 1 m diameter circular platform, water-rewarded at a predeterm"
+  },
+  {
+   "ds": "000059",
+   "version": "0.261115.0311",
+   "asset": "d64eac2d-cd40-43b7-b069-0bf0a68ad44f",
+   "path": "sub-MS10/sub-MS10_ses-Peter-MS10-170307-154746-concat_behavior+ecephys.nwb",
+   "sha": "4b5942a53dd71f948910dbd299bd4c22a94a88980dd1c6fdf638dce8379a4d4d",
+   "units": [
+    "amplitudes",
+    "amplitudes_index",
+    "cell_metrics_id",
+    "cell_type",
+    "cluster_id",
+    "id",
+    "max_waveform_channel",
+    "quality",
+    "region",
+    "spike_times",
+    "spike_times_index"
+   ],
+   "intervals": [
+    "cooling",
+    "epochs",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "Acceleration",
+    "LinearizedPosition",
+    "ModelledTemperature",
+    "SubjectPosition",
+    "SubjectSpeed",
+    "sleep_states"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [
+    "ElectricalSeries"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "bad_channel",
+    "channel_id",
+    "group",
+    "group_name",
+    "id",
+    "location",
+    "ripple_reference",
+    "shank_electrode_number",
+    "theta_reference"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "": 394,
+    "CA1": 15
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 64
+   },
+   "session": "b\"Recording in CA1 of the dorsal hippocampus during the theta maze alternation task, with cooling of the medial septum, and in the home cage (the lab's epochs: "
+  },
+  {
+   "ds": "000059",
+   "version": "0.261115.0311",
+   "asset": "33126c7b-0ef9-46dd-9c5f-d18b85db93f6",
+   "path": "sub-MS21/sub-MS21_ses-Peter-MS21-180623-170717-concat_behavior+ecephys.nwb",
+   "sha": "3cc6fe8a78343f3beb7f78d7ae30284cee27d73f556db124984f201f63fc7932",
+   "intervals": [
+    "cooling",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "Acceleration",
+    "LinearizedPosition",
+    "MeasuredTemperature",
+    "SubjectPosition",
+    "SubjectSpeed"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [
+    "ElectricalSeries"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "bad_channel",
+    "channel_id",
+    "group",
+    "group_name",
+    "id",
+    "location",
+    "ripple_reference",
+    "shank_electrode_number",
+    "theta_reference"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "unknown": 128
+   },
+   "session": "b\"Recording in CA1 of the dorsal hippocampus during the theta maze alternation task, with cooling of the medial septum, and in the home cage (the lab's epochs: "
+  },
+  {
+   "ds": "000059",
+   "version": "0.261115.0311",
+   "asset": "432cc4e9-cb1f-4d49-a1f7-bbf8743a4925",
+   "path": "sub-MS22/sub-MS22_ses-Peter-MS22-180724-144421-concat_behavior+ecephys.nwb",
+   "sha": "fa89a7e7dd13cc4394711ba7151773804cea4a0e877c0e9b944a59a81f00dbdf",
+   "intervals": [
+    "cooling",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "Acceleration",
+    "LinearizedPosition",
+    "MeasuredTemperature",
+    "SubjectPosition",
+    "SubjectSpeed"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [
+    "ElectricalSeries"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "bad_channel",
+    "channel_id",
+    "group",
+    "group_name",
+    "id",
+    "location",
+    "ripple_reference",
+    "shank_electrode_number",
+    "theta_reference"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 128
+   },
+   "session": "b\"Recording in CA1 of the dorsal hippocampus during the theta maze alternation task, with cooling of the medial septum, and in the home cage (the lab's epochs: "
+  },
+  {
+   "ds": "000552",
+   "version": "0.261113.1035",
+   "asset": "3e975cee-7d85-4ecb-9ddc-27be8178c049",
+   "path": "sub-e13-16f1/sub-e13-16f1_ses-e13-16f1-210302_behavior+ecephys.nwb",
+   "sha": "a25e2b6a824e59e549f1233bef3a74a5b02b9626b0e83c6fe6c7608dda83acd0",
+   "units": [
+    "acg_tau_rise",
+    "cluster_id",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "firing_rate",
+    "id",
+    "light_responsive",
+    "max_electrode",
+    "meanings_tables",
+    "opto_h_reliable",
+    "opto_int_ratemod",
+    "opto_int_ratemod_pval",
+    "opto_p_salt",
+    "putative_cell_type",
+    "shank_id",
+    "spike_times",
+    "spike_times_index",
+    "trough_to_peak",
+    "unit_name",
+    "waveform_mean"
+   ],
+   "intervals": [
+    "OptogeneticPulsePeriods",
+    "OptogeneticPulses",
+    "epochs",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "LinearizedPosition",
+    "RewardEvents",
+    "SleepStates",
+    "SubjectPosition"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "Ripples"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "bad_channel",
+    "channel_name",
+    "group",
+    "group_name",
+    "id",
+    "location",
+    "probe_side",
+    "rel_x",
+    "rel_y",
+    "shank"
+   ],
+   "lfp": [
+    "LFP"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 128
+   },
+   "session": "b'Recording from a 128-channel silicon probe in CA1, with light pulses for optogenetic tagging of the birthdated pyramidal neurons, in the home cage and in the "
+  },
+  {
+   "ds": "000552",
+   "version": "0.261113.1035",
+   "asset": "6d3b72b1-2065-46c6-8482-8839a56782f8",
+   "path": "sub-e15-10m1/sub-e15-10m1_ses-e15-10m1-200716_behavior+ecephys.nwb",
+   "sha": "6fe4a0e9ce7a3b464f4515f5e6474a3c19cc1bdb481ab6fc55158dda39cfe6cc",
+   "units": [
+    "acg_tau_rise",
+    "cluster_id",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "firing_rate",
+    "id",
+    "light_responsive",
+    "max_electrode",
+    "meanings_tables",
+    "opto_h_reliable",
+    "opto_int_ratemod",
+    "opto_int_ratemod_pval",
+    "opto_p_salt",
+    "putative_cell_type",
+    "shank_id",
+    "spike_times",
+    "spike_times_index",
+    "trough_to_peak",
+    "unit_name",
+    "waveform_mean"
+   ],
+   "intervals": [
+    "OptogeneticPulsePeriods",
+    "OptogeneticPulses",
+    "epochs",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "LinearizedPosition",
+    "RewardEvents",
+    "SleepStates",
+    "SubjectPosition"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "Ripples"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "bad_channel",
+    "channel_name",
+    "group",
+    "group_name",
+    "id",
+    "location",
+    "rel_x",
+    "rel_y",
+    "shank"
+   ],
+   "lfp": [
+    "LFP"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 64
+   },
+   "session": "b'Recording from a 64-channel silicon probe in CA1, with light pulses for optogenetic tagging of the birthdated pyramidal neurons, in the home cage and in the s"
+  },
+  {
+   "ds": "000552",
+   "version": "0.261113.1035",
+   "asset": "f3eee24a-810c-40fa-8301-cea228192093",
+   "path": "sub-e16-3m2/sub-e16-3m2_ses-e16-3m2-211213_behavior+ecephys.nwb",
+   "sha": "5c9534cc941aefcb3ddd08b3f0aed1c2d86b9bafe4c938dcd807447ac56949f0",
+   "units": [
+    "acg_tau_rise",
+    "cluster_id",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "firing_rate",
+    "id",
+    "light_responsive",
+    "max_electrode",
+    "meanings_tables",
+    "opto_h_reliable",
+    "opto_int_ratemod",
+    "opto_int_ratemod_pval",
+    "opto_p_salt",
+    "putative_cell_type",
+    "shank_id",
+    "spike_times",
+    "spike_times_index",
+    "trough_to_peak",
+    "unit_name",
+    "waveform_mean"
+   ],
+   "intervals": [
+    "OptogeneticPulsePeriods",
+    "OptogeneticPulses",
+    "epochs",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "LinearizedPosition",
+    "RewardEvents",
+    "SleepStates",
+    "SubjectPosition"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "Ripples"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "bad_channel",
+    "channel_name",
+    "group",
+    "group_name",
+    "id",
+    "location",
+    "probe_side",
+    "rel_x",
+    "rel_y",
+    "shank"
+   ],
+   "lfp": [
+    "LFP"
+   ],
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 128
+   },
+   "session": "b'Recording from a 128-channel silicon probe in CA1, with light pulses for optogenetic tagging of the birthdated pyramidal neurons, in the home cage and in thes"
+  },
+  {
+   "ds": "000213",
+   "version": "0.261109.2219",
+   "asset": "618f2c75-49e5-4f83-8400-56309a9e8f6d",
+   "path": "sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3324um-1000um-20160217-160217-103121_behavior+ecephys.nwb",
+   "sha": "9baea2dc269fec6c2048102b9a8e5737cc750a9e849c686662be37db608d3ccd",
+   "units": [
+    "cluster",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "isolation_distance",
+    "l_ratio",
+    "max_waveform_channel",
+    "raw_waveform",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "unit_name",
+    "waveform_amplitude"
+   ],
+   "intervals": [
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "head_direction",
+    "position",
+    "sleep_states",
+    "trial_conditions"
+   ],
+   "processing/ecephys": [
+    "CA1Ripples",
+    "LFP",
+    "LSRipples",
+    "ripplesALL",
+    "ripples_ls"
+   ],
+   "acquisition": [
+    "ElectricalSeries"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "ca1_channel",
+    "ca3_channel",
+    "channel_id",
+    "group",
+    "group_name",
+    "id",
+    "lfp_channel",
+    "location",
+    "ls_channel",
+    "ref_channel",
+    "region",
+    "ripple_detection_channel",
+    "shank_electrode_number",
+    "spike_group",
+    "theta_channel"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "ls": 28,
+    "ppc": 28
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "lateral septal nucleus": 64,
+    "hippocampal formation": 64
+   },
+   "session": "b\"Rat DT2, recorded with two silicon probes in the right hemisphere, one in the lateral septal nucleus ('ls') and one in the hippocampal formation ('hpc'), in t"
+  },
+  {
+   "ds": "000213",
+   "version": "0.261109.2219",
+   "asset": "70edd2a2-d74c-4bbf-8903-8ffc63ad3f1d",
+   "path": "sub-DT7/sub-DT7_ses-20170325-576um-360um-170325-125511_behavior+ecephys.nwb",
+   "sha": "a4a6ac9465810a67c954adc7ddfaf146074b7d97306b48980e47ddd4d9b7d7f1",
+   "units": [
+    "cluster",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "isolation_distance",
+    "l_ratio",
+    "max_waveform_channel",
+    "raw_waveform",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "unit_name",
+    "waveform_amplitude"
+   ],
+   "intervals": [
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "error_per_marker",
+    "head_orientation",
+    "position",
+    "sleep_states",
+    "trial_conditions"
+   ],
+   "processing/ecephys": [
+    "CA1Ripples",
+    "LFP",
+    "LSRipples",
+    "ripplesALL"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "ca1_channel",
+    "ca3_channel",
+    "channel_id",
+    "group",
+    "group_name",
+    "id",
+    "lfp_channel",
+    "location",
+    "ls_channel",
+    "ref_channel",
+    "region",
+    "ripple_detection_channel",
+    "shank_electrode_number",
+    "spike_group",
+    "theta_channel"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "hpc": 53,
+    "ls": 12,
+    "acg": 6,
+    "ms": 10
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "hippocampal formation": 64,
+    "lateral septal nucleus": 21,
+    "medial septal nucleus": 14,
+    "anterior cingulate cortex": 29
+   },
+   "session": "b\"Rat DT7, recorded with two silicon probes in the right hemisphere, one in the hippocampal formation ('hpc') and one in the anterior cingulate cortex ('acg'), "
+  },
+  {
+   "ds": "000213",
+   "version": "0.261109.2219",
+   "asset": "1631d948-2ff0-4009-96fc-3e33e7aab73c",
+   "path": "sub-DT9/sub-DT9_ses-20170525-900um-936um-170525-150124_behavior+ecephys.nwb",
+   "sha": "869f86bd3806b03ef6f827743f6069b7bf4f8ca0aac7ee160a78a099235e2c19",
+   "units": [
+    "cluster",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "id",
+    "max_waveform_channel",
+    "raw_waveform",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "unit_name"
+   ],
+   "intervals": [
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "error_per_marker",
+    "head_orientation",
+    "position",
+    "sleep_states",
+    "trial_conditions"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "LSRipples",
+    "ls_ripples"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "ca1_channel",
+    "ca3_channel",
+    "channel_id",
+    "group",
+    "group_name",
+    "id",
+    "lfp_channel",
+    "location",
+    "ls_channel",
+    "ref_channel",
+    "region",
+    "ripple_detection_channel",
+    "shank_electrode_number",
+    "spike_group",
+    "theta_channel"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "ls": 16,
+    "ca3": 57
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "lateral septal nucleus": 32,
+    "CA3 field of hippocampus": 64
+   },
+   "session": "b\"Rat DT9, recorded with two silicon probes in the right hemisphere, one in the lateral septal nucleus ('ls') and one in the CA3 field of hippocampus ('ca3'), i"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "48507af3-9fb8-4ec2-ba63-3e19b2703352",
+   "path": "sub-M01/sub-M01_ses-20240308T100000_ecephys.nwb",
+   "sha": "d85c317a5b374212b002febce4bc4cfc4509663514b2d4498d766f4c12b02806",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "intervals": [
+    "Odor Stimulus"
+   ],
+   "processing": [],
+   "acquisition": [],
+   "units/cell_area": {
+    "RSC": 201,
+    "CA3": 121,
+    "CA1": 219
+   },
+   "session": "b'Head Fix Session with Odor Stimulation'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "52b551c4-2a2f-4a87-82f5-3d804b7cb82a",
+   "path": "sub-M01/sub-M01_ses-20240312T100000_behavior+ecephys.nwb",
+   "sha": "93cba7417eca78d2c3a51987a67f396a5f36ab120c539e1448f48bd07c959761",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "intervals": [
+    "SleepStates"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "AnimalPosition",
+    "Speed"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "Best_Ripple_channel_LFP_CA1"
+   ],
+   "units/cell_area": {
+    "RSC": 142,
+    "CA1": 180,
+    "CA3": 108
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 384
+   },
+   "session": "b'Novel Maze Session with Pre and Post sleep'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "6d733831-afbf-44c2-8c46-7b3550f5e672",
+   "path": "sub-M01/sub-M01_ses-20240313T100000_behavior+ecephys.nwb",
+   "sha": "46a552e378b645fa4f3fab27efbc1fefbb924d245cc71fb1646182144e9fc29a",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "intervals": [
+    "SleepStates"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "AnimalPosition",
+    "Speed"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "Best_Ripple_channel_LFP_CA1"
+   ],
+   "units/cell_area": {
+    "CA3": 83,
+    "RSC": 54,
+    "CA1": 103
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 384
+   },
+   "session": "b'Novel Maze Session with Pre and Post sleep'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "80edb3f8-ff28-4694-9b55-7ef98b4d43dc",
+   "path": "sub-M01/sub-M01_ses-20240314T100000_behavior+ecephys.nwb",
+   "sha": "9990c8c3d307daf753adefa3aa3be13caf17eeb2312614ed681f6784c18e3e3f",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "intervals": [
+    "SleepStates"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "AnimalPosition",
+    "Speed"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "Best_Ripple_channel_LFP_CA1"
+   ],
+   "units/cell_area": {
+    "CA3": 85,
+    "RSC": 54,
+    "CA1": 83
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 384
+   },
+   "session": "b'Novel Maze Session with Pre and Post sleep'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "b597de93-315f-477c-ac3d-1b87f0f3bbe9",
+   "path": "sub-M01/sub-M01_ses-20240318T100000_behavior+ecephys.nwb",
+   "sha": "52e402de042fd85e26a95cd83c7142ed38a4df0774eddc93f92305c897ed477d",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "intervals": [
+    "SleepStates"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "AnimalPosition",
+    "Speed"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "Best_Ripple_channel_LFP_CA1"
+   ],
+   "units/cell_area": {
+    "CA3": 57,
+    "RSC": 58,
+    "CA1": 97
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 384
+   },
+   "session": "b'Novel Maze Session with Pre and Post sleep'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "a0c10954-8d63-4114-b91f-e5b0560ee2bc",
+   "path": "sub-M02/sub-M02_ses-20240226T100000_ecephys.nwb",
+   "sha": "7a8c37131254d0315ed753cb942d30f94f6466d5c6d8490e4b800319e3fc0e32",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "intervals": [
+    "Odor Stimulus"
+   ],
+   "processing": [],
+   "acquisition": [],
+   "units/cell_area": {
+    "CA1": 291,
+    "RSC": 38,
+    "CA3": 158
+   },
+   "session": "b'Head Fix Session with Odor Stimulation'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "9a3df357-88e8-48f8-b52c-4abc28e7da03",
+   "path": "sub-M02/sub-M02_ses-20240307T100000_ecephys.nwb",
+   "sha": "7f5b3f77a152515a85033502e310013cbadb70e209334ae243c086db6915244a",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "intervals": [
+    "Odor Stimulus"
+   ],
+   "processing": [],
+   "acquisition": [],
+   "units/cell_area": {
+    "CA3": 104,
+    "RSC": 163,
+    "CA1": 150
+   },
+   "session": "b'Head Fix Session with Odor Stimulation'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "1e4d5403-a8cc-4814-a904-7aff57f8cc4d",
+   "path": "sub-M02/sub-M02_ses-20240312T100000_behavior+ecephys.nwb",
+   "sha": "323e99a1ec1b028a35da8cd955f2671a1f9e1853b46622c19863424943c962db",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "intervals": [
+    "SleepStates"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "AnimalPosition",
+    "Speed"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "Best_Ripple_channel_LFP_CA1"
+   ],
+   "units/cell_area": {
+    "CA3": 21,
+    "CA1": 80,
+    "RSC": 9
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 384
+   },
+   "session": "b'Novel Maze Session with Pre and Post sleep'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "b9876bef-9508-4329-b5ed-8d9da2a3e201",
+   "path": "sub-M02/sub-M02_ses-20240313T100000_behavior+ecephys.nwb",
+   "sha": "6698cfdacd7d5c4c7830b1ae28be6877d267130eee31735201370c06f2b3cdb2",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "intervals": [
+    "SleepStates"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "AnimalPosition",
+    "Speed"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "Best_Ripple_channel_LFP_CA1"
+   ],
+   "units/cell_area": {
+    "CA1": 219,
+    "RSC": 64,
+    "CA3": 48
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 384
+   },
+   "session": "b'Novel Maze Session with Pre and Post sleep'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "0a41ffc1-8216-4663-8842-14e4222742ad",
+   "path": "sub-M02/sub-M02_ses-20240314T100000_behavior+ecephys.nwb",
+   "sha": "ab411f4b7054a19f2b796b79eb2fc3ae39beb2825053dedf61ec5b3ed0c41db3",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "intervals": [
+    "SleepStates"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "AnimalPosition",
+    "Speed"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "Best_Ripple_channel_LFP_CA1"
+   ],
+   "units/cell_area": {
+    "CA3": 44,
+    "CA1": 211,
+    "RSC": 78
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 384
+   },
+   "session": "b'Novel Maze Session with Pre and Post sleep'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "65df8973-2ee8-4e25-ac6d-e4a7a49f90ae",
+   "path": "sub-M02/sub-M02_ses-20240318T100000_behavior+ecephys.nwb",
+   "sha": "63bd1f675caf31e949098c5338d81021ae348c1b4496ed28bd0fb59af533b89a",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "intervals": [
+    "SleepStates"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "AnimalPosition",
+    "Speed"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "Best_Ripple_channel_LFP_CA1"
+   ],
+   "units/cell_area": {
+    "CA1": 98,
+    "RSC": 27,
+    "CA3": 25
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 384
+   },
+   "session": "b'Novel Maze Session with Pre and Post sleep'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "919a7252-5344-4417-b29b-e5fda1e04a35",
+   "path": "sub-M03/sub-M03_ses-20240621T100000_behavior+ecephys.nwb",
+   "sha": "2e8679a96325006fad6520d592172ae388b737a5cfc0c3eae471ae8a1f69d001",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "intervals": [
+    "SleepStates"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "AnimalPosition",
+    "Speed"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "Best_Ripple_channel_LFP_CA1"
+   ],
+   "units/cell_area": {
+    "RSC": 87,
+    "CA1": 104,
+    "CA3": 56
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 384
+   },
+   "session": "b'Novel Maze Session with Pre and Post sleep'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "4849251b-a219-4d77-beed-b5a176a0b718",
+   "path": "sub-M03/sub-M03_ses-20240622T100000_behavior+ecephys.nwb",
+   "sha": "c097308c6104f4c513a702123eca9216836c247723cc7473ad002d744a05c3e3",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "intervals": [
+    "SleepStates"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "AnimalPosition",
+    "Speed"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "Best_Ripple_channel_LFP_CA1"
+   ],
+   "units/cell_area": {
+    "RSC": 82,
+    "CA3": 55,
+    "CA1": 100
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 384
+   },
+   "session": "b'Novel Maze Session with Pre and Post sleep'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "605ae4d4-454b-435b-97ef-84518ce63932",
+   "path": "sub-M03/sub-M03_ses-20240623T100000_behavior+ecephys.nwb",
+   "sha": "f4d1526b88f555a3adbddf91d9bf00acf636c1794933dfab14db6f03c4cb69cf",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "intervals": [
+    "SleepStates"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "AnimalPosition",
+    "Speed"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "Best_Ripple_channel_LFP_CA1"
+   ],
+   "units/cell_area": {
+    "RSC": 89,
+    "CA3": 70,
+    "CA1": 160
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 384
+   },
+   "session": "b'Novel Maze Session with Pre and Post sleep'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "8e53f59f-4280-47f0-a208-5f26e498f561",
+   "path": "sub-M03/sub-M03_ses-20240624T100000_behavior+ecephys.nwb",
+   "sha": "12202f597c04c76c131ed1e8aaf0afbbe2af256daf31dc4b45a64ef0ef633845",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "intervals": [
+    "SleepStates"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "AnimalPosition",
+    "Speed"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "Best_Ripple_channel_LFP_CA1"
+   ],
+   "units/cell_area": {
+    "RSC": 79,
+    "CA3": 63,
+    "CA1": 140
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 384
+   },
+   "session": "b'Novel Maze Session with Pre and Post sleep'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "ecf6c755-70f4-4b29-aeeb-21c959afcf0b",
+   "path": "sub-M05/sub-M05_ses-20240727T100000_ecephys.nwb",
+   "sha": "fc9d4d0e45d4ce350dfb9f78ae79eb7760b7f7094a82bef598e9bab23b13b519",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "intervals": [
+    "Odor Stimulus"
+   ],
+   "processing": [],
+   "acquisition": [],
+   "units/cell_area": {
+    "RSC": 110,
+    "CA1": 82,
+    "CA3": 122
+   },
+   "session": "b'Head Fix Session with Odor Stimulation'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "7b927436-b056-4114-85af-2ef4c75582b6",
+   "path": "sub-M05/sub-M05_ses-20240729T100000_behavior+ecephys.nwb",
+   "sha": "cea6a9ee049b8fd7257a184bf1538dc46b1ba17134f8d407a507caed80b0d22f",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "intervals": [
+    "SleepStates"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "AnimalPosition",
+    "Speed"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "Best_Ripple_channel_LFP_CA1"
+   ],
+   "units/cell_area": {
+    "RSC": 135,
+    "CA1": 88,
+    "CA3": 149
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 384
+   },
+   "session": "b'Novel Maze Session with Pre and Post sleep'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "8a373385-fad5-40e8-b582-a555fddc57ae",
+   "path": "sub-M05/sub-M05_ses-20240730T100000_behavior+ecephys.nwb",
+   "sha": "a3c84e252281b587be301d0075f517c119d48454fc09e436aacdfaf1e5489bf1",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "intervals": [
+    "SleepStates"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "AnimalPosition",
+    "Speed"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "Best_Ripple_channel_LFP_CA1"
+   ],
+   "units/cell_area": {
+    "RSC": 93,
+    "CA1": 57,
+    "CA3": 128
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 384
+   },
+   "session": "b'Novel Maze Session with Pre and Post sleep'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "091bc936-b149-4598-b89a-e9db45499a69",
+   "path": "sub-M05/sub-M05_ses-20240731T100000_behavior+ecephys.nwb",
+   "sha": "d3f4604874f944fce2cdfc1eeb2e3e6e76a9d4a1fdd0e4f3ace4078c441a250a",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "intervals": [
+    "SleepStates"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "AnimalPosition",
+    "Speed"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "Best_Ripple_channel_LFP_CA1"
+   ],
+   "units/cell_area": {
+    "RSC": 87,
+    "CA1": 74,
+    "CA3": 156
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 384
+   },
+   "session": "b'Novel Maze Session with Pre and Post sleep'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "80545ae4-e6cf-4598-a2e5-d66dbbb2fdcb",
+   "path": "sub-NN-syn-M02/sub-NN-syn-M02_ses-20230504T100000_ecephys.nwb",
+   "sha": "c975613e67decc7d83a85267cbff4f05d1bdbd155a149401c47970fff7321168",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "processing": [
+    "ecephys"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "Best_Ripple_channel_LFP_CA1"
+   ],
+   "units/cell_area": {
+    "CA3": 32,
+    "CA1": 155,
+    "DG": 44,
+    "CA2": 13,
+    "cortex": 10
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 384
+   },
+   "session": "b'Head-fix SiNAPS Recording'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "006d3cdf-5c66-4b2b-b972-e1f7128eccaf",
+   "path": "sub-NN-syn-M05/sub-NN-syn-M05_ses-20230601T100000_ecephys.nwb",
+   "sha": "a4ca4d41b887ad44373a4497346f762170972068839376daab28a0a455a97aed",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "processing": [
+    "ecephys"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "Best_Ripple_channel_LFP_CA1"
+   ],
+   "units/cell_area": {
+    "CA1": 65,
+    "CA2": 35,
+    "DG": 29,
+    "CA3": 26,
+    "cortex": 32
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 384
+   },
+   "session": "b'Head-fix SiNAPS Recording'"
+  },
+  {
+   "ds": "001695",
+   "version": "0.260319.2023",
+   "asset": "3fe7b856-a97e-4033-a0fa-efa21c5cd67f",
+   "path": "sub-NN-syn-M05/sub-NN-syn-M05_ses-20230607T100000_ecephys.nwb",
+   "sha": "d9ac669ee6867d34775ff08102782d7c3572cc4d53d303ffd5ec81ebdb0cc618",
+   "units": [
+    "ab_ratio",
+    "acg",
+    "acg_index",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "burstIndex_Mizuseki2012",
+    "cell_area",
+    "cell_type",
+    "cv2",
+    "firing_rate",
+    "id",
+    "maxWaveformCh",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "troughToPeak",
+    "waveforms",
+    "waveforms_index",
+    "x_position_probe",
+    "y_position_probe"
+   ],
+   "processing": [
+    "ecephys"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "filtering",
+    "group",
+    "group_name",
+    "id",
+    "imp",
+    "location",
+    "x",
+    "y",
+    "z"
+   ],
+   "lfp": [
+    "Best_Ripple_channel_LFP_CA1"
+   ],
+   "units/cell_area": {
+    "CA3": 32,
+    "CA2": 32,
+    "cortex": 32,
+    "CA1": 92,
+    "DG": 43
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 384
+   },
+   "session": "b'Head-fix SiNAPS Recording'"
+  },
+  {
+   "ds": "002096",
+   "version": "0.261125.1917",
+   "asset": "ed400b26-a006-463d-8892-8c78193f4864",
+   "path": "sub-CP12/sub-CP12_ses-CP12-250530-090211_ecephys.nwb",
+   "sha": "77ffb12e61ce4aab82488af3af891d50afa4796b4a842aff8a161e97df2572c9",
+   "units": [
+    "ab_ratio",
+    "acg_asymptote",
+    "acg_c",
+    "acg_d",
+    "acg_fit_rsquare",
+    "acg_h",
+    "acg_refrac",
+    "acg_tau_burst",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "brainRegion",
+    "burstIndex_Doublets",
+    "burstIndex_Mizuseki2012",
+    "burstIndex_Royer2012",
+    "cluID",
+    "clu_id",
+    "cv2",
+    "deepSuperficial",
+    "deepSuperficialDistance",
+    "electrodeGroup",
+    "firingRate",
+    "firingRateCV",
+    "firingRateGiniCoeff",
+    "firingRateISI",
+    "firingRateInstability",
+    "group_id",
+    "id",
+    "maxWaveformCh",
+    "maxWaveformCh1",
+    "maxWaveformChannelOrder",
+    "peakVoltage",
+    "peakVoltage_expFit",
+    "peakVoltage_expFitLengthConstant",
+    "phy_amp",
+    "phy_maxWaveformCh1",
+    "polarity",
+    "population_modIndex",
+    "putativeCellType",
+    "refractoryPeriodViolation",
+    "ripples_modulationIndex",
+    "ripples_modulationPeakResponseTime",
+    "ripples_modulationRatio",
+    "ripples_modulationSignificanceLevel",
+    "shankID",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "total",
+    "trilat_x",
+    "trilat_y"
+   ],
+   "intervals": [
+    "epochs",
+    "ripples",
+    "sleep_states"
+   ],
+   "processing": [
+    "ecephys"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "bad_channel",
+    "channel_name",
+    "group",
+    "group_name",
+    "id",
+    "location",
+    "rel_x",
+    "rel_y",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "ElectricalSeriesLFP"
+   ],
+   "units/brainRegion": {
+    "Unknown": 16
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 32
+   },
+   "session": "b'Free behavior recording from dorsal CA1 of the hippocampus on the day of intraventricular saline (SAL) infusion.'"
+  },
+  {
+   "ds": "002096",
+   "version": "0.261125.1917",
+   "asset": "b44ea42b-e34c-425b-9386-885df45a9c08",
+   "path": "sub-CP19/sub-CP19_ses-CP19-260415-090924_ecephys.nwb",
+   "sha": "f10077a6ff624414a81cb9bee8001674786faa2afabcb2542f958b4a9fb4c5df",
+   "units": [
+    "ab_ratio",
+    "acg_asymptote",
+    "acg_c",
+    "acg_d",
+    "acg_fit_rsquare",
+    "acg_h",
+    "acg_refrac",
+    "acg_tau_burst",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "brainRegion",
+    "burstIndex_Doublets",
+    "burstIndex_Mizuseki2012",
+    "burstIndex_Royer2012",
+    "cluID",
+    "clu_id",
+    "cv2",
+    "deepSuperficial",
+    "deepSuperficialDistance",
+    "electrodeGroup",
+    "firingRate",
+    "firingRateCV",
+    "firingRateGiniCoeff",
+    "firingRateISI",
+    "firingRateInstability",
+    "group_id",
+    "id",
+    "maxWaveformCh",
+    "maxWaveformCh1",
+    "maxWaveformChannelOrder",
+    "peakVoltage",
+    "peakVoltage_expFit",
+    "peakVoltage_expFitLengthConstant",
+    "phy_amp",
+    "phy_maxWaveformCh1",
+    "polarity",
+    "population_modIndex",
+    "putativeCellType",
+    "refractoryPeriodViolation",
+    "ripples_modulationIndex",
+    "ripples_modulationPeakResponseTime",
+    "ripples_modulationRatio",
+    "ripples_modulationSignificanceLevel",
+    "shankID",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "total",
+    "trilat_x",
+    "trilat_y"
+   ],
+   "intervals": [
+    "epochs",
+    "ripples",
+    "sleep_states"
+   ],
+   "processing": [
+    "ecephys"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "bad_channel",
+    "channel_name",
+    "group",
+    "group_name",
+    "id",
+    "location",
+    "rel_x",
+    "rel_y",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "ElectricalSeriesLFP"
+   ],
+   "units/brainRegion": {
+    "Unknown": 16
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 128
+   },
+   "session": "b'Free behavior recording from dorsal CA1 of the hippocampus on the day after intraventricular saline (SAL) infusion.'"
+  },
+  {
+   "ds": "002096",
+   "version": "0.261125.1917",
+   "asset": "03936380-3c6e-4a00-83c0-b45ca4bd1908",
+   "path": "sub-CP9/sub-CP9_ses-CP9-250501-114745_ecephys.nwb",
+   "sha": "1d3fae86082dfd50abf9e2407bd3b517c98563b4c1193d4bd4ab56e79452a3dc",
+   "units": [
+    "ab_ratio",
+    "acg_asymptote",
+    "acg_c",
+    "acg_d",
+    "acg_fit_rsquare",
+    "acg_h",
+    "acg_refrac",
+    "acg_tau_burst",
+    "acg_tau_decay",
+    "acg_tau_rise",
+    "brainRegion",
+    "burstIndex_Doublets",
+    "burstIndex_Mizuseki2012",
+    "burstIndex_Royer2012",
+    "cluID",
+    "clu_id",
+    "cv2",
+    "deepSuperficial",
+    "deepSuperficialDistance",
+    "electrodeGroup",
+    "firingRate",
+    "firingRateCV",
+    "firingRateGiniCoeff",
+    "firingRateISI",
+    "firingRateInstability",
+    "group_id",
+    "id",
+    "maxWaveformCh",
+    "maxWaveformCh1",
+    "maxWaveformChannelOrder",
+    "peakVoltage",
+    "peakVoltage_expFit",
+    "peakVoltage_expFitLengthConstant",
+    "phy_amp",
+    "phy_maxWaveformCh1",
+    "polarity",
+    "population_modIndex",
+    "putativeCellType",
+    "refractoryPeriodViolation",
+    "ripples_modulationIndex",
+    "ripples_modulationPeakResponseTime",
+    "ripples_modulationRatio",
+    "ripples_modulationSignificanceLevel",
+    "shankID",
+    "spike_times",
+    "spike_times_index",
+    "thetaModulationIndex",
+    "total",
+    "trilat_x",
+    "trilat_y"
+   ],
+   "intervals": [
+    "ripples",
+    "sleep_states"
+   ],
+   "processing": [
+    "ecephys"
+   ],
+   "processing/ecephys": [
+    "LFP"
+   ],
+   "acquisition": [],
+   "general/extracellular_ephys/electrodes": [
+    "bad_channel",
+    "channel_name",
+    "group",
+    "group_name",
+    "id",
+    "location",
+    "rel_x",
+    "rel_y",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "ElectricalSeriesLFP"
+   ],
+   "units/brainRegion": {
+    "Unknown": 67
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "CA1": 64
+   },
+   "session": "b'Free behavior recording from dorsal CA1 of the hippocampus on the day after intraventricular Asunaprevir (ASV) infusion.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "86cc219a-3ec8-46be-942f-5037d8dbd861",
+   "path": "sub-YutaMouse39/sub-YutaMouse39_ses-YutaMouse39-150729_behavior+ecephys.nwb",
+   "sha": "b91ab7f58a7844aff346fde39170b079cc51e6572c57ac8228e91894864e71d7",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys",
+    "events"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "unknown": 3,
+    "CA3": 12,
+    "DG": 17
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "4eb943cc-1c34-4ea2-be7e-f13f48cabf65",
+   "path": "sub-YutaMouse39/sub-YutaMouse39_ses-YutaMouse39-150730_behavior+ecephys.nwb",
+   "sha": "a2db9ddbd10349976b8133c28702fae8df149ca39a82c6a4af35c02b2033ece4",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys",
+    "events"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 19,
+    "unknown": 1,
+    "DG": 27
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "b0d9d8cc-2da5-4f55-a644-aedc5bd3785b",
+   "path": "sub-YutaMouse39/sub-YutaMouse39_ses-YutaMouse39-150731_behavior+ecephys.nwb",
+   "sha": "f624518bb241d7eef5c4aa0e10dfbeb3a20082ff491e097720a6ac5407a78205",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys",
+    "events"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 15,
+    "DG": 33,
+    "unknown": 1
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "8e607018-2a1d-4290-8bb2-4d9f127e2c62",
+   "path": "sub-YutaMouse39/sub-YutaMouse39_ses-YutaMouse39-150803_behavior+ecephys.nwb",
+   "sha": "03f4714efd771a5db3d5cd1c2ab5a014be2c3bf618e8c995f9d550ef8180fa9e",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys",
+    "events"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 15,
+    "DG": 26
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "6e924707-5577-49c7-8ba8-efbfacfa9bed",
+   "path": "sub-YutaMouse41/sub-YutaMouse41_ses-YutaMouse41-150830_behavior+ecephys.nwb",
+   "sha": "21a3538a1fec13270d29751635d77be14b5ad4dac1a329d5de58be735458a09c",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 21,
+    "DG": 10
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "49540e68-b7b3-4e4c-b2a6-22790fccec17",
+   "path": "sub-YutaMouse41/sub-YutaMouse41_ses-YutaMouse41-150831_behavior+ecephys.nwb",
+   "sha": "e9037e611052bd48b25ae8b3c79c36517d173a88a63ac5ac1f3793ec9f50e0a4",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 9,
+    "DG": 39,
+    "unknown": 2
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "b77920c6-b91f-4257-88d9-9aa926263064",
+   "path": "sub-YutaMouse41/sub-YutaMouse41_ses-YutaMouse41-150901_behavior+ecephys.nwb",
+   "sha": "78b545cb7b3ac3f5c348b8d3be0afcacc7f86d405c24e9c61a6739757fb13158",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 10,
+    "DG": 36
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "95163345-1733-4402-a618-528706953677",
+   "path": "sub-YutaMouse41/sub-YutaMouse41_ses-YutaMouse41-150902_behavior+ecephys.nwb",
+   "sha": "e5140e00e68c28c46240d3273824e30b7f45ba4ea3cfadd415ada41edea8b8f6",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ElectricalSeries",
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 8,
+    "DG": 64,
+    "unknown": 1
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "05a469c7-0771-4399-8b9a-40054b1daa4f",
+   "path": "sub-YutaMouse41/sub-YutaMouse41_ses-YutaMouse41-150903_behavior+ecephys.nwb",
+   "sha": "051b50fa4978b0ec7118116a9f7fe46a5dd4a06f115fae19f12483d519d97a12",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ElectricalSeries",
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 7,
+    "DG": 49,
+    "unknown": 2
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "fb3bf8e0-6f00-4c3b-9aab-cff012ff3ab9",
+   "path": "sub-YutaMouse41/sub-YutaMouse41_ses-YutaMouse41-150908_behavior+ecephys.nwb",
+   "sha": "f4214e697296ff6dc79367fc4078e9d05036c337c879adf0561c807653210984",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ElectricalSeries",
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 5,
+    "DG": 55
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "d4a69a89-0841-4632-a3ee-149eb3dc12af",
+   "path": "sub-YutaMouse41/sub-YutaMouse41_ses-YutaMouse41-150909_behavior+ecephys.nwb",
+   "sha": "bcfa7f6e1bc887dca2e94053c3153646babe49c1ad93ce8bbfd20009b7e0619e",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ElectricalSeries",
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 24,
+    "DG": 58
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "2c9f51f6-de11-4029-88f6-d9b34b7b7692",
+   "path": "sub-YutaMouse41/sub-YutaMouse41_ses-YutaMouse41-150910_behavior+ecephys.nwb",
+   "sha": "c67a46d105594588b043885a945fcd674efa8f43ad7c11f634c22a2a839cb8f0",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ElectricalSeries",
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 51,
+    "DG": 22,
+    "unknown": 2
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "19ecae5e-dbbe-4467-95d7-315db5a6bd8c",
+   "path": "sub-YutaMouse41/sub-YutaMouse41_ses-YutaMouse41-150911_behavior+ecephys.nwb",
+   "sha": "f695f935237beeb8b921526e189f3a4a45e6d63325b59b74609070f80ecfe19a",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ElectricalSeries",
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 50,
+    "DG": 15,
+    "unknown": 1
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "69e75af6-3d8f-4cd9-bb5d-acfc2888f432",
+   "path": "sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151104_behavior+ecephys.nwb",
+   "sha": "3c9196078f492becf97932d3301361cdd00fe9864ccbb746d5b8c639db42c172",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 15,
+    "unknown": 7,
+    "DG": 32
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "413cbceb-8b18-430a-b481-48ee5d66f29b",
+   "path": "sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151105_behavior+ecephys.nwb",
+   "sha": "f432743761ad873490dd514bee99ff3b714415d80d23e9e73fddbd92e7528a1e",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ElectricalSeries",
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 15,
+    "unknown": 6,
+    "DG": 34
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "50f71a67-a443-48fc-8a79-573e520819a0",
+   "path": "sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151106_behavior+ecephys.nwb",
+   "sha": "c485459f3882d4ea6ceda7ce4b4e681957d3a616ba54f51bf6bb7ad2a906cf3e",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 15,
+    "unknown": 3,
+    "DG": 43
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "f0c11f24-5627-48e6-b69c-132b568e9920",
+   "path": "sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151108_behavior+ecephys.nwb",
+   "sha": "a7f703a11037114a63036844684e0e650335149aad13f810259d02bb15aa33c8",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ElectricalSeries",
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 19,
+    "unknown": 3,
+    "DG": 34
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "636cf2d5-458c-492d-bca1-e647402ffa53",
+   "path": "sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151109_ecephys.nwb",
+   "sha": "dcb94d3894e7141ef21b960dc6e30d36afa844646008427ae55893eb993d0de7",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "light_pulses"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 34,
+    "unknown": 4,
+    "DG": 41
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "be86f15f-3270-486a-8b80-e14d1fd7d215",
+   "path": "sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151110_ecephys.nwb",
+   "sha": "4ef2a51842280f35e359d714640f8a153e858fdca34e8b6223788833f96c9186",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "light_pulses"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ElectricalSeries",
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 27,
+    "unknown": 3,
+    "DG": 37
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "4d59d216-ca6b-446b-adca-834e0628ad73",
+   "path": "sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151111_ecephys.nwb",
+   "sha": "9a249deae0514f87917f15d8154300735d0c2c628aaa5ca4b5d35905746f92ee",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "light_pulses"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ElectricalSeries",
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 41,
+    "unknown": 2,
+    "DG": 28
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "0a38ae06-578b-4c5d-b8a3-e64d4256a794",
+   "path": "sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151112_behavior+ecephys.nwb",
+   "sha": "7bb4cc2a23642477495357cca501e631766f3db1b34af0418e060576d42d39b2",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ElectricalSeries",
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 41,
+    "unknown": 3,
+    "DG": 37
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "7006cf53-6665-4585-9292-2c49c77450e2",
+   "path": "sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151113_behavior+ecephys.nwb",
+   "sha": "0829bafea076406671b69da346453224f2941f777a70f6458b39f6820869b9dd",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 38,
+    "unknown": 3,
+    "DG": 28
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "a7cc12a4-ab55-4c78-a1e4-d481881664d8",
+   "path": "sub-YutaMouse54/sub-YutaMouse54_ses-YutaMouse54-160702_behavior+ecephys.nwb",
+   "sha": "f66eca3d20a1368c1ac2f20f7726aa45ccf367f8c285281ed43a452f984f63a2",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "light_pulses"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ElectricalSeries",
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 36,
+    "DG": 37,
+    "unknown": 21
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "4f204d27-4e78-4f89-8973-206e9d046fae",
+   "path": "sub-YutaMouse54/sub-YutaMouse54_ses-YutaMouse54b160701_behavior+ecephys.nwb",
+   "sha": "f09288dc67d23fcdd44a2af308776b3ae4fbe4a81a0709c29b1c1c7fe8df657e",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "light_pulses"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 17,
+    "DG": 37,
+    "unknown": 14
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b\"Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3. This is the second recording session of t"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "587ba99f-e634-40ca-a702-a6ab53f445ef",
+   "path": "sub-YutaMouse54/sub-YutaMouse54_ses-YutaMouse54b160702_behavior+ecephys.nwb",
+   "sha": "e9ce1ffda5eae142476b237b0b20a12cd9d1471aeb0791837232207775739fe9",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "light_pulses"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 47,
+    "DG": 37,
+    "unknown": 24
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b\"Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3. This is the second recording session of t"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "c3e2face-a123-4b02-8585-19a834fd4801",
+   "path": "sub-YutaMouse55/sub-YutaMouse55_ses-YutaMouse55-160906_ecephys.nwb",
+   "sha": "d97a4a00eff2a3668cfad36d4431f693b665e48a9c08a19656d46013f57a9c4e",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "light_pulses"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 16,
+    "DG": 16
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "323bba79-83ee-4454-8568-99cda02f4eb4",
+   "path": "sub-YutaMouse55/sub-YutaMouse55_ses-YutaMouse55-160907_behavior+ecephys.nwb",
+   "sha": "1dbf71ff8decdb98dece634730c35520a27c6966cac1ce759dae2b7fec4b8fbf",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 9,
+    "DG": 11
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "c3020f08-c0f6-4ffc-8fd0-dced8769107d",
+   "path": "sub-YutaMouse55/sub-YutaMouse55_ses-YutaMouse55-160908_behavior+ecephys.nwb",
+   "sha": "a30b2350841876076197d0bc8e8842fea95a9366ed1b408cbbf98ee39dd316ce",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 6,
+    "DG": 13
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "a7ad4317-43a3-4024-99b8-cbcfa8709f1c",
+   "path": "sub-YutaMouse55/sub-YutaMouse55_ses-YutaMouse55-160910_behavior+ecephys.nwb",
+   "sha": "62fa97dc08f92ba5f1b2506e9a57795b8e7c68c618c9056e5e2050b37fa27cfa",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 18,
+    "DG": 15
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "ba16fa13-d7f7-43f5-946b-db5352c92834",
+   "path": "sub-YutaMouse55/sub-YutaMouse55_ses-YutaMouse55b160907_behavior+ecephys.nwb",
+   "sha": "547781685fa9a2cd71c91d3d4e96c3ab56617c836dfebf01ced175e820c9233f",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 6,
+    "DG": 9
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b\"Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3. This is the second recording session of t"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "23da9f6d-7a04-4748-b051-a5f11bf404d9",
+   "path": "sub-YutaMouse56/sub-YutaMouse56_ses-YutaMouse56-160911_behavior+ecephys.nwb",
+   "sha": "d9b7ed52a4d0960d15e34ee3926131baf6ce3782fd18cfd505caafdf712d4558",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 20,
+    "DG": 55,
+    "unknown": 7
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "0ea6263e-cb56-483c-8334-6ae5fffce467",
+   "path": "sub-YutaMouse56/sub-YutaMouse56_ses-YutaMouse56-160912_behavior+ecephys.nwb",
+   "sha": "e4bdf4f4fe5a065e02cfeed423eaeb90e294d90ba1b3a1d135c9c0672c1156f6",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "DG": 64,
+    "CA3": 10,
+    "unknown": 10
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "661cada2-8266-4277-89fe-40d899678dd2",
+   "path": "sub-YutaMouse56/sub-YutaMouse56_ses-YutaMouse56-160915_behavior+ecephys.nwb",
+   "sha": "c31744051617fdd02f0786bb1d9c8d5dfa1ddd5f61ed56a40aad6c8f73327d2f",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "open_field_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 25,
+    "DG": 7,
+    "unknown": 1
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b'Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3.'"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "c8056e82-8338-4edb-ab7c-ef4eb489a612",
+   "path": "sub-YutaMouse57/sub-YutaMouse57_ses-YutaMouse57-161004_behavior+ecephys.nwb",
+   "sha": "e17fa3b5f5ee30fcb28157c074d157f6bbc7e26043995ac5f7fbf78c75d78ddf",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 14,
+    "DG": 14
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b\"Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3. This mouse is not part of Senzai and Buzs"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "bb0624f1-3b1c-434b-91c9-eadbb22ebad5",
+   "path": "sub-YutaMouse57/sub-YutaMouse57_ses-YutaMouse57-161006_behavior+ecephys.nwb",
+   "sha": "fcaee71b6bc4acc0d5f98cba56e0130b2f2915834032daee20b47c1f2dec8150",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 16,
+    "DG": 29
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b\"Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3. This mouse is not part of Senzai and Buzs"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "37731998-3fd3-4e43-9c5b-88208833e3ed",
+   "path": "sub-YutaMouse57/sub-YutaMouse57_ses-YutaMouse57-161007_behavior+ecephys.nwb",
+   "sha": "808489c75fb52216448d073bb5fcee3ae3a436a9b3154a3c3b02f90a5c9ade75",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 21,
+    "DG": 60
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b\"Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3. This mouse is not part of Senzai and Buzs"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "f4b506ff-9a93-492b-851d-dca95743b022",
+   "path": "sub-YutaMouse57/sub-YutaMouse57_ses-YutaMouse57-161010_behavior+ecephys.nwb",
+   "sha": "04517cb615c9d4821af7aa0f262ed9e7434f9e2d44ac88cf0a706e91bcc8ab91",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "CA3": 20,
+    "DG": 50,
+    "unknown": 3
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b\"Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3. This mouse is not part of Senzai and Buzs"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "375cbd1f-9b14-4b9e-9f72-57a9d033bc7e",
+   "path": "sub-YutaMouse57/sub-YutaMouse57_ses-YutaMouse57-161011_behavior+ecephys.nwb",
+   "sha": "e6ba8a77a6c627b1a3853a02ac8cd6b6292e9dac20f6a732093b0465b72d8ff9",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "unknown": 10,
+    "CA3": 33,
+    "DG": 50
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b\"Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3. This mouse is not part of Senzai and Buzs"
+  },
+  {
+   "ds": "000003",
+   "version": "0.261122.2143",
+   "asset": "2cd188ba-a830-4fe9-a865-e6b4aeab5668",
+   "path": "sub-YutaMouse57/sub-YutaMouse57_ses-YutaMouse57-161013_behavior+ecephys.nwb",
+   "sha": "3d7a0227f4dd390f5157d1133152b99a7df7e86651f363c27d68140fee84ec23",
+   "units": [
+    "ACGquality",
+    "UnitStability",
+    "cell_type",
+    "cluster_id",
+    "damaged_waveforms",
+    "drd2_tagged",
+    "electrode_group",
+    "electrodes",
+    "electrodes_index",
+    "global_id",
+    "id",
+    "pomc_tagged",
+    "region",
+    "shank",
+    "spike_times",
+    "spike_times_index",
+    "sst_tagged",
+    "waveforms",
+    "waveforms_index",
+    "waveforms_index_index"
+   ],
+   "intervals": [
+    "epochs",
+    "light_pulses",
+    "trials"
+   ],
+   "processing": [
+    "behavior",
+    "ecephys"
+   ],
+   "processing/behavior": [
+    "brain_states",
+    "side_arm_angle",
+    "t_maze_position"
+   ],
+   "processing/ecephys": [
+    "LFP",
+    "dentate_spikes",
+    "monosynaptic_connections",
+    "zero_lag_synchrony"
+   ],
+   "acquisition": [
+    "ch_SsolL",
+    "ch_SsolR",
+    "ch_arm",
+    "ch_dig1",
+    "ch_dig2",
+    "ch_entL",
+    "ch_entR",
+    "ch_solL",
+    "ch_solR",
+    "ch_wait",
+    "led0_position",
+    "led1_position"
+   ],
+   "general/extracellular_ephys/electrodes": [
+    "channel_id",
+    "group",
+    "group_name",
+    "hilus_reference",
+    "id",
+    "location",
+    "shank_electrode_number"
+   ],
+   "lfp": [
+    "lfp"
+   ],
+   "units/region": {
+    "unknown": 20,
+    "CA3": 40,
+    "DG": 9
+   },
+   "general/extracellular_ephys/electrodes/location": {
+    "Hippocampal region": 64
+   },
+   "session": "b\"Recording in the home cage, the circular T-maze or an open field, from a silicon probe in the dentate gyrus and CA3. This mouse is not part of Senzai and Buzs"
+  }
+ ]
+}

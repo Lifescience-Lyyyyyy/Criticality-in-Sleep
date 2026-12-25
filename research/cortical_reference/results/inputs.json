@@ -1,0 +1,21 @@
+{
+  "research/paired_regions/screen.py": "7532b30d554f54dc401b69ed14402015f553683c92a1abcac2390ea9c5517425",
+  "research/paired_regions/survey.py": "0bed09e78b5bcd0e3a31365a3c996424231b28b4cb7334884a33bdcfd0c96f8c",
+  "research/slow_gain/results/reserved.json": "3b59e6158e53f0c23629a108c52f3c94a7e5531e0f2b3416f539f67aa868c3a7",
+  "research/paired_regions/results/screen.json": "689cecf76ddbed636b74fc8533d5ef66add43fac437f478758796406d3e302ed",
+  "research/dg_steps/extract.py": "76bab39996f9319e09082c35155b71f6e52fa252adcfa00678cc287b6f58ff9d",
+  "research/dg_steps/plan.py": "3a93d5a2384dd6bd2c99b10c8434c5b3b319df9bc41093b41aeb8179cbfc2ade",
+  "research/dg_steps/results/inventory.json": "9f0b8e53cdd48a66fa1c466f986fe8ae62ba26c036c82d519bd202e3f9eed8eb",
+  "research/shared_rate/results/pairs.json": "50ce1188dcf8791ee9a91843a176e510961280a5d104f7d95a178dc610124c2b",
+  "research/shared_rate/pairs.py": "57e438f42ee856026e5adb3280d90141920f5617271d833d0cbdf148dba855ea",
+  "research/shared_rate/results/channels.json": "ea281183701aa1a6c575336f467c929aedbbbe47340002174f6dac2aacede937",
+  "research/shared_rate/results/mapping.json": "96233242aa8d1ca75fcf9848d413ef70b77c248e989ed768b317fbc66cd525f9",
+  "research/dg_steps/results/external.json": "e464bc86f3b634f6f3762bc9c256aa83c70a59199e6964724e748897ed556f3a",
+  "research/slow_gain/results/slow.csv": "312b9f630fa5609b3e3560cb8d7812dfb7eee163ab8ca8e9f7e1ae1690376b03",
+  "research/slow_reference/response.py": "9e48c4667f31e15e92f6cdd9b5a0cbc1038317f8c514b96fc1b7ea79a620f627",
+  "research/slow_reference/score.py": "fcfa80835ff9c111b3cccb93f9145566573048285ea7287bea03a2148524b75f",
+  "research/slow_reference/aligned.py": "09b623ba0254a4379d51608724c4fbb7c40587a97a8f1cb88e825f21783af19b",
+  "research/slow_reference/results/reference.json": "bdc7e78e16f5742b2a5ff2f8f6acdc0a8d49a0dfef18eceb456745df40ab3e94",
+  "research/slow_reference/results/fields_animals.csv": "c30009099836c67a4569ac9be27081c6cf40f042c0fbfcf78c74eac8a0db16a4",
+  "research/slow_reference/results/animals.csv": "9d65ace7df171cb8916cf9e07e7bac1ae0de44d50b96e74c3171db73e7d1d170"
+}

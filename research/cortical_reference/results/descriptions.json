@@ -1,0 +1,1399 @@
+{
+ "search": {
+  "sleep": [
+   "000041",
+   "000044",
+   "000056",
+   "000059",
+   "000061",
+   "000065",
+   "000166",
+   "000213",
+   "000218",
+   "000233",
+   "000451",
+   "000552",
+   "000568",
+   "000718",
+   "000939",
+   "000978",
+   "000987",
+   "001695",
+   "001699",
+   "001888",
+   "002096",
+   "002182"
+  ],
+  "dentate": [
+   "000003",
+   "000030",
+   "000165",
+   "001044",
+   "001212",
+   "001545"
+  ],
+  "NREM": [
+   "000003",
+   "000044",
+   "000059",
+   "000213",
+   "000218",
+   "000552",
+   "000939",
+   "000987",
+   "001888",
+   "002096"
+  ],
+  "hippocampus cortex": [
+   "000030",
+   "000065",
+   "000233",
+   "000447",
+   "000451",
+   "000457",
+   "000469",
+   "000574",
+   "000623",
+   "000638",
+   "000673",
+   "000687",
+   "000690",
+   "000693",
+   "000696",
+   "000728",
+   "000774",
+   "000978",
+   "001371",
+   "001539",
+   "001701",
+   "001958",
+   "002092"
+  ]
+ },
+ "records": [
+  {
+   "id": "000003",
+   "version": "0.261122.2143",
+   "name": "Physiological Properties and Behavioral Correlates of Hippocampal Granule Cells and Mossy Cells",
+   "nwb": 101,
+   "tags": [
+    "ca3",
+    "dentate",
+    "granule",
+    "hippocampal",
+    "lfp",
+    "spike",
+    "spikes"
+   ],
+   "length": 889
+  },
+  {
+   "id": "000021",
+   "version": "0.251116.2246",
+   "name": "Allen Institute - Visual Coding - Neuropixels (Brain Observatory 1.1 Stimulus Set)",
+   "nwb": 214,
+   "tags": [],
+   "length": 349
+  },
+  {
+   "id": "000022",
+   "version": "0.251116.2247",
+   "name": "Allen Institute - Visual Coding - Neuropixels (Functional Connectivity Stimulus Set)",
+   "nwb": 169,
+   "tags": [],
+   "length": 455
+  },
+  {
+   "id": "000028",
+   "version": "draft",
+   "name": "Simulated cortical Neuropixels recording with ground truth",
+   "nwb": 3,
+   "tags": [
+    "neocortical",
+    "spiking"
+   ],
+   "length": 363
+  },
+  {
+   "id": "000030",
+   "version": "draft",
+   "name": "Allen Brain Observatory Neuropixels recording",
+   "nwb": 0,
+   "tags": [
+    "ca1",
+    "cortex",
+    "dentate",
+    "hippocampus"
+   ],
+   "length": 448
+  },
+  {
+   "id": "000040",
+   "version": "draft",
+   "name": "Neuropixels recordings in mouse visual system",
+   "nwb": 0,
+   "tags": [],
+   "length": 107
+  },
+  {
+   "id": "000041",
+   "version": "0.261104.0300",
+   "name": "Network Homeostasis and State Dynamics of Neocortical Sleep",
+   "nwb": 22,
+   "tags": [
+    "cortices",
+    "lfp",
+    "sleep",
+    "spikes"
+   ],
+   "length": 677
+  },
+  {
+   "id": "000044",
+   "version": "0.261106.0236",
+   "name": "Diversity in neural firing dynamics supports both rigid and learned hippocampal sequences",
+   "nwb": 8,
+   "tags": [
+    "ca1",
+    "hippocampal",
+    "lfp",
+    "sleep"
+   ],
+   "length": 1368
+  },
+  {
+   "id": "000053",
+   "version": "0.210819.0345",
+   "name": "Recordings from medial entorhinal cortex during linear track and open exploration",
+   "nwb": 359,
+   "tags": [
+    "cortex",
+    "entorhinal"
+   ],
+   "length": 333
+  },
+  {
+   "id": "000054",
+   "version": "0.260415.1712",
+   "name": "Plitt & Giocomo (2021) Experience Dependent Contextual Codes in the Hippocampus. Nat Neuro",
+   "nwb": 126,
+   "tags": [
+    "ca1",
+    "hippocampal"
+   ],
+   "length": 936
+  },
+  {
+   "id": "000059",
+   "version": "0.261115.0311",
+   "name": "Cooling of Medial Septum Reveals Theta Phase Lag Coordination of Hippocampal Cell Assemblies",
+   "nwb": 51,
+   "tags": [
+    "hippocampal"
+   ],
+   "length": 975
+  },
+  {
+   "id": "000061",
+   "version": "0.250624.0426",
+   "name": "Reactivations of emotional memory in the hippocampus\u2013amygdala system during sleep",
+   "nwb": 40,
+   "tags": [
+    "hippocampal",
+    "hippocampus",
+    "rem",
+    "sleep"
+   ],
+   "length": 951
+  },
+  {
+   "id": "000065",
+   "version": "draft",
+   "name": "Polymer probe recordings from hippocampus (LFP), OFC, NAc, and mPFC",
+   "nwb": 1,
+   "tags": [],
+   "length": 210
+  },
+  {
+   "id": "000115",
+   "version": "0.210914.1732",
+   "name": "Gillespie et al (2021) Hippocampal replay reflects specific past experiences rather than a plan for subsequent choice",
+   "nwb": 57,
+   "tags": [
+    "ca1",
+    "hippocampal"
+   ],
+   "length": 362
+  },
+  {
+   "id": "000165",
+   "version": "0.211118.1526",
+   "name": "Aery Jones et al (2021) Dentate Gyrus and CA3 GABAergic Interneurons Bidirectionally Modulate Signatures of Internal and External Drive to CA1",
+   "nwb": 572,
+   "tags": [
+    "ca1",
+    "ca3",
+    "dentate",
+    "dg"
+   ],
+   "length": 635
+  },
+  {
+   "id": "000169",
+   "version": "draft",
+   "name": "Milti-probe Neuropixels recordings in mouse visual system (additional data)",
+   "nwb": 0,
+   "tags": [],
+   "length": 160
+  },
+  {
+   "id": "000213",
+   "version": "0.261109.2219",
+   "name": "Transformation of a Spatial Map across the Hippocampal-Lateral Septal Circuit",
+   "nwb": 67,
+   "tags": [
+    "ca1",
+    "ca3",
+    "hippocampal",
+    "hippocampus"
+   ],
+   "length": 982
+  },
+  {
+   "id": "000218",
+   "version": "0.261110.1911",
+   "name": "Routing of Hippocampal Ripples to Subcortical Structures via the Lateral Septum",
+   "nwb": 98,
+   "tags": [
+    "cortical",
+    "hippocampal",
+    "lfp",
+    "nrem",
+    "sleep",
+    "spike",
+    "spiking"
+   ],
+   "length": 1056
+  },
+  {
+   "id": "000219",
+   "version": "0.260826.1155",
+   "name": "Two photon calcium imaging in the CA1 region of the hippocampus in neonatal mice.",
+   "nwb": 62,
+   "tags": [
+    "ca1",
+    "hippocampus"
+   ],
+   "length": 464
+  },
+  {
+   "id": "000233",
+   "version": "0.250624.0414",
+   "name": "A metabolic function of the hippocampal sharp wave-ripple",
+   "nwb": 345,
+   "tags": [
+    "cortex",
+    "hippocampus",
+    "sleep"
+   ],
+   "length": 1103
+  },
+  {
+   "id": "000397",
+   "version": "draft",
+   "name": "Large-scale neural recordings with single neuron resolution using Neuropixels probes in human cortex",
+   "nwb": 3,
+   "tags": [
+    "cortical",
+    "lfp"
+   ],
+   "length": 1103
+  },
+  {
+   "id": "000405",
+   "version": "draft",
+   "name": "Gonzalez & Giocomo (2022) Parahippocampal neurons encode task-relevant information for goal-directed navigation",
+   "nwb": 276,
+   "tags": [],
+   "length": 594
+  },
+  {
+   "id": "000409",
+   "version": "0.260309.1324",
+   "name": "IBL - Brain Wide Map",
+   "nwb": 2048,
+   "tags": [
+    "spike"
+   ],
+   "length": 795
+  },
+  {
+   "id": "000410",
+   "version": "0.260915.1202",
+   "name": "Joshi et al (2023) Dynamic Synchronization between Hippocampal Spatial Representations and the Stepping Rhythm",
+   "nwb": 22,
+   "tags": [
+    "ca1"
+   ],
+   "length": 200
+  },
+  {
+   "id": "000456",
+   "version": "draft",
+   "name": "Accelerated signal propagation speed in human neocortical microcircuits",
+   "nwb": 0,
+   "tags": [],
+   "length": 85
+  },
+  {
+   "id": "000462",
+   "version": "0.230416.2132",
+   "name": "HippocampusRewardDataset",
+   "nwb": 14,
+   "tags": [],
+   "length": 591
+  },
+  {
+   "id": "000492",
+   "version": "draft",
+   "name": "Accelerated signal propagation speed in human neocortical microcircuits",
+   "nwb": 0,
+   "tags": [
+    "neocortical"
+   ],
+   "length": 155
+  },
+  {
+   "id": "000552",
+   "version": "0.261113.1035",
+   "name": "Preconfigured dynamics in the hippocampus are guided by embryonic birthdate and rate of neurogenesis",
+   "nwb": 115,
+   "tags": [
+    "ca1",
+    "hippocampal"
+   ],
+   "length": 1303
+  },
+  {
+   "id": "000568",
+   "version": "0.261203.0131",
+   "name": "Probing subthreshold dynamics of hippocampal neurons by pulsed optogenetics",
+   "nwb": 94,
+   "tags": [
+    "hippocampal",
+    "spike"
+   ],
+   "length": 2744
+  },
+  {
+   "id": "000582",
+   "version": "0.251111.2151",
+   "name": "Conjunctive Representation of Position, Direction, and Velocity in Entorhinal Cortex",
+   "nwb": 118,
+   "tags": [
+    "cortex",
+    "entorhinal",
+    "spike"
+   ],
+   "length": 994
+  },
+  {
+   "id": "000638",
+   "version": "0.250123.0354",
+   "name": "Hippocampus and Entorhinal Cortex Dual Region Silicon Probe recording",
+   "nwb": 33,
+   "tags": [
+    "cortex",
+    "entorhinal",
+    "hippocampus"
+   ],
+   "length": 232
+  },
+  {
+   "id": "000673",
+   "version": "0.250122.0110",
+   "name": "Data for: Control of working memory by phase\u2013amplitude coupling of human hippocampal neurons",
+   "nwb": 44,
+   "tags": [
+    "hippocampal",
+    "hippocampus",
+    "spike",
+    "spiked"
+   ],
+   "length": 1784
+  },
+  {
+   "id": "000676",
+   "version": "draft",
+   "name": "Exploring zebra finch neural activity using Neuropixel Probes",
+   "nwb": 0,
+   "tags": [],
+   "length": 97
+  },
+  {
+   "id": "000682",
+   "version": "draft",
+   "name": "Hippocampal Interneuronal Dysfunction and Hyperexcitability in a Porcine Model of Concussion",
+   "nwb": 0,
+   "tags": [],
+   "length": 73
+  },
+  {
+   "id": "000690",
+   "version": "0.260330.2144",
+   "name": "Allen Institute Openscope - Vision2Hippocampus project",
+   "nwb": 156,
+   "tags": [
+    "cortex",
+    "cortical",
+    "hippocampal",
+    "hippocampus"
+   ],
+   "length": 2367
+  },
+  {
+   "id": "000696",
+   "version": "draft",
+   "name": "The organization of context versus content coding in the hippocampus and neocortex",
+   "nwb": 7,
+   "tags": [
+    "ca1",
+    "cortex",
+    "hippocampus"
+   ],
+   "length": 226
+  },
+  {
+   "id": "000713",
+   "version": "0.240702.1725",
+   "name": "Allen Institute - Visual Behavior - Neuropixels",
+   "nwb": 4293,
+   "tags": [],
+   "length": 492
+  },
+  {
+   "id": "000776",
+   "version": "0.241009.1509",
+   "name": "Brain-wide representations of behavior spanning multiple timescales and states in C. elegans",
+   "nwb": 38,
+   "tags": [],
+   "length": 296
+  },
+  {
+   "id": "000897",
+   "version": "0.240605.1710",
+   "name": "Neupane_Fiete_Jazayeri_Mental navigation_NHP_EntorhinalCortex",
+   "nwb": 30,
+   "tags": [
+    "cortex",
+    "entorhinal"
+   ],
+   "length": 229
+  },
+  {
+   "id": "000940",
+   "version": "draft",
+   "name": "Data for: Hippocampal Theta Phase Precession Supports Memory Formation and Retrieval of Naturalistic Experience in Humans",
+   "nwb": 8,
+   "tags": [
+    "hippocampal"
+   ],
+   "length": 513
+  },
+  {
+   "id": "000957",
+   "version": "0.240731.0249",
+   "name": "Neuropixels Ultra Probe Imposed Motion Dataset",
+   "nwb": 10,
+   "tags": [
+    "cortex",
+    "cortical",
+    "spike"
+   ],
+   "length": 1233
+  },
+  {
+   "id": "000986",
+   "version": "0.261020.0031",
+   "name": "Auditory cortex Neuropixels recordings and pupil diameter traces from mice during passive exposure to pure tones",
+   "nwb": 15,
+   "tags": [
+    "cortex",
+    "spike"
+   ],
+   "length": 866
+  },
+  {
+   "id": "001030",
+   "version": "0.240520.1924",
+   "name": "High-frequency (2 kHz) sine wave  stimulation of individual hippocampal neurons: the effect of electric field",
+   "nwb": 17,
+   "tags": [
+    "hippocampal"
+   ],
+   "length": 552
+  },
+  {
+   "id": "001031",
+   "version": "0.240520.1924",
+   "name": "High-frequency (100 kHz) rectangular bipolar pulses stimulation of individual hippocampal neurons: the effect of electric field",
+   "nwb": 10,
+   "tags": [
+    "hippocampal"
+   ],
+   "length": 579
+  },
+  {
+   "id": "001046",
+   "version": "draft",
+   "name": "FALCON Benchmark B1: zebra finch RA Neuropixels recordings during birdsong",
+   "nwb": 9,
+   "tags": [
+    "spike"
+   ],
+   "length": 1624
+  },
+  {
+   "id": "001051",
+   "version": "0.260922.1827",
+   "name": "Large-scale Neuropixels recordings through SHIELD implant during visual change detection task with dynamic gating of engagement",
+   "nwb": 666,
+   "tags": [
+    "cortical",
+    "lfp"
+   ],
+   "length": 2990
+  },
+  {
+   "id": "001052",
+   "version": "0.240610.1814",
+   "name": "Acute Random and FixedBurst stim in MFB and mPFC using Neuropixels in NAc",
+   "nwb": 12,
+   "tags": [],
+   "length": 110
+  },
+  {
+   "id": "001054",
+   "version": "0.240701.1903",
+   "name": "Hippocampal stimulation during temporal lobe seizure",
+   "nwb": 117,
+   "tags": [
+    "hippocampus"
+   ],
+   "length": 757
+  },
+  {
+   "id": "001079",
+   "version": "draft",
+   "name": "Sharp Wave Ripples in Publicly Available Neuropixels Datasets",
+   "nwb": 0,
+   "tags": [
+    "lfp",
+    "spiking"
+   ],
+   "length": 498
+  },
+  {
+   "id": "001132",
+   "version": "0.241130.1903",
+   "name": "Multimodal evaluation of network activity and optogenetic interventions in human hippocampal slices",
+   "nwb": 69,
+   "tags": [
+    "hippocampal"
+   ],
+   "length": 294
+  },
+  {
+   "id": "001175",
+   "version": "draft",
+   "name": "TEST Sharp Wave Ripples Derived from Allen Institute Visual Behavior Neuropixels Data",
+   "nwb": 0,
+   "tags": [],
+   "length": 275
+  },
+  {
+   "id": "001184",
+   "version": "0.240829.1458",
+   "name": "Brain-wide microstrokes affect the stability of memory circuits in the hippocampus",
+   "nwb": 309,
+   "tags": [
+    "hippocampus"
+   ],
+   "length": 110
+  },
+  {
+   "id": "001185",
+   "version": "draft",
+   "name": "Brain-wide microstrokes affect the stability of memory circuits in the hippocampus",
+   "nwb": 0,
+   "tags": [
+    "hippocampus"
+   ],
+   "length": 109
+  },
+  {
+   "id": "001187",
+   "version": "0.240904.2347",
+   "name": "Data for: Daume et al. (2024) \"Persistent activity during working memory maintenance predicts long-term memory formation in the human hippocampus\"",
+   "nwb": 46,
+   "tags": [
+    "hippocampal",
+    "hippocampus",
+    "spike"
+   ],
+   "length": 1512
+  },
+  {
+   "id": "001245",
+   "version": "draft",
+   "name": "FALCON Benchmark B1 broadband: zebra finch RA Neuropixels recordings during birdsong",
+   "nwb": 9,
+   "tags": [
+    "spike"
+   ],
+   "length": 1123
+  },
+  {
+   "id": "001274",
+   "version": "0.250805.1401",
+   "name": "Characterization of Plasma Membrane Polarization in Hippocampal Neurons During Sine Wave and Modulated Sine Wave Stimulation",
+   "nwb": 232,
+   "tags": [
+    "hippocampal"
+   ],
+   "length": 402
+  },
+  {
+   "id": "001280",
+   "version": "0.241218.2300",
+   "name": "Closed-loop modulation of remote hippocampal representations with neurofeedback",
+   "nwb": 120,
+   "tags": [
+    "ca1",
+    "hippocampal",
+    "hippocampus"
+   ],
+   "length": 358
+  },
+  {
+   "id": "001282",
+   "version": "0.260916.2113",
+   "name": "Neuropixels 1.0-NHP insertion datasets",
+   "nwb": 2,
+   "tags": [],
+   "length": 728
+  },
+  {
+   "id": "001290",
+   "version": "0.260827.1449",
+   "name": "Neuropixels pulsation datasets",
+   "nwb": 1,
+   "tags": [],
+   "length": 258
+  },
+  {
+   "id": "001326",
+   "version": "0.250528.1957",
+   "name": "Brain-wide mouse electrophysiology during aversive stimuli and ketamine",
+   "nwb": 13,
+   "tags": [],
+   "length": 131
+  },
+  {
+   "id": "001328",
+   "version": "draft",
+   "name": "Hippocampal recording from rats performing alternation task",
+   "nwb": 0,
+   "tags": [
+    "ca1",
+    "hippocampal"
+   ],
+   "length": 147
+  },
+  {
+   "id": "001347",
+   "version": "0.250528.0702",
+   "name": "Brain-wide human electrophysiology during aversive stimuli and ketamine",
+   "nwb": 207,
+   "tags": [],
+   "length": 332
+  },
+  {
+   "id": "001354",
+   "version": "0.250312.0036",
+   "name": "Hippocampal neuronal responses to programmable antigen-gated G-protein-coupled engineered receptor activation",
+   "nwb": 50,
+   "tags": [
+    "ca1",
+    "hippocampal"
+   ],
+   "length": 933
+  },
+  {
+   "id": "001360",
+   "version": "draft",
+   "name": "Sosa et al. 2025, A flexible hippocampal population code for experience relative to reward",
+   "nwb": 0,
+   "tags": [
+    "ca1",
+    "hippocampal"
+   ],
+   "length": 245
+  },
+  {
+   "id": "001361",
+   "version": "0.251124.0550",
+   "name": "A flexible hippocampal population code for experience relative to reward",
+   "nwb": 152,
+   "tags": [
+    "ca1",
+    "hippocampal"
+   ],
+   "length": 1361
+  },
+  {
+   "id": "001373",
+   "version": "draft",
+   "name": "EEG Recordings in the Intrahippocampal Kainic Acid Mouse Model",
+   "nwb": 0,
+   "tags": [
+    "eeg",
+    "hippocampus"
+   ],
+   "length": 102
+  },
+  {
+   "id": "001428",
+   "version": "draft",
+   "name": "Hippocampal Neural Dynamics and Postoperative Delirium-Like Behavior in Aged Mice",
+   "nwb": 6,
+   "tags": [],
+   "length": 372
+  },
+  {
+   "id": "001446",
+   "version": "draft",
+   "name": "Genetic screening for regulating neuronal ECM assembly in cultured hippocampal neurons.",
+   "nwb": 0,
+   "tags": [
+    "hippocampal"
+   ],
+   "length": 381
+  },
+  {
+   "id": "001448",
+   "version": "draft",
+   "name": "Genetic screening for neuronal ECM assembly in the cultured hippocampal neurons",
+   "nwb": 0,
+   "tags": [],
+   "length": 103
+  },
+  {
+   "id": "001470",
+   "version": "draft",
+   "name": "Representation of predictable and unpredictable odor sequences in the mouse hippocampus",
+   "nwb": 87,
+   "tags": [
+    "hippocampus"
+   ],
+   "length": 144
+  },
+  {
+   "id": "001523",
+   "version": "draft",
+   "name": "LSENS_Neuropixel data set",
+   "nwb": 0,
+   "tags": [],
+   "length": 15
+  },
+  {
+   "id": "001545",
+   "version": "0.250809.1653",
+   "name": "Diversification of dentate gyrus granule cell subtypes is regulated by Nrg1 nuclear back-signaling",
+   "nwb": 48,
+   "tags": [],
+   "length": 111
+  },
+  {
+   "id": "001566",
+   "version": "draft",
+   "name": "Scn2a rat hippocampus",
+   "nwb": 65,
+   "tags": [
+    "ca1",
+    "hippocampal"
+   ],
+   "length": 97
+  },
+  {
+   "id": "001620",
+   "version": "0.251029.1644",
+   "name": "Transcriptional dysregulation in the spinal cord of SCA3 provides insights into disease mechanisms",
+   "nwb": 54,
+   "tags": [],
+   "length": 200
+  },
+  {
+   "id": "001622",
+   "version": "draft",
+   "name": "In vivo electrophysiology recordings from the ventral hippocampus of anesthetized rats",
+   "nwb": 0,
+   "tags": [
+    "hippocampus",
+    "spike",
+    "spikeinterface"
+   ],
+   "length": 773
+  },
+  {
+   "id": "001631",
+   "version": "draft",
+   "name": "Dataset for the paper \"Predictive Coding of Reward in the Hippocampus\"",
+   "nwb": 0,
+   "tags": [
+    "hippocampus"
+   ],
+   "length": 233
+  },
+  {
+   "id": "001634",
+   "version": "0.260826.2320",
+   "name": "Disruption of theta-timescale spiking impairs learning but spares hippocampal replay",
+   "nwb": 16699,
+   "tags": [
+    "hippocampal",
+    "hippocampus",
+    "spiking"
+   ],
+   "length": 811
+  },
+  {
+   "id": "001695",
+   "version": "0.260319.2023",
+   "name": "High-density extracellular recordings (Neuropixels/SiNAPS) of Hippocampal-Cortical dynamics during spatial behavior.",
+   "nwb": 22,
+   "tags": [
+    "ca1",
+    "ca3",
+    "cortex",
+    "dg",
+    "hippocampal",
+    "lfp",
+    "rsc",
+    "sleep",
+    "spikes"
+   ],
+   "length": 936
+  },
+  {
+   "id": "001701",
+   "version": "0.261202.2034",
+   "name": "Aery Jones et al (2026) Entorhinal cortex represents task-relevant remote locations independent of CA1",
+   "nwb": 218,
+   "tags": [
+    "cortex",
+    "entorhinal",
+    "hippocampus",
+    "lfp",
+    "spike"
+   ],
+   "length": 247
+  },
+  {
+   "id": "001702",
+   "version": "0.260216.2323",
+   "name": "Hippocampal CA2 Perineuronal Net Degradation and Social Memory Deficits in a 5XFAD Alzheimer\u2019s Disease Mouse Model",
+   "nwb": 656,
+   "tags": [
+    "hippocampal"
+   ],
+   "length": 1401
+  },
+  {
+   "id": "001703",
+   "version": "draft",
+   "name": "Dataset of the Lateral Entorhinal Cortex Activity in APP-KI Mice",
+   "nwb": 0,
+   "tags": [
+    "cortex",
+    "entorhinal"
+   ],
+   "length": 67
+  },
+  {
+   "id": "001704",
+   "version": "draft",
+   "name": "Dopamine synchronizes hippocampal-prefrontal networks",
+   "nwb": 0,
+   "tags": [
+    "hippocampal"
+   ],
+   "length": 81
+  },
+  {
+   "id": "001710",
+   "version": "0.260213.0329",
+   "name": "Plitt & Kaganovsky et al (2026). Hippocampal place code plasticity in CA1 requires postsynaptic membrane fusion.",
+   "nwb": 139,
+   "tags": [],
+   "length": 358
+  },
+  {
+   "id": "001754",
+   "version": "0.260728.1352",
+   "name": "Three-dimensional spatial selectivity of hippocampal neurons during space flight",
+   "nwb": 8,
+   "tags": [
+    "eeg",
+    "hippocampal",
+    "hippocampus"
+   ],
+   "length": 1437
+  },
+  {
+   "id": "001765",
+   "version": "draft",
+   "name": "Neuropixels recordings in anesthetized rats (saline vs. LSD) with intracranial electrical stimulation",
+   "nwb": 69,
+   "tags": [
+    "cortex",
+    "lfp",
+    "spike"
+   ],
+   "length": 1051
+  },
+  {
+   "id": "001771",
+   "version": "draft",
+   "name": "Chronic Neuropixels recordings with 3D pose estimation via DANNCE during spontaneous exploration",
+   "nwb": 37,
+   "tags": [],
+   "length": 391
+  },
+  {
+   "id": "001773",
+   "version": "0.260615.1838",
+   "name": "Fujimoto et al., Nat. Neurosci. 2026, Deep brain stimulation induces white matter remodeling and functional changes to brain-wide networks",
+   "nwb": 54,
+   "tags": [],
+   "length": 90
+  },
+  {
+   "id": "001775",
+   "version": "0.260418.0538",
+   "name": "Mouse hippocampal electrophysiology during spatial working memory and consummatory behavior",
+   "nwb": 85,
+   "tags": [
+    "ca1",
+    "hippocampal",
+    "lfp",
+    "spike"
+   ],
+   "length": 335
+  },
+  {
+   "id": "001785",
+   "version": "0.260615.1835",
+   "name": "MRI and histological data for: Deep brain stimulation induces white matter remodeling and functional changes to brain-wide networks",
+   "nwb": 568,
+   "tags": [],
+   "length": 535
+  },
+  {
+   "id": "001838",
+   "version": "0.260617.2033",
+   "name": "Global/Local Oddball project macaque monkey multi-area neurophysiology",
+   "nwb": 20,
+   "tags": [
+    "cortex",
+    "cortical",
+    "spikes"
+   ],
+   "length": 1748
+  },
+  {
+   "id": "001848",
+   "version": "0.260705.1606",
+   "name": "Complementary Roles of Cell-Type-Specific Plasticity in Shaping Neocortical Dynamics for Learning Action Timing",
+   "nwb": 199,
+   "tags": [],
+   "length": 141
+  },
+  {
+   "id": "001875",
+   "version": "draft",
+   "name": "Multimodal characterization of sensorimotor peripheral neuropathy in a preclinical mouse model of SCA3",
+   "nwb": 12,
+   "tags": [],
+   "length": 2077
+  },
+  {
+   "id": "001880",
+   "version": "0.261007.1849",
+   "name": "CA1 and CA3 electrophysiological dataset in mice performing a spatial memory task",
+   "nwb": 42,
+   "tags": [
+    "ca1",
+    "ca3"
+   ],
+   "length": 125
+  },
+  {
+   "id": "001888",
+   "version": "0.261119.1736",
+   "name": "EEG recordings from a Grin2b+/- rat model of GRIN2B neurodevelopmental disorder: absence seizures and sleep-wake abnormalities",
+   "nwb": 24,
+   "tags": [
+    "eeg",
+    "nrem",
+    "rem",
+    "sleep",
+    "spike"
+   ],
+   "length": 1465
+  },
+  {
+   "id": "001942",
+   "version": "draft",
+   "name": "Comrie et al (2024) Hippocampal representations of alternative possibilities are flexibly generated to meet cognitive demands",
+   "nwb": 10128,
+   "tags": [
+    "hippocampal"
+   ],
+   "length": 409
+  },
+  {
+   "id": "001968",
+   "version": "0.260914.1316",
+   "name": "Early dopamine disruption in the entorhinal cortex of a knock-in model of Alzheimer\u2019s disease",
+   "nwb": 3855,
+   "tags": [
+    "cortex",
+    "entorhinal"
+   ],
+   "length": 198
+  },
+  {
+   "id": "002018",
+   "version": "0.261117.2218",
+   "name": "Human Neocortical Glutamatergic Neurons Revealed Through Multimodal Profiling",
+   "nwb": 163,
+   "tags": [
+    "neocortical"
+   ],
+   "length": 136
+  },
+  {
+   "id": "002047",
+   "version": "0.261106.0903",
+   "name": "Hippocampal CA1 one-photon calcium imaging and pose-tracked behavior in wild-type and 5xFAD mice across four behavioral paradigms",
+   "nwb": 3977,
+   "tags": [
+    "ca1",
+    "hippocampal"
+   ],
+   "length": 1279
+  },
+  {
+   "id": "002182",
+   "version": "draft",
+   "name": "Chronic Chemogenetic Slow-Wave-Sleep Enhancement in Mice",
+   "nwb": 0,
+   "tags": [
+    "eeg"
+   ],
+   "length": 471
+  },
+  {
+   "id": "000056",
+   "version": "0.261106.1949",
+   "name": "Internally organized mechanisms of the head direction sense",
+   "nwb": 42,
+   "tags": [
+    "sleep"
+   ],
+   "length": 1077
+  },
+  {
+   "id": "000166",
+   "version": "0.250624.0434",
+   "name": "Layer-Specific Physiological Features and Interlaminar Interactions in the Primary Visual Cortex of the Mouse",
+   "nwb": 19,
+   "tags": [
+    "cortex",
+    "lfp",
+    "neocortex",
+    "rem",
+    "sleep",
+    "spike"
+   ],
+   "length": 1069
+  },
+  {
+   "id": "000451",
+   "version": "draft",
+   "name": "Single Day WTrack Learning",
+   "nwb": 0,
+   "tags": [
+    "ca1",
+    "cortex",
+    "hippocampal",
+    "hippocampus",
+    "sleep",
+    "spikes"
+   ],
+   "length": 427
+  },
+  {
+   "id": "000718",
+   "version": "0.261122.2159",
+   "name": "Offline ensemble co-reactivation links memories across days",
+   "nwb": 20,
+   "tags": [
+    "sleep"
+   ],
+   "length": 1301
+  },
+  {
+   "id": "000939",
+   "version": "0.261016.2310",
+   "name": "Large-scale recordings of head direction cells in mouse postsubiculum",
+   "nwb": 31,
+   "tags": [
+    "cortical",
+    "lfp",
+    "nrem",
+    "rem",
+    "sleep",
+    "spike"
+   ],
+   "length": 1375
+  },
+  {
+   "id": "000978",
+   "version": "0.240511.0307",
+   "name": "Single Day W-Track Learning",
+   "nwb": 9,
+   "tags": [
+    "ca1",
+    "sleep",
+    "spike"
+   ],
+   "length": 327
+  },
+  {
+   "id": "000987",
+   "version": "0.261003.2342",
+   "name": "Freely moving mouse retrosplenial cortex recordings",
+   "nwb": 14,
+   "tags": [
+    "lfp",
+    "nrem",
+    "rem",
+    "sleep"
+   ],
+   "length": 817
+  },
+  {
+   "id": "001699",
+   "version": "0.260917.2322",
+   "name": "Altered developmental profile of the head-direction signal in a rat model of fragile X syndrome",
+   "nwb": 98,
+   "tags": [
+    "sleep"
+   ],
+   "length": 1010
+  },
+  {
+   "id": "002096",
+   "version": "0.261125.1917",
+   "name": "Disrupting translation in CA1 pyramidal cells blocks novelty-induced increases in population firing rate while preserving newly formed assemblies",
+   "nwb": 77,
+   "tags": [
+    "ca1",
+    "hippocampal",
+    "nrem",
+    "rem",
+    "sleep",
+    "spike"
+   ],
+   "length": 2883
+  },
+  {
+   "id": "001044",
+   "version": "0.240905.0159",
+   "name": "Dataset of long-term multi-site LFP activity with spontaneous chronic seizures recorded in temporal lobe epilepsy rats.",
+   "nwb": 162,
+   "tags": [
+    "lfp",
+    "spike"
+   ],
+   "length": 1147
+  },
+  {
+   "id": "001212",
+   "version": "0.241023.0931",
+   "name": "Individualized Target Selection of Closed-loop Electrical Stimulation for the Treatment of Spontaneous Temporal Lobe Epilepsy.",
+   "nwb": 56,
+   "tags": [
+    "lfp"
+   ],
+   "length": 986
+  },
+  {
+   "id": "000447",
+   "version": "0.250724.2224",
+   "name": "Novel-familiar-novel WTrack (CA1-PFC)",
+   "nwb": 5,
+   "tags": [
+    "ca1",
+    "cortex",
+    "hippocampal",
+    "hippocampus",
+    "spikes"
+   ],
+   "length": 456
+  },
+  {
+   "id": "000457",
+   "version": "draft",
+   "name": "Novel-familiar-novel WTrack (CA1-PFC)",
+   "nwb": 0,
+   "tags": [
+    "ca1",
+    "cortex",
+    "hippocampal",
+    "hippocampus",
+    "spikes"
+   ],
+   "length": 456
+  },
+  {
+   "id": "000469",
+   "version": "0.240123.1806",
+   "name": "Dataset of human-single neuron activity during a Sternberg working memory task.",
+   "nwb": 41,
+   "tags": [
+    "cortex",
+    "hippocampus",
+    "spike"
+   ],
+   "length": 1777
+  },
+  {
+   "id": "000574",
+   "version": "0.250815.1108",
+   "name": "Dataset of human medial temporal lobe neurons, scalp and intracranial EEG during a verbal working memory task",
+   "nwb": 37,
+   "tags": [
+    "eeg",
+    "spike"
+   ],
+   "length": 1009
+  },
+  {
+   "id": "000623",
+   "version": "0.240227.2023",
+   "name": "Data for: Multimodal single-neuron, intracranial EEG, and fMRI brain responses during movie watching in human patients",
+   "nwb": 29,
+   "tags": [
+    "cortex",
+    "eeg",
+    "hippocampus",
+    "spike"
+   ],
+   "length": 1717
+  },
+  {
+   "id": "000687",
+   "version": "draft",
+   "name": "similarity-weighted interleaved learning",
+   "nwb": 9,
+   "tags": [
+    "ca1",
+    "cortex"
+   ],
+   "length": 326
+  },
+  {
+   "id": "000693",
+   "version": "draft",
+   "name": "Characterizing the effect of environmental enrichment on representational complexity and functional synaptic connectivity",
+   "nwb": 0,
+   "tags": [],
+   "length": 22
+  },
+  {
+   "id": "000728",
+   "version": "0.240827.1809",
+   "name": "Allen Institute - Visual Coding - Optical Physiology",
+   "nwb": 3036,
+   "tags": [
+    "cortex",
+    "cortical",
+    "hippocampus"
+   ],
+   "length": 773
+  },
+  {
+   "id": "000774",
+   "version": "0.260520.1753",
+   "name": "Spatial and temporal propagation of spiking activity in response to electrical stimulation in visual cortex",
+   "nwb": 10,
+   "tags": [
+    "cortex",
+    "cortical",
+    "hippocampus",
+    "neocortex"
+   ],
+   "length": 830
+  },
+  {
+   "id": "001371",
+   "version": "0.260831.0201",
+   "name": "New information triggers prospective codes to adapt for flexible navigation",
+   "nwb": 66,
+   "tags": [
+    "ca1",
+    "cortex",
+    "hippocampal",
+    "mpfc"
+   ],
+   "length": 1267
+  },
+  {
+   "id": "001539",
+   "version": "0.250815.1203",
+   "name": "Odor-Place Spatial Association Task",
+   "nwb": 38,
+   "tags": [
+    "hippocampal",
+    "spikes"
+   ],
+   "length": 489
+  },
+  {
+   "id": "001958",
+   "version": "0.260829.0404",
+   "name": "Lee V1\u2013CA1 project",
+   "nwb": 311,
+   "tags": [
+    "cortex"
+   ],
+   "length": 229
+  },
+  {
+   "id": "002092",
+   "version": "0.261119.2120",
+   "name": "'Theta-paced stimulation of the thalamic nucleus reuniens entrains mPFC-HPC oscillations and facilitates the acquisition of extinction memories' data",
+   "nwb": 16,
+   "tags": [
+    "ca1",
+    "cortex",
+    "cortices",
+    "hippocampus"
+   ],
+   "length": 1133
+  }
+ ]
+}
