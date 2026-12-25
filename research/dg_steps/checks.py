@@ -41,4 +41,43 @@ for r in selected:
         assert 6<=len(r["starts"])<=30 and len(r["units"])>=10
         assert p["ds"]!="000218"
 print(len(dg),"DG and",len(ca),"CA3 session keys and input hashes verified.")
-print(pd.DataFrame([dict(army=r["day"],animal=r["animal"],n=len(r["starts"])) for r in selected if r["eligible"]]).groupby("army").agg({"animal":["nunique","size"],"n":"sum"}))
+print(pd.DataFrame([dict(cohort=r["day"],animal=r["animal"],n=len(r["starts"])) for r in selected if r["eligible"]]).groupby("cohort").agg({"animal":["nunique","size"],"n":"sum"}))
+
+s=pd.read_csv(R/"dg_sessions.csv")
+assert set(s.asset)==dg and not s.duplicated(["asset","direction"]).any() and len(s)==3*len(dg)
+assert np.allclose(s.off-s.jitter,s.excess)
+assert ((s.h>=5)&(s.h<=12)&(s.candidates<=36*s.blocks)).all()
+v=s.pivot(index="asset",columns="direction",values="candidates")
+assert (v.up+v.down==v.both).all()
+by=pd.read_csv(R/"dg_animals.csv")
+d=by[by.direction=="both"].set_index("animal").sort_index()
+assert len(d)==14 and (d.rate>0).sum()>len(d)/2 and d.rate.mean()>0
+t=pd.read_csv(R/"tests.csv")
+for k in ["rate","off","excess","delta","logdelta"]:
+    assert np.allclose(d[k],s[s.direction=="both"].groupby("animal")[k].mean())
+for r in t.itertuples():
+    v=d[r.target].to_numpy()
+    signs=1-2*((np.arange(2**len(v))[:,None]>>np.arange(len(v)))&1)
+    assert np.isclose(v.mean(),r.mean) and np.isclose((abs(signs@v)>=abs(v.sum())-1.e-12).mean(),r.p)
+assert np.allclose(np.maximum.accumulate(np.sort(t.p)*[2,1]).clip(max=1),np.sort(t.holm))
+print("Independent groups, animal-level contrasts and exact test checks passed.")
+
+a=pd.read_csv(R/"ca_sessions.csv")
+assert len(a)==len(ca)*4 and set(a.asset)==ca and not a.duplicated(["asset","mode"]).any()
+assert np.allclose(a.history-a.recent,a.older)
+tab=pd.read_csv(R/"ca_animals.csv")
+keys=["cohort","animal","mode"]
+for k in ["recent","history","older","conditional"]:
+    assert np.allclose(a.groupby(keys)[k].mean(),tab.set_index(keys)[k].sort_index())
+assert np.allclose(a[a["mode"]=="main"].sort_values("asset").recent,
+                   a[a["mode"]=="shuffled"].sort_values("asset").recent)
+print("External transfers and block controls verified.")
+sensitivity = pd.read_csv(R/"sensitivity.csv")
+j = sensitivity[sensitivity.scope=="all"].set_index("asset")
+u = s[s.direction=="both"].set_index("asset").loc[j.index]
+assert len(j)==len(dg) and np.allclose(j.strict,u.excess) and np.allclose(j.logdelta,u.logdelta)
+assert np.allclose(sensitivity.total_silent,sensitivity.relaxed+sensitivity.long)
+assert s[s.direction=="both"].overlap.sum()==45
+assert sensitivity[sensitivity.scope=="nonoverlap"].n.sum()==690
+assert len({r["arrays"]["counts"] for r in selected if r["eligible"]})==len(dg)+len(ca)
+print("All retained count arrays distinct. Both silence definitions and overlap controls checked.")
