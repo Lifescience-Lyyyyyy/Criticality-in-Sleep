@@ -1,0 +1,8 @@
+{
+  "research/nrem_waves/held.py": "a163700dd401ddd7d7e1960ba8e1f3c2b59e22f3a4b6d7d55a5dbb411d7ae4bc",
+  "research/nrem_waves/waves.py": "c1ce51a0435a00d854d42eb5559c59bb42392789aa79115e88b8b6ef3d593833",
+  "research/sleep_drift/detail.py": "0ea666927273dde81692d91fe63445e238c24dc4d838bdcb7b34357ee244a7d4",
+  "research/sleep_drift/results/annotations.json": "94d084d4feae2bc55c91f31e49d7bfdd193dc5ae30f9debe2ddf892d52339b81",
+  "research/nrem_waves/results/held.json": "55e40bd807c8c7caaca7bb5bc1e11a919976bed05666d081c487b1e67110b849",
+  "research/nrem_waves/results/held_fits.csv": "84262cc59ea5c735c9f63ee7390bbbb5688056280718609dd1e044dbaf329a77"
+}
