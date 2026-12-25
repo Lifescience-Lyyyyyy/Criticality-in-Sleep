@@ -95,9 +95,42 @@ def prepare(source, out):
     print(len(cases), "cases", sorted(sizes), sha256(out.read_bytes()).hexdigest())
 
 
+def late_check(source, out):
+    """Non-overlapping end windows and the train halves needed for one-step forecasts."""
+    root = source.parent
+    assert sha256(source.read_bytes()).hexdigest() == "308d01b6b748a55ef846fa982795a3fb8fb061ce636049423016e1eff37661fa"
+    prior = json.load(gzip.open(source))
+    mouse = root / "mouse_population_40ms.mat"
+    cohort = loadmat(mouse, simplify_cells=True)["cohort"]
+    checksum = sha256(mouse.read_bytes()).hexdigest()
+    cases = []
+    for m in prior["cases"]:
+        if m["window"] != "full":
+            continue
+        if m["category"] == "v1_observed":
+            assert checksum == m["provenance_sha256"]
+            segments = cohort[m["session"]][m["state"]]
+            i = max(j for j, x in enumerate(segments) if len(x) > 3000)
+            start = len(segments[i])-3001
+            assert i > m["segment_index"] or (i == m["segment_index"] and start >= 3000)
+            x = segments[i][start:-1].tolist()
+            m = dict(m, segment_index=i, start_bin=start, counts=[x], window="late",
+                     id=m["id"].removesuffix("full")+"late")
+            cases.append(m)
+        elif m["category"] != "bugnon_v1_size":
+            continue
+        cases.append(dict(m, id=m["id"]+"_train", counts=[m["counts"][0][:1500]],
+                          window="train", duration_seconds=60))
+    assert len(cases) == 124
+    data = dict(prior, cases=cases)
+    out.write_bytes(gzip.compress(json.dumps(data, separators=(",", ":")).encode(), mtime=0))
+    print(len(cases), "cases including 26 non-overlapping V1 windows", sha256(out.read_bytes()).hexdigest())
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path)
     parser.add_argument("out", type=Path)
+    parser.add_argument("--late-check", action="store_true")
     args = parser.parse_args()
-    prepare(args.source, args.out)
+    (late_check if args.late_check else prepare)(args.source, args.out)

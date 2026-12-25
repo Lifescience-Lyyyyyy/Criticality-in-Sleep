@@ -5,7 +5,7 @@ on:
     inputs:
       batch:
         type: choice
-        options: [baseline, empirical, perturb, rate, bugnon, v1]
+        options: [baseline, empirical, perturb, rate, bugnon, v1, v1check]
         default: baseline
   push:
     tags: ['matlab-neuron-rnn-*']
@@ -45,6 +45,7 @@ jobs:
             *-rate-*) selected=rate ;;
             *-bugnon-*) selected=bugnon ;;
             *-v1-*) selected=v1 ;;
+            *-v1check-*) selected=v1check ;;
           esac
           bundle=matlab_counts
           if [ "$selected" != baseline ]; then bundle="${selected}_counts"; fi
