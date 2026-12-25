@@ -1,0 +1,11 @@
+{
+  "research/dg_ca3_rem/score.py": "5a58cb84b0132d7c807f4c954dca8ae7779689ca3978e02a5853c5dc007d5c10",
+  "research/sleep_drift/summarize.py": "f49b52dc39c18201c53276e7529eb554561df0be2a5a8eb9f3a97b86ae10b046",
+  "research/sleep_drift/results/variance.csv": "edf77e1080ab8a145c6ac22064ad256749e44ad6259154f1cec2287ed9a221ba",
+  "research/sleep_drift/results/drift.json": "0094fc1e4052f657a9fe5b05b81834630d2219532530fb28231b15805d2ed44c",
+  "research/sleep_drift/results/drift_fits.csv": "db755a0c99886736da276a42310e39fcab96980a2db025a89ef0493e01f1fee4",
+  "research/dg_ca3_rem/results/dg.json": "c08c4231826a5a6429debded6182b8fe548231ebcf104b18153e15f2d5307714",
+  "research/dg_ca3_rem/results/dg_fits.csv": "c85bb3c4a2f7d878f98c1e043801f688aec76f93d468a3704ab03440de69506d",
+  "research/dg_ca3_rem/results/dc.json": "396ae8a00c7ab1d37c7948c67020b6060fb1ae5578b31576698103f7a8cbcff9",
+  "research/dg_ca3_rem/results/dc_fits.csv": "4f081e9b68231c0efb4a9700b0cdcb321d319765d41feaa1a9f0e2fc9130a825"
+}
