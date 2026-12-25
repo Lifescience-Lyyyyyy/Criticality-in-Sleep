@@ -32,7 +32,10 @@ def held(d,ref):
 
 if __name__=="__main__":
     rows=[r for r in json.load(open("pairs.json")) if r["area"]=="DG" and "CA3" in r["units"]]
-    data=[prepare(r) for r in rows]
+    data=[]
+    for r in rows:
+        data.append(prepare(r))
+        print("Prepared",len(data),flush=True)
     means={a:np.mean([d["profile"] for d in data if d["animal"]==a],axis=0) for a in sorted({r["animal"] for r in rows})}
     out=[]
     for d in data:
@@ -43,6 +46,6 @@ if __name__=="__main__":
     assert np.allclose((z.early+z.late)/2,original.loc[list(zip(z.asset,z.term)),"actual"])
     by=z.groupby(["term","model","animal"]).mean(numeric_only=True)
     print(by.groupby(level=[0,1]).mean().round(4).to_string())
-    print(by.loc["adjusted","calibrated"].round(4).to_string())
+    print(by.xs(("adjusted","calibrated")).round(4).to_string())
     print((by>0).groupby(level=[0,1]).sum())
     z.to_csv("calibration.csv",index=False,float_format="%.12g")
