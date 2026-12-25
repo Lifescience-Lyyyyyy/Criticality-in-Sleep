@@ -161,6 +161,8 @@ Jercog 的两个作者条件都产生 UP/DOWN 交替，不能直接映射到 Wak
 
 [CA3 空间相关与临界距离](research/spatial_length/REPORT_zh.md) 对 7 只鼠、39 场记录筛查疑似重复单元。每杆最多取一个单元时，NREM 脑区差和 CA3 的 REM 窗口效应仍在。加入跨杆衰减长度未同时改善两项预测。
 
+[慢波响应与睡眠深度](research/depth_gain/REPORT_zh.md) 7 只鼠的门区慢波参照显示 DG 平均响应更大，背景调节随取样时段变化。变增益模型未同时改善 NREM 脑区差和 REM 窗口敏感性预测。
+
 ## Methodology | 估计方法与解释范围
 
 主要分析复用 [Sooter 等人的 PNAS 论文](https://doi.org/10.1073/pnas.2526984123) 对应的 [MATLAB 工具包](https://github.com/sam-sooter/prox_crit_toolkit)。
