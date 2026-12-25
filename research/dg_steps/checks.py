@@ -81,3 +81,23 @@ assert s[s.direction=="both"].overlap.sum()==45
 assert sensitivity[sensitivity.scope=="nonoverlap"].n.sum()==690
 assert len({r["arrays"]["counts"] for r in selected if r["eligible"]})==len(dg)+len(ca)
 print("All retained count arrays distinct. Both silence definitions and overlap controls checked.")
+
+q = pd.read_csv(R/"control_sessions.csv")
+external = a[(a["mode"]=="main")&a.cohort.str.startswith("mouse")].set_index("asset")
+assert len(external)==len(q)==56 and np.allclose(q.ordered,external.loc[q.asset].older)
+assert q.ca1.notna().all() and np.allclose(q.ca3-q.ca1,q.difference)
+c = pd.read_csv(R/"control_animals.csv")
+metrics = ["ordered","reverse","flat","trained_mean","ca3","ca1","difference"]
+assert len(c)==12 and np.allclose(c.set_index(keys[:2])[metrics].sort_index(),q.groupby(keys[:2])[metrics].mean())
+m = pd.read_csv(R/"ca_summary.csv")
+assert len(m)==80
+scores = tab[tab.cohort.str.startswith("mouse")&(tab["mode"]=="main")]
+t = m[(m.cohort=="external_mice")&(m["mode"]=="main")&(m.term=="older")].iloc[0]
+assert t.n==len(scores)==12 and np.isclose(t["mean"],scores.older.mean()*100)
+assert t.positive==(scores.older>0).sum()
+extra = pd.read_csv(R/"long_checks.csv")
+five = extra[extra.h==5]
+assert set(five.asset)==dg and len(five)==len(dg)
+totals = five.groupby("animal")[["observed","expected"]].sum()
+assert (totals.expected>0).all() and np.isclose((totals.observed/totals.expected).mean(),.8317974882)
+print("Matched CA1 controls, history ordering and cohort estimates verified.")
