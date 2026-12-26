@@ -185,6 +185,8 @@ Jercog 的两个作者条件都产生 UP/DOWN 交替，不能直接映射到 Wak
 
 [DG 空间同步与时间预测](research/dg_decoupling/REPORT_zh.md) 在新片段中，7 只验证鼠的同步性均升高，6 只的历史预测能力下降。前半段的同步性与时间持续性联合预测未改善跨鼠临界距离和窗口效应预测。
 
+[DG 单元频谱重分配](research/dg_spectra/REPORT_zh.md) 固定放电权重和跨杆共享活动，单独替换剩余谱后，7 只验证鼠的距离仍全部增加。群体快慢功率比未稳定改善预测。
+
 ## Methodology | 估计方法与解释范围
 
 主要分析复用 [Sooter 等人的 PNAS 论文](https://doi.org/10.1073/pnas.2526984123) 对应的 [MATLAB 工具包](https://github.com/sam-sooter/prox_crit_toolkit)。
