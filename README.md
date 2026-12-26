@@ -167,6 +167,8 @@ Jercog 的两个作者条件都产生 UP/DOWN 交替，不能直接映射到 Wak
 
 [较快的跨区共同放电和剩余自相关](research/fast_sharing/REPORT_zh.md) 7 只鼠在两个睡眠状态下均有 0.55–4 Hz 共同波动。加入快速共享改善了跨区相关预测，联合模型仍高估 NREM 中 DG 的窗口效应。
 
+[DG 单元响应差异与窗口效应](research/gain_heterogeneity/REPORT_zh.md) 7 只鼠在 NREM 中均有较大的单元响应离散度，和平均放电率高度相关。分时段建模保留了跨区同步预测，DG 的窗口误差仅小幅降低，未超过只调整群体的模型。
+
 ## Methodology | 估计方法与解释范围
 
 主要分析复用 [Sooter 等人的 PNAS 论文](https://doi.org/10.1073/pnas.2526984123) 对应的 [MATLAB 工具包](https://github.com/sam-sooter/prox_crit_toolkit)。
