@@ -187,6 +187,8 @@ Jercog 的两个作者条件都产生 UP/DOWN 交替，不能直接映射到 Wak
 
 [DG 单元频谱重分配](research/dg_spectra/REPORT_zh.md) 固定放电权重和跨杆共享活动，单独替换剩余谱后，7 只验证鼠的距离仍全部增加。群体快慢功率比未稳定改善预测。
 
+[DG 跨日期复现与双成分预测](research/dg_repeat/REPORT_zh.md) 共享活动在同日可复现。剩余谱与共享项在距离上相互抵消，首日校准未能稳定改善后续日期的预测。
+
 ## Methodology | 估计方法与解释范围
 
 主要分析复用 [Sooter 等人的 PNAS 论文](https://doi.org/10.1073/pnas.2526984123) 对应的 [MATLAB 工具包](https://github.com/sam-sooter/prox_crit_toolkit)。

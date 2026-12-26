@@ -105,6 +105,15 @@ def final():
         z=a[(a.metric==row.metric)&(a.term==row.term)&(a.order==row.order)]
         assert len(z)==7 and np.isclose(z["first"].corr(z.future),row.r)
         assert np.isclose(z.first_mae.mean(),row.first_mae) and np.isclose(z.random_mae.mean(),row.random_mae)
+    assert sha256((V/"design.csv").read_bytes()).hexdigest()=="5354c8c80f30f2d23d77ca314a79de447dc6aeab011e2d979fa4ae95174ed3fc"
+    assert len(tab("date_losses"))==70 and len(tab("paths"))==14
+    for k in ("W","distance"):
+        path=tab("paths").query("metric==@k and path=='mean'").iloc[0]
+        r=tab("cancellation").query("metric==@k and sample=='B' and order=='high'").iloc[0]
+        assert np.isclose(path.cross,r.across_opposite) and np.isclose(path.B,r.cross_term)
+    losses=tab("date_losses").groupby(["metric","term"])[["aligned","other"]].mean()
+    ctrl=tab("date_control").set_index(["metric","term"])
+    assert np.allclose(losses,ctrl.loc[losses.index,["aligned","other"]])
     print("1,616 valid fits, 16 anchors. High-order contributions, 17-date MAE and cancellation verified.")
 
 
