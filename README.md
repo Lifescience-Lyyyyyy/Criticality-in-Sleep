@@ -171,6 +171,8 @@ Jercog 的两个作者条件都产生 UP/DOWN 交替，不能直接映射到 Wak
 
 [首日 NREM 校准与跨日期预测](research/date_stability/REPORT_zh.md) 在 7 只鼠中，首日累计 5 分钟 NREM 使 DG 后续 NREM 窗口效应的平均绝对误差下降 43%。收益幅度受两只鼠影响较大，REM 未达到迁移判据。
 
+[REM 亚状态与跨日预测](research/rem_substates/REPORT_zh.md) 候选 θ 加速事件期间，两区平均放电率均升高。校正事件占比未稳定改善后续 REM 的窗口效应预测。
+
 ## Methodology | 估计方法与解释范围
 
 主要分析复用 [Sooter 等人的 PNAS 论文](https://doi.org/10.1073/pnas.2526984123) 对应的 [MATLAB 工具包](https://github.com/sam-sooter/prox_crit_toolkit)。
