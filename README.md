@@ -173,6 +173,8 @@ Jercog 的两个作者条件都产生 UP/DOWN 交替，不能直接映射到 Wak
 
 [REM 亚状态与跨日预测](research/rem_substates/REPORT_zh.md) 候选 θ 加速事件期间，两区平均放电率均升高。校正事件占比未稳定改善后续 REM 的窗口效应预测。
 
+[REM θ 分离与阶数对照](research/rem_theta/REPORT_zh.md) · [科学贡献与文献对照](research/rem_theta/CONTRIBUTIONS_zh.md) 去锁相后，CA3 两阶的校准方向仍然不同。DG 和 CA3 均未达到跨日稳定性恢复标准。
+
 ## Methodology | 估计方法与解释范围
 
 主要分析复用 [Sooter 等人的 PNAS 论文](https://doi.org/10.1073/pnas.2526984123) 对应的 [MATLAB 工具包](https://github.com/sam-sooter/prox_crit_toolkit)。
