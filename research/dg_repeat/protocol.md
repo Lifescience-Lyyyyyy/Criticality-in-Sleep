@@ -1,0 +1,21 @@
+# Repeatability and cancellation in DG
+
+Plan fixed after the results of 122c0ac were known, before extracting new blocks or scoring the cross-date models. The prior results motivate the hypotheses. These are new blocks from known animals within one laboratory.
+
+## Design
+
+Use the 14 mice with repeated dates and at least two screened DG shanks, retaining the seven source and seven test identities. Exclude the single-date mouse 38 and single-shank mouse 45. Combine sessions on the same calendar date first. Every mouse has equal weight. The previous estimates (A) use the late 20 blocks per state in dg_spectra. Select another 20 evenly spaced labelled 20-s blocks per state (B) in **all** 25 test recordings, disjoint from all slots in dg_transfer, dg_decoupling and dg_spectra. Require the same source assets, unit masks and shanks, replay prior counts, and require all seven test animals and dates. Use existing phase regression, cross-shank prediction, 5 and 2 s centring, matched population of six and all eight R,D,H exchanges. Verify observed lags 1–15. Use MATLAB R2024b with the pinned toolkit. Require every fit valid and 16 A checks within 1e-5.
+
+## Replication
+
+For each mouse, first compare the date-averaged B state change on dates strictly later than the first with its own first A date and with other test mice's first A dates. At each later date the loss is absolute deviation. Average dates within mouse before group summaries. Report Pearson correlation of first and mean later estimates across mice, number helped by identity, and exact random reassignment of the seven first dates (all 5040 permutations, one-sided smaller loss). A repeatable individual signature requires positive association, lower loss than random reassignment, ≥5/7 animals helped relative to the expected random loss, and permutation p ≤ .05. Report unadjusted descriptive tests, not a familywise claim. Compare matched A and B on the same later dates as a noise reference. This is a population measurement, with no unit tracking across days.
+
+Direct markers are NREM minus wake changes in the log fast/slow ratio of the equal-rate residual unit spectrum and the mean of slow and fast cross-shank explained fractions above the shifted reference, at 5 s. Inspect both bands and 2 s separately. Also assess R, D, H contributions and net changes for 5 s distance and W = distance(2 s) minus distance(5 s). Primary values average orders 10, 12, 15. Separately report order 5 and individual high orders.
+
+## Forecast before B
+
+On the seven training mice in A regress each component's mean later change on its own first-date value. Transfer deviations from the source first-date mean around the source later-date mean using the slope clipped to [0,1], as in date_stability. The two-component forecast adds the independently predicted D and H, holding R at its training later mean. Compare with source later mean, D-only and H-only updates, a direct forecast from the first-date observed change, and unshrunk D+H transfer. Report unclipped slopes and a fixed half-transfer sensitivity. Save forecasts from test first dates before viewing B labels. No retuning. Evaluate on every later B date, date-first absolute error then equal mice. Success requires lower MAE than mean, direct and both single-component updates, ≥5/7 gains over mean and positive mean gain omitting any one mouse, on both endpoints. Repeat on old later A dates as a secondary comparison.
+
+## Cancellation
+
+On later B dates report opposite-sign D,H fractions, absolute cancellation |D| + |H| − |D+H|, and the reduction relative to |D|+|H| aggregated with equal mouse weights. A reduction can follow opposing group means. Test the size of cross-animal variation separately. For each mouse first average later dates, then center each component across mice. Compare variance of D+H with the sum of marginal variances and permute H labels to check specificity. Also pair D in A with H in B and conversely across the same later dates to distinguish shared estimation noise. Report the cross-split covariance terms even when negative. Compare the held-out forecast's cancellation with that of observed later mouse means. Do not infer physiology or predictive success from a same-data identity.
