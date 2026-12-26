@@ -40,7 +40,7 @@ def verified(batch, path, folder=R):
     rows, errors = [], []
     for m in inputs:
         result = fits.pop(m["id"])
-        for key, p in (("fit", 5), ("alternate", m["alternate_order"])):
+        for key, p in (("fit", m["order"]), ("alternate", m["alternate_order"])):
             f = result[key]
             valid = fit_ok(f, p)
             gamma = np.array(m["gamma"][:p])

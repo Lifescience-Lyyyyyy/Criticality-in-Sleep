@@ -24,11 +24,12 @@ rng(124);
 x = {filter(1,[1,-.6],randn(1,541)),filter(1,[1,-.6],randn(1,435))};
 pooled = [x{:}];
 centered = cellfun(@(v) (v-mean(pooled))/std(pooled),x,'UniformOutput',false);
-g = zeros(1,10);
+orders = unique([1,5,10,r.order,r.alternate_order]);
+g = zeros(1,max(orders));
 for k=1:numel(g)
     g(k) = sum(cellfun(@(v) dot(v(1:end-k),v(1+k:end)),centered))/sum(cellfun(@numel,x)-k);
 end
-for p=[1,5,10]
+for p=orders
     [dx,~,ax,sx] = calc_db(x,p,.04,2,struct('fit_method','YuleWalker'));
     [dg,~,ag,sg] = calc_db(0,p,.04,2,struct('gamma',g));
     assert(abs(dx-dg)<1e-6 && max(abs(ax-ag))<1e-10 && abs(sx-sg)<1e-10);
