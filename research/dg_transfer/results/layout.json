@@ -1,0 +1,455 @@
+[
+ {
+  "asset": "d252c748-93bb-4fdf-afce-65fdbcffd4e9",
+  "animal": "YutaMouse20",
+  "contacts": [
+   10
+  ],
+  "counts": [
+   10
+  ],
+  "template": [
+   40790970,
+   32
+  ],
+  "max_shank": 6,
+  "chunks": [
+   65536,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "17582071-969a-42dc-8f7e-9dbf86534de4",
+  "animal": "YutaMouse20",
+  "contacts": [
+   10
+  ],
+  "counts": [
+   10
+  ],
+  "template": [
+   49805870,
+   32
+  ],
+  "max_shank": 6,
+  "chunks": [
+   65536,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "c36613cc-1581-4628-8e7f-8cbd73f6910f",
+  "animal": "YutaMouse23",
+  "contacts": [
+   10
+  ],
+  "counts": [
+   4,
+   10
+  ],
+  "template": [
+   22787048,
+   32
+  ],
+  "max_shank": 4,
+  "chunks": [
+   65536,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "2425621c-da59-42f9-b509-ee7eb6d54815",
+  "animal": "YutaMouse23",
+  "contacts": [
+   10
+  ],
+  "counts": [
+   10
+  ],
+  "template": [
+   21011270,
+   32
+  ],
+  "max_shank": 4,
+  "chunks": [
+   65536,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "5e0786f3-289a-4f29-84ea-dbee1a9f0d12",
+  "animal": "YutaMouse23",
+  "contacts": [
+   10
+  ],
+  "counts": [
+   10
+  ],
+  "template": [
+   37108860,
+   32
+  ],
+  "max_shank": 4,
+  "chunks": [
+   65536,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "8fcd8ce6-9adf-488e-90a0-0f342449b667",
+  "animal": "YutaMouse33",
+  "contacts": [
+   8
+  ],
+  "counts": [
+   8,
+   16
+  ],
+  "template": [
+   73574552,
+   32
+  ],
+  "max_shank": 7,
+  "chunks": [
+   1048576,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "c868d4b8-02cf-4b6a-8345-55021c8f37f9",
+  "animal": "YutaMouse33",
+  "contacts": [
+   8
+  ],
+  "counts": [
+   8,
+   16
+  ],
+  "template": [
+   79780216,
+   32
+  ],
+  "max_shank": 7,
+  "chunks": [
+   1048576,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "400e8ef7-1149-48fd-b6bc-14f2fd930367",
+  "animal": "YutaMouse33",
+  "contacts": [
+   8
+  ],
+  "counts": [
+   8,
+   16
+  ],
+  "template": [
+   58576848,
+   32
+  ],
+  "max_shank": 7,
+  "chunks": [
+   1048576,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "bae558ba-9a4f-49c8-9852-d38808b8ac12",
+  "animal": "YutaMouse33",
+  "contacts": [
+   8
+  ],
+  "counts": [
+   8,
+   16
+  ],
+  "template": [
+   50599792,
+   32
+  ],
+  "max_shank": 7,
+  "chunks": [
+   1048576,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "5e6cd9d5-b0d3-4393-9a75-771b77f71ea9",
+  "animal": "YutaMouse33",
+  "contacts": [
+   8
+  ],
+  "counts": [
+   8,
+   16
+  ],
+  "template": [
+   58916888,
+   32
+  ],
+  "max_shank": 7,
+  "chunks": [
+   1048576,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "960d29ba-d9e1-4953-aa52-8a5436c26125",
+  "animal": "YutaMouse37",
+  "contacts": [
+   10
+  ],
+  "counts": [
+   4,
+   10
+  ],
+  "template": [
+   3036800,
+   32
+  ],
+  "max_shank": 2,
+  "chunks": [
+   1048576,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "8175774b-f0e2-4c2d-9548-039406db236b",
+  "animal": "YutaMouse37",
+  "contacts": [
+   10
+  ],
+  "counts": [
+   4,
+   10
+  ],
+  "template": [
+   18036928,
+   32
+  ],
+  "max_shank": 2,
+  "chunks": [
+   1048576,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "ee56746f-6a74-484d-9185-df7ee36df5ac",
+  "animal": "YutaMouse37",
+  "contacts": [
+   10
+  ],
+  "counts": [
+   4,
+   10
+  ],
+  "template": [
+   44919420,
+   32
+  ],
+  "max_shank": 2,
+  "chunks": [
+   1048576,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "d0212962-7636-4a0a-89d3-bee3b29fa095",
+  "animal": "YutaMouse40",
+  "contacts": [
+   8
+  ],
+  "counts": [
+   8
+  ],
+  "template": [
+   14625288,
+   32
+  ],
+  "max_shank": 2,
+  "chunks": [
+   1048576,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "87181e9f-47bf-4ace-b984-502ca38c1675",
+  "animal": "YutaMouse40",
+  "contacts": [
+   8
+  ],
+  "counts": [
+   8
+  ],
+  "template": [
+   9569816,
+   32
+  ],
+  "max_shank": 2,
+  "chunks": [
+   1048576,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "97cd7634-cc4f-4d8b-b2a0-abd403f0a473",
+  "animal": "YutaMouse40",
+  "contacts": [
+   8
+  ],
+  "counts": [
+   8
+  ],
+  "template": [
+   8457376,
+   32
+  ],
+  "max_shank": 2,
+  "chunks": [
+   1048576,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "1e7a327b-0d85-414d-8cb7-0b453d23dbe0",
+  "animal": "YutaMouse44",
+  "contacts": [
+   10
+  ],
+  "counts": [
+   10
+  ],
+  "template": [
+   17933280,
+   32
+  ],
+  "max_shank": 2,
+  "chunks": [
+   1048576,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "6401c14d-79ae-48b1-aa27-6ca0303c8971",
+  "animal": "YutaMouse44",
+  "contacts": [
+   10
+  ],
+  "counts": [
+   10
+  ],
+  "template": [
+   16119590,
+   32
+  ],
+  "max_shank": 2,
+  "chunks": [
+   1048576,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "aa9cd4b0-7ab4-41f1-a6ec-5205bb8c8e3b",
+  "animal": "YutaMouse51",
+  "contacts": [
+   10
+  ],
+  "counts": [
+   4,
+   10
+  ],
+  "template": [
+   47121646,
+   32
+  ],
+  "max_shank": 4,
+  "chunks": [
+   1048576,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "4305ada5-0e88-4a62-ac20-a4c8e95aa66e",
+  "animal": "YutaMouse51",
+  "contacts": [
+   10
+  ],
+  "counts": [
+   4,
+   10
+  ],
+  "template": [
+   34805622,
+   32
+  ],
+  "max_shank": 4,
+  "chunks": [
+   1048576,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "4c8ac167-00a8-4dd5-947d-b0449bdd263d",
+  "animal": "YutaMouse51",
+  "contacts": [
+   10
+  ],
+  "counts": [
+   4,
+   10
+  ],
+  "template": [
+   26107996,
+   32
+  ],
+  "max_shank": 4,
+  "chunks": [
+   1048576,
+   16
+  ],
+  "equal": true
+ },
+ {
+  "asset": "5428f341-a67a-4717-a2a3-29bca90a5fde",
+  "animal": "YutaMouse51",
+  "contacts": [
+   10
+  ],
+  "counts": [
+   4,
+   10
+  ],
+  "template": [
+   12590722,
+   32
+  ],
+  "max_shank": 4,
+  "chunks": [
+   1048576,
+   16
+  ],
+  "equal": true
+ }
+]

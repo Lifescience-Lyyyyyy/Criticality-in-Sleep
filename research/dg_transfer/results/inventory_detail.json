@@ -1,0 +1,960 @@
+[
+ {
+  "ds": "000044",
+  "keywords": [
+   "sleep",
+   "sleep"
+  ],
+  "nwb": 8,
+  "examples": [
+   {
+    "asset": "f7bb0103-a026-41ee-a856-a0d01f3fba71",
+    "path": "sub-Achilles/sub-Achilles_ses-Achilles-10252013_behavior+ecephys.nwb",
+    "sha": "eefecbc9517d69643124ca8e90ada9bb8042e25ab7d4c0620c82e7e010be25b0",
+    "units": [
+     "cell_type",
+     "cluster_id",
+     "electrode_group",
+     "electrodes",
+     "electrodes_index",
+     "hemisphere",
+     "id",
+     "spike_group",
+     "spike_times",
+     "spike_times_index"
+    ],
+    "intervals": [
+     "epochs",
+     "trials"
+    ],
+    "processing": [
+     "behavior",
+     "ecephys"
+    ],
+    "processing/behavior": [
+     "position",
+     "sleep_states",
+     "sleep_states_buzcode"
+    ],
+    "acquisition": [
+     "accelerometer",
+     "neck_emg"
+    ],
+    "general/extracellular_ephys/electrodes/location": {
+     "CA1 field of hippocampus": 120,
+     "unknown": 8
+    }
+   },
+   {
+    "asset": "93803775-c322-4575-94b4-62f2ab9cda39",
+    "path": "sub-Cicero/sub-Cicero_ses-Cicero-09102014_behavior+ecephys.nwb",
+    "sha": "6852298bfeaa8bf403853479235bcb74de33515df744fcddb7a0291974dd4f55",
+    "units": [
+     "cell_type",
+     "cluster_id",
+     "electrode_group",
+     "electrodes",
+     "electrodes_index",
+     "hemisphere",
+     "id",
+     "spike_group",
+     "spike_times",
+     "spike_times_index"
+    ],
+    "intervals": [
+     "epochs"
+    ],
+    "processing": [
+     "behavior",
+     "ecephys"
+    ],
+    "processing/behavior": [
+     "position",
+     "sleep_states",
+     "sleep_states_buzcode"
+    ],
+    "acquisition": [
+     "accelerometer",
+     "neck_emg"
+    ],
+    "general/extracellular_ephys/electrodes/location": {
+     "CA1 field of hippocampus": 120,
+     "unknown": 8
+    }
+   },
+   {
+    "asset": "db52fc0e-391b-49ff-abf8-8c836c7534c9",
+    "path": "sub-Gatsby/sub-Gatsby_ses-Gatsby-08282013_behavior+ecephys.nwb",
+    "sha": "f1ed0318de17b2bb9db05175e99cd14a1fea04789bf935b97e09ecad4b3bdf31",
+    "units": [
+     "cell_type",
+     "cluster_id",
+     "electrode_group",
+     "electrodes",
+     "electrodes_index",
+     "hemisphere",
+     "id",
+     "spike_group",
+     "spike_times",
+     "spike_times_index"
+    ],
+    "intervals": [
+     "epochs"
+    ],
+    "processing": [
+     "behavior",
+     "ecephys"
+    ],
+    "processing/behavior": [
+     "position",
+     "sleep_states",
+     "sleep_states_buzcode"
+    ],
+    "acquisition": [
+     "accelerometer",
+     "neck_emg"
+    ],
+    "general/extracellular_ephys/electrodes/location": {
+     "CA1 field of hippocampus": 128
+    }
+   }
+  ]
+ },
+ {
+  "ds": "000061",
+  "keywords": [
+   "sleep",
+   "sleep",
+   "non-REM",
+   "sleep"
+  ],
+  "nwb": 40,
+  "examples": [
+   {
+    "asset": "5a9cc6f1-aeaf-46cc-aae7-ea27960236ea",
+    "path": "sub-Rat08/sub-Rat08_ses-Rat08-20130708_ecephys+image.nwb",
+    "sha": "c8354cd32f89d93779972d89d6185a98004e609fba3199dd2ac8327b2e594511",
+    "units": [
+     "electrode_group",
+     "id",
+     "location",
+     "shank_id",
+     "spike_times",
+     "spike_times_index"
+    ],
+    "intervals": [
+     "epochs",
+     "trials"
+    ],
+    "processing": [
+     "behavior",
+     "ecephys"
+    ],
+    "processing/behavior": [
+     "states"
+    ],
+    "acquisition": [
+     "ElectricalSeries",
+     "Video: Rat08-20130708-02-run",
+     "Video: Rat08-20130708-04-run"
+    ],
+    "units/location": {
+     "hpc": 9,
+     "cen": 64,
+     "bla": 15,
+     "ladl": 45,
+     "den": 24,
+     "pir": 9
+    },
+    "general/extracellular_ephys/electrodes/location": {
+     "unknown": 160
+    }
+   },
+   {
+    "asset": "96cd3802-5f27-4d90-a0e5-b32e9173dc97",
+    "path": "sub-Rat09/sub-Rat09_ses-Rat09-20140404_ecephys+image.nwb",
+    "sha": "f8118799dd0e0e85f2e86181d13b49c56b204c8d768b9b38b5ba41a0fb49bec5",
+    "intervals": [
+     "epochs",
+     "trials"
+    ],
+    "processing": [
+     "ecephys"
+    ],
+    "acquisition": [
+     "ElectricalSeries",
+     "Video: Rat09-20140404-01-prerun",
+     "Video: Rat09-20140404-03-run",
+     "Video: Rat09-20140404-05-postrun"
+    ],
+    "general/extracellular_ephys/electrodes/location": {
+     "unknown": 127
+    }
+   },
+   {
+    "asset": "b8c99ad3-ec53-43bf-bdab-536284cf305c",
+    "path": "sub-Rat11/sub-Rat11_ses-Rat11-20150403_ecephys+image.nwb",
+    "sha": "fa9d7cfab95548d6254e9be66762e3bd46698472f84efce87eae92865c1714d2",
+    "intervals": [
+     "epochs"
+    ],
+    "processing": [
+     "ecephys"
+    ],
+    "acquisition": [
+     "Video: Rat11-20150403-01-run"
+    ],
+    "general/extracellular_ephys/electrodes/location": {
+     "unknown": 160
+    }
+   }
+  ]
+ },
+ {
+  "ds": "000213",
+  "keywords": []
+ },
+ {
+  "ds": "000218",
+  "keywords": [
+   "NREM",
+   "sleep"
+  ],
+  "nwb": 98,
+  "examples": [
+   {
+    "asset": "23a2a1c1-0b94-4164-9f98-42f1d88d0c49",
+    "path": "sub-DT1/sub-DT1_ses-DT1-rLS-20150723-1584um_ecephys.nwb",
+    "sha": "7b3753a01af842832f4146e189259f9b4d1af67640429179ab5277fea2433116",
+    "units": [
+     "cluster",
+     "electrode_group",
+     "electrodes",
+     "electrodes_index",
+     "id",
+     "max_waveform_channel",
+     "raw_waveform",
+     "region",
+     "shank",
+     "spike_times",
+     "spike_times_index",
+     "unit_name"
+    ],
+    "processing": [
+     "behavior",
+     "ecephys"
+    ],
+    "processing/behavior": [
+     "sleep_states"
+    ],
+    "acquisition": [
+     "ElectricalSeries"
+    ],
+    "units/region": {
+     "ls": 74
+    },
+    "general/extracellular_ephys/electrodes/location": {
+     "lateral septal nucleus": 30,
+     "unknown": 4
+    }
+   },
+   {
+    "asset": "db7dc0ad-9186-42a2-a351-18e6b54bdc67",
+    "path": "sub-DT7/sub-DT7_ses-20170317-288um-0um-merge_behavior+ecephys.nwb",
+    "sha": "df8f24dbb656011858e70545458461d998168a75ace8f945cac354711284fdcb",
+    "units": [
+     "cluster",
+     "electrode_group",
+     "electrodes",
+     "electrodes_index",
+     "id",
+     "region",
+     "shank",
+     "spike_times",
+     "spike_times_index",
+     "unit_name"
+    ],
+    "intervals": [
+     "trials"
+    ],
+    "processing": [
+     "behavior",
+     "ecephys"
+    ],
+    "processing/behavior": [
+     "error_per_marker",
+     "head_orientation",
+     "position",
+     "sleep_states",
+     "trial_conditions"
+    ],
+    "acquisition": [],
+    "units/region": {
+     "hpc": 43
+    },
+    "general/extracellular_ephys/electrodes/location": {
+     "hippocampal formation": 64,
+     "lateral septal nucleus": 64
+    }
+   },
+   {
+    "asset": "3193311f-2a48-4ef4-af9f-3330efe8e709",
+    "path": "sub-DT9/sub-DT9_ses-20170526-1116um-1000um-merge_behavior+ecephys.nwb",
+    "sha": "862672e610b30a348d3c29a0287e9f4d2f1792dbafccd1e5980142314e418dd4",
+    "units": [
+     "cluster",
+     "electrode_group",
+     "electrodes",
+     "electrodes_index",
+     "id",
+     "region",
+     "shank",
+     "spike_times",
+     "spike_times_index",
+     "unit_name"
+    ],
+    "intervals": [
+     "trials"
+    ],
+    "processing": [
+     "behavior",
+     "ecephys"
+    ],
+    "processing/behavior": [
+     "error_per_marker",
+     "head_orientation",
+     "position",
+     "trial_conditions"
+    ],
+    "acquisition": [],
+    "units/region": {
+     "ls": 20
+    },
+    "general/extracellular_ephys/electrodes/location": {
+     "lateral septal nucleus": 32,
+     "hippocampal formation": 64
+    }
+   }
+  ]
+ },
+ {
+  "ds": "000233",
+  "keywords": [
+   "sleep"
+  ],
+  "nwb": 345,
+  "examples": [
+   {
+    "asset": "f1a4a5cc-e688-41d9-81cc-7f82317498e3",
+    "path": "sub-CGM1/sub-CGM1_ses-CGM1-0um-181130-112307_ecephys.nwb",
+    "sha": "1ddb4a691fc66a0da8d018a5c4d9f8f676a5ad1b57c1903ea030980bb2214d5d",
+    "processing": [
+     "behavior",
+     "ecephys"
+    ],
+    "processing/behavior": [
+     "sleep_states"
+    ],
+    "acquisition": [
+     "Accelerometer",
+     "ElectricalSeriesRaw",
+     "GlucoseLevel"
+    ],
+    "general/extracellular_ephys/electrodes/location": {
+     "unknown": 32
+    }
+   },
+   {
+    "asset": "f839319d-415b-4d93-915f-fc4d87f7e34e",
+    "path": "sub-CGM36/sub-CGM36_ses-0um_0um_210221_091903_ecephys.nwb",
+    "sha": "210e2eb576db2dfdaa96b60923992e79ea401c478c8c2f52af0d181d096fe409",
+    "processing": [
+     "ecephys"
+    ],
+    "acquisition": [
+     "Accelerometer",
+     "ElectricalSeriesRaw",
+     "GlucoseLevel"
+    ],
+    "general/extracellular_ephys/electrodes/location": {
+     "unknown": 10
+    }
+   },
+   {
+    "asset": "beca2147-ab52-4a74-ad4f-dce1b98cd300",
+    "path": "sub-ros/sub-ros_ses-ros_210324_085014_ecephys.nwb",
+    "sha": "1f101cf936ae9ea4807b25c1abd5de6949aeef0d78777c1714bac936d23e0365",
+    "processing": [
+     "ecephys"
+    ],
+    "acquisition": [
+     "Accelerometer",
+     "ElectricalSeriesRaw",
+     "GlucoseLevel"
+    ],
+    "general/extracellular_ephys/electrodes/location": {
+     "unknown": 64
+    }
+   }
+  ]
+ },
+ {
+  "ds": "000451",
+  "keywords": [
+   "sleep"
+  ],
+  "nwb": 0,
+  "examples": []
+ },
+ {
+  "ds": "000552",
+  "keywords": []
+ },
+ {
+  "ds": "000978",
+  "keywords": [
+   "sleep"
+  ],
+  "nwb": 9,
+  "examples": [
+   {
+    "asset": "b6425692-0f32-4087-8412-aebcfc37cd96",
+    "path": "sub-JDS-SingleDay-ER1/sub-JDS-SingleDay-ER1_behavior+ecephys.nwb",
+    "sha": "508f7f4e5c1ef2b49373aef815bc64e6591ed7889407a3d57089d38dd4e2dba4",
+    "units": [
+     "electrodes",
+     "id",
+     "spike_times",
+     "spike_times_index"
+    ],
+    "intervals": [
+     "epoch intervals",
+     "trials"
+    ],
+    "processing": [
+     "behavior",
+     "ecephys"
+    ],
+    "processing/behavior": [
+     "Position"
+    ],
+    "acquisition": [
+     "ElectricalSeries"
+    ],
+    "general/extracellular_ephys/electrodes/location": {
+     "PFC": 30,
+     "CA1": 30
+    }
+   },
+   {
+    "asset": "f3a457e9-fa5b-45b4-9778-9c0e69de91a9",
+    "path": "sub-JDS-SingleDay-JS21/sub-JDS-SingleDay-JS21_behavior+ecephys.nwb",
+    "sha": "32977517317db3f0c48c6f899e08c76717241a69bff547cce14b78e1f0ca4f46",
+    "units": [
+     "electrodes",
+     "id",
+     "spike_times",
+     "spike_times_index"
+    ],
+    "intervals": [
+     "epoch intervals",
+     "trials"
+    ],
+    "processing": [
+     "behavior",
+     "ecephys"
+    ],
+    "processing/behavior": [
+     "Position"
+    ],
+    "acquisition": [
+     "ElectricalSeries"
+    ],
+    "general/extracellular_ephys/electrodes/location": {
+     "PFC": 38,
+     "CA1": 26
+    }
+   },
+   {
+    "asset": "785df3db-c72d-4ac7-927f-d88725dd4944",
+    "path": "sub-JDS-SingleDay-ZT2/sub-JDS-SingleDay-ZT2_obj-u40err_behavior+ecephys.nwb",
+    "sha": "5cf8f505aa5fc9b3630e33d1ce931f6b85691e5eb341bb3e118db2544c5f2d1b",
+    "units": [
+     "electrodes",
+     "id",
+     "spike_times",
+     "spike_times_index"
+    ],
+    "intervals": [
+     "epoch intervals",
+     "trials"
+    ],
+    "processing": [
+     "behavior",
+     "ecephys"
+    ],
+    "processing/behavior": [
+     "Position"
+    ],
+    "acquisition": [
+     "ElectricalSeries"
+    ],
+    "general/extracellular_ephys/electrodes/location": {
+     "PFC": 68,
+     "CA1": 60
+    }
+   }
+  ]
+ },
+ {
+  "ds": "001695",
+  "keywords": [
+   "DG",
+   "DG",
+   "sleep"
+  ]
+ },
+ {
+  "ds": "002096",
+  "keywords": [
+   "sleep",
+   "NREM",
+   "REM",
+   "sleep"
+  ],
+  "nwb": 77,
+  "examples": [
+   {
+    "asset": "ed400b26-a006-463d-8892-8c78193f4864",
+    "path": "sub-CP12/sub-CP12_ses-CP12-250530-090211_ecephys.nwb",
+    "sha": "77ffb12e61ce4aab82488af3af891d50afa4796b4a842aff8a161e97df2572c9",
+    "units": [
+     "ab_ratio",
+     "acg_asymptote",
+     "acg_c",
+     "acg_d",
+     "acg_fit_rsquare",
+     "acg_h",
+     "acg_refrac",
+     "acg_tau_burst",
+     "acg_tau_decay",
+     "acg_tau_rise",
+     "brainRegion",
+     "burstIndex_Doublets",
+     "burstIndex_Mizuseki2012",
+     "burstIndex_Royer2012",
+     "cluID",
+     "clu_id",
+     "cv2",
+     "deepSuperficial",
+     "deepSuperficialDistance",
+     "electrodeGroup",
+     "firingRate",
+     "firingRateCV",
+     "firingRateGiniCoeff",
+     "firingRateISI",
+     "firingRateInstability",
+     "group_id",
+     "id",
+     "maxWaveformCh",
+     "maxWaveformCh1",
+     "maxWaveformChannelOrder",
+     "peakVoltage",
+     "peakVoltage_expFit",
+     "peakVoltage_expFitLengthConstant",
+     "phy_amp",
+     "phy_maxWaveformCh1",
+     "polarity",
+     "population_modIndex",
+     "putativeCellType",
+     "refractoryPeriodViolation",
+     "ripples_modulationIndex"
+    ],
+    "intervals": [
+     "epochs",
+     "ripples",
+     "sleep_states"
+    ],
+    "processing": [
+     "ecephys"
+    ],
+    "acquisition": [],
+    "general/extracellular_ephys/electrodes/location": {
+     "CA1": 32
+    }
+   },
+   {
+    "asset": "b44ea42b-e34c-425b-9386-885df45a9c08",
+    "path": "sub-CP19/sub-CP19_ses-CP19-260415-090924_ecephys.nwb",
+    "sha": "f10077a6ff624414a81cb9bee8001674786faa2afabcb2542f958b4a9fb4c5df",
+    "units": [
+     "ab_ratio",
+     "acg_asymptote",
+     "acg_c",
+     "acg_d",
+     "acg_fit_rsquare",
+     "acg_h",
+     "acg_refrac",
+     "acg_tau_burst",
+     "acg_tau_decay",
+     "acg_tau_rise",
+     "brainRegion",
+     "burstIndex_Doublets",
+     "burstIndex_Mizuseki2012",
+     "burstIndex_Royer2012",
+     "cluID",
+     "clu_id",
+     "cv2",
+     "deepSuperficial",
+     "deepSuperficialDistance",
+     "electrodeGroup",
+     "firingRate",
+     "firingRateCV",
+     "firingRateGiniCoeff",
+     "firingRateISI",
+     "firingRateInstability",
+     "group_id",
+     "id",
+     "maxWaveformCh",
+     "maxWaveformCh1",
+     "maxWaveformChannelOrder",
+     "peakVoltage",
+     "peakVoltage_expFit",
+     "peakVoltage_expFitLengthConstant",
+     "phy_amp",
+     "phy_maxWaveformCh1",
+     "polarity",
+     "population_modIndex",
+     "putativeCellType",
+     "refractoryPeriodViolation",
+     "ripples_modulationIndex"
+    ],
+    "intervals": [
+     "epochs",
+     "ripples",
+     "sleep_states"
+    ],
+    "processing": [
+     "ecephys"
+    ],
+    "acquisition": [],
+    "general/extracellular_ephys/electrodes/location": {
+     "CA1": 128
+    }
+   },
+   {
+    "asset": "03936380-3c6e-4a00-83c0-b45ca4bd1908",
+    "path": "sub-CP9/sub-CP9_ses-CP9-250501-114745_ecephys.nwb",
+    "sha": "1d3fae86082dfd50abf9e2407bd3b517c98563b4c1193d4bd4ab56e79452a3dc",
+    "units": [
+     "ab_ratio",
+     "acg_asymptote",
+     "acg_c",
+     "acg_d",
+     "acg_fit_rsquare",
+     "acg_h",
+     "acg_refrac",
+     "acg_tau_burst",
+     "acg_tau_decay",
+     "acg_tau_rise",
+     "brainRegion",
+     "burstIndex_Doublets",
+     "burstIndex_Mizuseki2012",
+     "burstIndex_Royer2012",
+     "cluID",
+     "clu_id",
+     "cv2",
+     "deepSuperficial",
+     "deepSuperficialDistance",
+     "electrodeGroup",
+     "firingRate",
+     "firingRateCV",
+     "firingRateGiniCoeff",
+     "firingRateISI",
+     "firingRateInstability",
+     "group_id",
+     "id",
+     "maxWaveformCh",
+     "maxWaveformCh1",
+     "maxWaveformChannelOrder",
+     "peakVoltage",
+     "peakVoltage_expFit",
+     "peakVoltage_expFitLengthConstant",
+     "phy_amp",
+     "phy_maxWaveformCh1",
+     "polarity",
+     "population_modIndex",
+     "putativeCellType",
+     "refractoryPeriodViolation",
+     "ripples_modulationIndex"
+    ],
+    "intervals": [
+     "ripples",
+     "sleep_states"
+    ],
+    "processing": [
+     "ecephys"
+    ],
+    "acquisition": [],
+    "general/extracellular_ephys/electrodes/location": {
+     "CA1": 64
+    }
+   }
+  ]
+ },
+ {
+  "ds": "000003",
+  "keywords": [
+   "dentate",
+   "dentate",
+   "dentate"
+  ]
+ },
+ {
+  "ds": "000030",
+  "keywords": [
+   "dentate"
+  ],
+  "nwb": 0,
+  "examples": []
+ },
+ {
+  "ds": "000165",
+  "keywords": [
+   "Dentate",
+   "DG",
+   "DG",
+   "Dentate"
+  ],
+  "nwb": 572,
+  "examples": [
+   {
+    "asset": "975758da-2452-4df4-a072-a8eea5a85263",
+    "path": "sub-Adobo/sub-Adobo_ses-Adobo01_HomeCage_behavior+ecephys.nwb",
+    "sha": "c20b0962296f6045d06b8978d9b3fb5568d071544198d4101399614778725af3",
+    "units": [
+     "electrodes",
+     "id",
+     "spike_times",
+     "spike_times_index"
+    ],
+    "intervals": [],
+    "processing": [
+     "behavior",
+     "ecephys"
+    ],
+    "processing/behavior": [
+     "Position"
+    ],
+    "acquisition": [],
+    "general/extracellular_ephys/electrodes/location": {
+     "cc": 1,
+     "ca1-so": 3,
+     "ca1-pyr": 3,
+     "ca1-sr": 4,
+     "ca1-slm": 3,
+     "ca3-sr mua": 1,
+     "ca3-pyr": 2,
+     "ca3-so": 1,
+     "ca1-pyr 1 mua": 1,
+     "dg-mol": 3,
+     "dg-val gc": 3,
+     "ca3-sr": 1,
+     "dg-val hil": 1,
+     "dg-low mol": 2,
+     "deep-deep": 2,
+     "dg-val gc mua": 1
+    }
+   },
+   {
+    "asset": "3c6c90b4-555c-4dd8-941a-9773ee0165a6",
+    "path": "sub-Mantis/sub-Mantis_ses-Mantis01_HomeCage_behavior+ecephys.nwb",
+    "sha": "c609ba904a34b3d07fb103e00aefe107b8b501e5097062ee5ab138961f6b337d",
+    "units": [
+     "electrodes",
+     "id",
+     "spike_times",
+     "spike_times_index"
+    ],
+    "intervals": [],
+    "processing": [
+     "behavior",
+     "ecephys"
+    ],
+    "processing/behavior": [
+     "Position"
+    ],
+    "acquisition": [],
+    "general/extracellular_ephys/electrodes/location": {
+     "cortex": 6,
+     "cc": 2,
+     "alv": 1,
+     "ca1-so": 2,
+     "ca1-pyr": 2,
+     "ca1-pyr 1": 1,
+     "ca1-sr": 4,
+     "ca1-border": 1,
+     "ca1-slm": 3,
+     "dg-mol": 3,
+     "dg-gc": 4,
+     "ca3-pyr": 2,
+     "dg-low mol": 1
+    }
+   },
+   {
+    "asset": "6ad25c72-9f94-4fe0-9eac-c88ca688545d",
+    "path": "sub-Worf/sub-Worf_ses-Worf17-HomeCage_behavior+ecephys.nwb",
+    "sha": "875ed176818b672eac94f5a234336e2406eaa8bb9768a2082c2b3584fc8963ee",
+    "units": [
+     "electrodes",
+     "id",
+     "spike_times",
+     "spike_times_index"
+    ],
+    "intervals": [],
+    "processing": [
+     "behavior",
+     "ecephys"
+    ],
+    "processing/behavior": [
+     "Position"
+    ],
+    "acquisition": [],
+    "general/extracellular_ephys/electrodes/location": {
+     "cc": 1,
+     "ca1-so": 4,
+     "ca1-pyr": 2,
+     "ca1-sr": 4,
+     "ca1-slm": 3,
+     "dg-val mol": 3,
+     "ca3-sr": 1,
+     "ca3-pyr mua": 1,
+     "ca1-pyr mua": 1,
+     "dg-val hil mua": 1,
+     "dg-low mol": 2,
+     "deep-deep": 4,
+     "dg-val gc": 1,
+     "shallow": 2,
+     "ca1-pyr 1": 1,
+     "dg-mol": 1
+    }
+   }
+  ]
+ },
+ {
+  "ds": "000690",
+  "keywords": []
+ },
+ {
+  "ds": "001280",
+  "keywords": []
+ },
+ {
+  "ds": "001361",
+  "keywords": []
+ },
+ {
+  "ds": "001701",
+  "keywords": []
+ },
+ {
+  "ds": "001702",
+  "keywords": []
+ },
+ {
+  "ds": "001836",
+  "keywords": []
+ },
+ {
+  "ds": "001545",
+  "keywords": [
+   "dentate",
+   "granule cell"
+  ],
+  "nwb": 48,
+  "examples": [
+   {
+    "asset": "503e9857-c698-49af-bc6d-5dbb3f24c175",
+    "path": "sub-NRG-LL261/sub-NRG-LL261_ses-Recordings-from-animal-NRG-LL261-on-07-Jun-2022_obj-10gqpu2_icephys.nwb",
+    "sha": "2b1c0f855d462680f9accb991cb0283e6ec8db5ed3e794c5aee7dcd562f98c3c",
+    "intervals": [],
+    "processing": [],
+    "acquisition": [
+     "constant_response_001",
+     "constant_response_002",
+     "constant_response_003",
+     "constant_response_004",
+     "constant_response_005",
+     "constant_response_006",
+     "constant_response_007",
+     "constant_response_008",
+     "constant_response_009",
+     "constant_response_010",
+     "constant_response_011",
+     "constant_response_012",
+     "constant_response_013",
+     "constant_response_014",
+     "constant_response_015",
+     "constant_response_016",
+     "constant_response_017",
+     "constant_response_018",
+     "constant_response_019",
+     "constant_response_020",
+     "constant_response_021",
+     "constant_response_022"
+    ]
+   },
+   {
+    "asset": "4ae25f94-9f01-4735-a9e3-09b4e226497e",
+    "path": "sub-NRG-LL304/sub-NRG-LL304_ses-Recordings-from-animal-NRG-LL304-on-01-Sep-2022_obj-3m4o88_icephys.nwb",
+    "sha": "f1c34cdb65ebb16e43952d6979e38720d377e3ee1f557573b6afe6556b489d3b",
+    "intervals": [],
+    "processing": [],
+    "acquisition": [
+     "constant_response_001",
+     "constant_response_002",
+     "constant_response_003",
+     "constant_response_004",
+     "constant_response_005",
+     "constant_response_006",
+     "constant_response_007",
+     "constant_response_008",
+     "constant_response_009",
+     "constant_response_010",
+     "constant_response_011",
+     "constant_response_012",
+     "constant_response_013",
+     "constant_response_014",
+     "constant_response_015",
+     "constant_response_016",
+     "constant_response_017"
+    ]
+   },
+   {
+    "asset": "098de649-e301-497e-96d4-4900ca0e2c90",
+    "path": "sub-NRG-VV326/sub-NRG-VV326_ses-Recordings-from-animal-NRG-VV326-on-17-Oct-2022_obj-uw3m7g_icephys.nwb",
+    "sha": "04199d7240210ba6158fd4c78d64f249c45992298264b8ba85ba265d5a1555b4",
+    "intervals": [],
+    "processing": [],
+    "acquisition": [
+     "constant_response_001",
+     "constant_response_002",
+     "constant_response_003",
+     "constant_response_004",
+     "constant_response_005",
+     "constant_response_006",
+     "constant_response_007",
+     "constant_response_008",
+     "constant_response_009",
+     "constant_response_010",
+     "constant_response_011",
+     "constant_response_012",
+     "constant_response_013",
+     "constant_response_014",
+     "constant_response_015",
+     "constant_response_016"
+    ]
+   }
+  ]
+ }
+]
