@@ -72,6 +72,8 @@ def fetch(r):
 if __name__=="__main__":
     todo=[q for q in read("coverage") if q["ds"]=="000003" and q["hilus"]==1
           and q["counts"].get("DG",0)>=6 and (q["shanks"]>=2 or q["animal"]=="YutaMouse45")]
+    todo.extend(q for q in prior.values() if q["group"]=="train")
+    assert len(todo)==len({r["asset"] for r in todo})
     assert set(old)<={r["asset"] for r in todo} and {r["animal"] for r in todo}==set(groups)
     with ThreadPoolExecutor(6) as pool:
         rows=list(pool.map(fetch,todo))
