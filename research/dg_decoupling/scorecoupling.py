@@ -9,7 +9,8 @@ Y=["distance","W"]
 MODELS={"mean":[],"sync":["early_sync"],"time":["early_memory"],
         "joint":["early_sync","early_memory"],"tilt":["early_tilt"],"slow":["early_slow"],
         "slow_time":["early_slow","early_memory"],"within":["early_inner","early_local"],
-        "previous":["early_slow","early_own"]}
+        "previous":["early_slow","early_own"],
+        "own":["early_own"],"sync_own":["early_sync","early_own"]}
 
 
 def features():
