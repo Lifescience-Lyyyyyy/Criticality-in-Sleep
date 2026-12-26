@@ -42,6 +42,7 @@ jobs:
             /research/dg_transfer/results/transfer.json
             /research/dg_decoupling/results/decouple.json
             /research/dg_spectra/results/spectra.json
+            /research/dg_repeat/results/retest.json
             /research/rem_gap/results/gap.json
             /research/rem_history/results/memory.json
             /research/depth_gain/results/depth.json
@@ -113,6 +114,7 @@ jobs:
             matlab-dynamics-atlas-native-pair-dgtransfer-*) input=research/dg_transfer/results/transfer.json ;;
             matlab-dynamics-atlas-native-pair-dgsplit-*) input=research/dg_decoupling/results/decouple.json ;;
             matlab-dynamics-atlas-native-pair-dgspec-*) input=research/dg_spectra/results/spectra.json ;;
+            matlab-dynamics-atlas-native-pair-dgrepeat-*) input=research/dg_repeat/results/retest.json ;;
             matlab-dynamics-atlas-native-pair-remgap-*) input=research/rem_gap/results/gap.json ;;
             matlab-dynamics-atlas-native-pair-remlag-*) input=research/rem_history/results/memory.json ;;
             matlab-dynamics-atlas-native-pair-depth-*) input=research/depth_gain/results/depth.json ;;
