@@ -98,7 +98,7 @@ jobs:
             matlab-dynamics-atlas-native-pair-lag-*) input=research/lag_decay/results/lag.json ;;
             matlab-dynamics-atlas-native-pair-fast-*) input=research/fast_sharing/results/fast.json ;;
             matlab-dynamics-atlas-native-pair-hetero-*) input=research/gain_heterogeneity/results/hetero.json ;;
-            matlab-dynamics-atlas-native-pair-repeat-*) input=research/date_stability/results/repeat.json ;;
+            matlab-dynamics-atlas-native-pair-dates-*) input=research/date_stability/results/repeat.json ;;
             matlab-dynamics-atlas-native-pair-depth-*) input=research/depth_gain/results/depth.json ;;
             matlab-dynamics-atlas-native-pair-space-*) input=research/spatial_length/results/space.json ;;
             matlab-dynamics-atlas-native-pair-gain-*) input=research/slow_gain/results/gain.json ;;
