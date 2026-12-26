@@ -46,6 +46,12 @@ def audit():
     assert len(p)==len(v) and np.allclose(p.memory,p.mix+p.sum_persistence+p.difference_persistence)
     control=tab("surrogate").pivot(index=["asset","state"],columns="model",values="sync")
     assert np.allclose(control.observed,control.shuffle_time)
+    past=tab("past_sessions").set_index(["asset","state"])
+    original=a.set_index(["asset","state"]).loc[past.index]
+    assert len(past)==len(a) and past.index.is_unique
+    assert np.allclose(past.full,original.own_r2) and np.allclose(past.c0,original.s_center)
+    assert np.allclose(past.between+past.within,past.full)
+    assert np.allclose(past.earlier+past.added,past.full_prior)
     rc=read("decouple_receipt")
     assert rc["input_sha256"]==sha256((R/"decouple.json").read_bytes()).hexdigest()
     assert rc["toolkit"]=="f26c782dca3b1c9ab18cc92c6449591c44e0d507" and "R2024b" in rc["matlab"]
