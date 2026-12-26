@@ -79,5 +79,6 @@
   "research/rem_history/results/per_date.csv": "55f8acf742da8e465ab3147b850dd9c59cf856992d8e179640793adca35b5ffb",
   "research/rem_history/results/memory.json": "13b6e41f2bbfa7a4d30f4871de294a697635e80f9eb469eeeb878fdf5ffe7d6f",
   "research/rem_history/results/memory_fits.csv": "c13b55c024edf1ec8910fa3ed662dcd0681f797d9e01530e364974b27f3c097f",
-  "research/rem_history/results/memory_receipt.json": "4381cd45609a199924a1dfa62cb15ca36c4528357518a887d61dcab8e1f35ddf"
+  "research/rem_history/results/memory_receipt.json": "4381cd45609a199924a1dfa62cb15ca36c4528357518a887d61dcab8e1f35ddf",
+  "research/rem_history/results/design.csv": "12d10e60702256ee5e7efedaa9475ad5a7aff6769e28ed40af30f8bfb54f7e16"
 }
