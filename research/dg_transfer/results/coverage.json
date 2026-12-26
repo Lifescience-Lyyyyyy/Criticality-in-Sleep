@@ -1,0 +1,1715 @@
+[
+ {
+  "ds": "000003",
+  "asset": "9001fabf-b5b7-4d24-a48b-2827b68824a4",
+  "version": "0.261122.2143",
+  "sha256": "9b162fc12be29a0663a1996bfc7ae789a9aa3d26a9674342b33db5d899ff4f19",
+  "animal": "YutaMouse20",
+  "path": "sub-YutaMouse20/sub-YutaMouse20_ses-YutaMouse20-140321_behavior+ecephys.nwb",
+  "start": "2014-03-21T00:00:00-04:00",
+  "counts": {
+   "DG": 22
+  },
+  "shanks": 4,
+  "contacts": {
+   "Hippocampal region": 65
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels, group 8 with 1 channel)",
+  "labels": {
+   "awake": 3,
+   "quiet": 6,
+   "nrem": 8,
+   "transit": 2,
+   "rem": 2
+  },
+  "blocks": {
+   "WAKE": 131,
+   "NREM": 151,
+   "REM": 7
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "d252c748-93bb-4fdf-afce-65fdbcffd4e9",
+  "version": "0.261122.2143",
+  "sha256": "4d3826e4c2794ff697d7a1d362644a04fab631f7b21f03bc60c215c1ae6deec3",
+  "animal": "YutaMouse20",
+  "path": "sub-YutaMouse20/sub-YutaMouse20_ses-YutaMouse20-140324_behavior+ecephys.nwb",
+  "start": "2014-03-24T00:00:00-04:00",
+  "counts": {
+   "DG": 38,
+   "unknown": 4
+  },
+  "shanks": 5,
+  "contacts": {
+   "Hippocampal region": 65
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels, group 8 with 1 channel)",
+  "labels": {
+   "awake": 3,
+   "quiet": 12,
+   "nrem": 13,
+   "transit": 4,
+   "rem": 4
+  },
+  "blocks": {
+   "WAKE": 59,
+   "NREM": 299,
+   "REM": 18
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "17582071-969a-42dc-8f7e-9dbf86534de4",
+  "version": "0.261122.2143",
+  "sha256": "823a5603215172afe1b402550bff1b8f9d62a34416aa7ff2805c9391f1c2f576",
+  "animal": "YutaMouse20",
+  "path": "sub-YutaMouse20/sub-YutaMouse20_ses-YutaMouse20-140325_behavior+ecephys.nwb",
+  "start": "2014-03-25T00:00:00-04:00",
+  "counts": {
+   "DG": 19,
+   "unknown": 17
+  },
+  "shanks": 5,
+  "contacts": {
+   "Hippocampal region": 65
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels, group 8 with 1 channel)",
+  "labels": {
+   "awake": 6,
+   "nrem": 13,
+   "transit": 5,
+   "rem": 5,
+   "quiet": 4
+  },
+  "blocks": {
+   "WAKE": 88,
+   "NREM": 379,
+   "REM": 25
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "cfe660e7-6283-4a98-978d-28f86bb54c59",
+  "version": "0.261122.2143",
+  "sha256": "dc3eab312f162f110cc6b89fb2b9c21961b7d27d12f3f05068475c41c7a7f24d",
+  "animal": "YutaMouse20",
+  "path": "sub-YutaMouse20/sub-YutaMouse20_ses-YutaMouse20-140327_behavior+ecephys.nwb",
+  "start": "2014-03-27T00:00:00-04:00",
+  "counts": {
+   "DG": 6,
+   "unknown": 8
+  },
+  "shanks": 2,
+  "contacts": {
+   "Hippocampal region": 65
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels, group 8 with 1 channel)",
+  "labels": {
+   "awake": 7,
+   "nrem": 11,
+   "quiet": 8,
+   "transit": 1,
+   "rem": 1
+  },
+  "blocks": {
+   "WAKE": 145,
+   "NREM": 263,
+   "REM": 5
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "82d3ff9f-845f-4000-9672-c7c57c16d710",
+  "version": "0.261122.2143",
+  "sha256": "97d00b3b57614d73f1e297a2e0a0ecef8657e3606670223b3abcd8613d9d42d3",
+  "animal": "YutaMouse20",
+  "path": "sub-YutaMouse20/sub-YutaMouse20_ses-YutaMouse20-140328_behavior+ecephys.nwb",
+  "start": "2014-03-28T00:00:00-04:00",
+  "counts": {
+   "unknown": 21,
+   "DG": 1
+  },
+  "shanks": 1,
+  "contacts": {
+   "Hippocampal region": 65
+  },
+  "hilus": 0,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels, group 8 with 1 channel)",
+  "labels": {
+   "awake": 4,
+   "nrem": 10,
+   "quiet": 4,
+   "transit": 2,
+   "rem": 2
+  },
+  "blocks": {
+   "WAKE": 281,
+   "NREM": 331,
+   "REM": 18
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "c36613cc-1581-4628-8e7f-8cbd73f6910f",
+  "version": "0.261122.2143",
+  "sha256": "4168bee9f26b116ba97a9d4cc2377ddaac9739c8f4aa1b6163a683dcff7fc6a7",
+  "animal": "YutaMouse23",
+  "path": "sub-YutaMouse23/sub-YutaMouse23_ses-YutaMouse23-140804_behavior+ecephys.nwb",
+  "start": "2014-08-04T00:00:00-04:00",
+  "counts": {
+   "DG": 10,
+   "unknown": 1
+  },
+  "shanks": 3,
+  "contacts": {
+   "Hippocampal region": 65
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels, group 8 with 1 channel)",
+  "labels": {
+   "awake": 3,
+   "nrem": 22,
+   "quiet": 13,
+   "transit": 8,
+   "rem": 8
+  },
+  "blocks": {
+   "WAKE": 214,
+   "NREM": 531,
+   "REM": 41
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "2425621c-da59-42f9-b509-ee7eb6d54815",
+  "version": "0.261122.2143",
+  "sha256": "0a9fa91e7a81db0750b0ea46c475f913816779708535a24b9e0a9366ad0f87f1",
+  "animal": "YutaMouse23",
+  "path": "sub-YutaMouse23/sub-YutaMouse23_ses-YutaMouse23-140805_behavior+ecephys.nwb",
+  "start": "2014-08-05T00:00:00-04:00",
+  "counts": {
+   "DG": 29
+  },
+  "shanks": 4,
+  "contacts": {
+   "Hippocampal region": 65
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels, group 8 with 1 channel)",
+  "labels": {
+   "awake": 11,
+   "nrem": 19,
+   "quiet": 6,
+   "transit": 5,
+   "rem": 5
+  },
+  "blocks": {
+   "WAKE": 240,
+   "NREM": 413,
+   "REM": 37
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "5e0786f3-289a-4f29-84ea-dbee1a9f0d12",
+  "version": "0.261122.2143",
+  "sha256": "927a743070b53901f97c845049cc579a1c7953fab9ffd204e3664b4e0a4978b9",
+  "animal": "YutaMouse23",
+  "path": "sub-YutaMouse23/sub-YutaMouse23_ses-YutaMouse23-140806_behavior+ecephys.nwb",
+  "start": "2014-08-06T00:00:00-04:00",
+  "counts": {
+   "DG": 34
+  },
+  "shanks": 4,
+  "contacts": {
+   "Hippocampal region": 65
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels, group 8 with 1 channel)",
+  "labels": {
+   "nrem": 10,
+   "awake": 5,
+   "quiet": 3,
+   "transit": 4,
+   "rem": 4
+  },
+  "blocks": {
+   "WAKE": 315,
+   "NREM": 343,
+   "REM": 25
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "796a5d34-b498-455d-a8d0-08f6e50c46ce",
+  "version": "0.261122.2143",
+  "sha256": "4067fa2b909cff938113a915f9d56ce314c854cb8b5397733c3ee12d3229819d",
+  "animal": "YutaMouse33",
+  "path": "sub-YutaMouse33/sub-YutaMouse33_ses-YutaMouse33-150218_behavior+ecephys.nwb",
+  "start": "2015-02-18T00:00:00-05:00",
+  "counts": {
+   "DG": 5,
+   "unknown": 8
+  },
+  "shanks": 4,
+  "contacts": {
+   "Hippocampal region": 96
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64): 8 shanks 200 um apart, each with 8 staggered recording sites 20 um apart vertically",
+  "labels": {
+   "awake": 2,
+   "nrem": 4,
+   "transit": 3,
+   "rem": 3
+  },
+  "blocks": {
+   "WAKE": 327,
+   "NREM": 388,
+   "REM": 25
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "d2b5b924-ff1a-4503-ba4f-b9031183915a",
+  "version": "0.261122.2143",
+  "sha256": "aa82e15bdb164988a1531dc67307d0964cdf1e2ace00fc8a24c4d076083d2368",
+  "animal": "YutaMouse33",
+  "path": "sub-YutaMouse33/sub-YutaMouse33_ses-YutaMouse33-150219_behavior+ecephys.nwb",
+  "start": "2015-02-19T00:00:00-05:00",
+  "counts": {
+   "DG": 24,
+   "unknown": 11
+  },
+  "shanks": 6,
+  "contacts": {
+   "Hippocampal region": 96
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64): 8 shanks 200 um apart, each with 8 staggered recording sites 20 um apart vertically",
+  "labels": {
+   "awake": 3,
+   "nrem": 2,
+   "transit": 1,
+   "rem": 1
+  },
+  "blocks": {
+   "WAKE": 399,
+   "NREM": 284,
+   "REM": 4
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "ae8613d0-d240-440d-96f2-bdb6cf393847",
+  "version": "0.261122.2143",
+  "sha256": "236c80415ad8b71b423b290ff6f8a2898c97243eba3e4f53a45e50af25fe7b20",
+  "animal": "YutaMouse33",
+  "path": "sub-YutaMouse33/sub-YutaMouse33_ses-YutaMouse33-150220_behavior+ecephys.nwb",
+  "start": "2015-02-20T00:00:00-05:00",
+  "counts": {
+   "DG": 28,
+   "unknown": 13
+  },
+  "shanks": 7,
+  "contacts": {
+   "Hippocampal region": 96
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64): 8 shanks 200 um apart, each with 8 staggered recording sites 20 um apart vertically",
+  "labels": {
+   "awake": 2,
+   "nrem": 3,
+   "transit": 2,
+   "rem": 2,
+   "quiet": 1
+  },
+  "blocks": {
+   "WAKE": 306,
+   "NREM": 373,
+   "REM": 4
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "8fcd8ce6-9adf-488e-90a0-0f342449b667",
+  "version": "0.261122.2143",
+  "sha256": "7bf33e3882fe687a4d73c2f4d52dbf11a778b20e80c4a047291c95a07b123a2f",
+  "animal": "YutaMouse33",
+  "path": "sub-YutaMouse33/sub-YutaMouse33_ses-YutaMouse33-150221_behavior+ecephys.nwb",
+  "start": "2015-02-21T00:00:00-05:00",
+  "counts": {
+   "DG": 37,
+   "unknown": 16
+  },
+  "shanks": 6,
+  "contacts": {
+   "Hippocampal region": 96
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64): 8 shanks 200 um apart, each with 8 staggered recording sites 20 um apart vertically",
+  "labels": {
+   "awake": 3,
+   "nrem": 5,
+   "transit": 2,
+   "rem": 2
+  },
+  "blocks": {
+   "WAKE": 484,
+   "NREM": 237,
+   "REM": 14
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "c868d4b8-02cf-4b6a-8345-55021c8f37f9",
+  "version": "0.261122.2143",
+  "sha256": "c7a36ae66c67676371d5d7cf136367fa2f55a9cd8fb1cc588914fc3b5f058207",
+  "animal": "YutaMouse33",
+  "path": "sub-YutaMouse33/sub-YutaMouse33_ses-YutaMouse33-150222_behavior+ecephys.nwb",
+  "start": "2015-02-22T00:00:00-05:00",
+  "counts": {
+   "DG": 61,
+   "unknown": 7
+  },
+  "shanks": 7,
+  "contacts": {
+   "Hippocampal region": 96
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64): 8 shanks 200 um apart, each with 8 staggered recording sites 20 um apart vertically",
+  "labels": {
+   "awake": 2,
+   "quiet": 2,
+   "nrem": 6,
+   "transit": 5,
+   "rem": 5
+  },
+  "blocks": {
+   "WAKE": 344,
+   "NREM": 306,
+   "REM": 26
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "da684b6c-237a-4784-afd3-3a881e69d256",
+  "version": "0.261122.2143",
+  "sha256": "8c291a4556308be42fcfb6ea2aca2d7a3baee872b5bcd636ac0de7da63411f82",
+  "animal": "YutaMouse33",
+  "path": "sub-YutaMouse33/sub-YutaMouse33_ses-YutaMouse33-150223_behavior+ecephys.nwb",
+  "start": "2015-02-23T00:00:00-05:00",
+  "counts": {
+   "DG": 63,
+   "unknown": 5
+  },
+  "shanks": 7,
+  "contacts": {
+   "Hippocampal region": 96
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64): 8 shanks 200 um apart, each with 8 staggered recording sites 20 um apart vertically",
+  "labels": {
+   "awake": 4,
+   "nrem": 5,
+   "transit": 2,
+   "rem": 2,
+   "quiet": 2
+  },
+  "blocks": {
+   "WAKE": 449,
+   "NREM": 348,
+   "REM": 5
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "400e8ef7-1149-48fd-b6bc-14f2fd930367",
+  "version": "0.261122.2143",
+  "sha256": "77eea272401f3fc2053b85ee508c051633b0c3b8a5cba69654ae7a5f983d3208",
+  "animal": "YutaMouse33",
+  "path": "sub-YutaMouse33/sub-YutaMouse33_ses-YutaMouse33-150224_behavior+ecephys.nwb",
+  "start": "2015-02-24T00:00:00-05:00",
+  "counts": {
+   "DG": 45,
+   "unknown": 9
+  },
+  "shanks": 5,
+  "contacts": {
+   "Hippocampal region": 96
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64): 8 shanks 200 um apart, each with 8 staggered recording sites 20 um apart vertically",
+  "labels": {
+   "awake": 2,
+   "nrem": 6,
+   "transit": 5,
+   "rem": 5
+  },
+  "blocks": {
+   "WAKE": 468,
+   "NREM": 339,
+   "REM": 17
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "bae558ba-9a4f-49c8-9852-d38808b8ac12",
+  "version": "0.261122.2143",
+  "sha256": "3c2c1a30f1b6f01f01fd0c4d947d8a3575ea9a88570b342e003dda872cad77ae",
+  "animal": "YutaMouse33",
+  "path": "sub-YutaMouse33/sub-YutaMouse33_ses-YutaMouse33-150225_behavior+ecephys.nwb",
+  "start": "2015-02-25T00:00:00-05:00",
+  "counts": {
+   "DG": 48,
+   "unknown": 10
+  },
+  "shanks": 4,
+  "contacts": {
+   "Hippocampal region": 96
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64): 8 shanks 200 um apart, each with 8 staggered recording sites 20 um apart vertically",
+  "labels": {
+   "awake": 3,
+   "nrem": 6,
+   "transit": 4,
+   "rem": 4
+  },
+  "blocks": {
+   "WAKE": 400,
+   "NREM": 265,
+   "REM": 25
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "5e6cd9d5-b0d3-4393-9a75-771b77f71ea9",
+  "version": "0.261122.2143",
+  "sha256": "043f2e95ca1597e57666928057ba2da472d554314a8f73fc6868f3d9c521e62f",
+  "animal": "YutaMouse33",
+  "path": "sub-YutaMouse33/sub-YutaMouse33_ses-YutaMouse33-150226_behavior+ecephys.nwb",
+  "start": "2015-02-26T00:00:00-05:00",
+  "counts": {
+   "unknown": 25,
+   "DG": 22
+  },
+  "shanks": 4,
+  "contacts": {
+   "Hippocampal region": 96
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64): 8 shanks 200 um apart, each with 8 staggered recording sites 20 um apart vertically",
+  "labels": {
+   "awake": 2,
+   "nrem": 4,
+   "transit": 3,
+   "rem": 3
+  },
+  "blocks": {
+   "WAKE": 440,
+   "NREM": 299,
+   "REM": 17
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "960d29ba-d9e1-4953-aa52-8a5436c26125",
+  "version": "0.261122.2143",
+  "sha256": "45715add1283738878f117be7c571ff17919b30c2513757391a3f89f25d175b3",
+  "animal": "YutaMouse37",
+  "path": "sub-YutaMouse37/sub-YutaMouse37_ses-YutaMouse37-150609_behavior+ecephys.nwb",
+  "start": "2015-06-09T00:00:00-04:00",
+  "counts": {
+   "DG": 9,
+   "unknown": 6
+  },
+  "shanks": 2,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels)",
+  "labels": {
+   "awake": 4,
+   "nrem": 14,
+   "transit": 12,
+   "rem": 13,
+   "quiet": 4
+  },
+  "blocks": {
+   "WAKE": 554,
+   "NREM": 344,
+   "REM": 33
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "8175774b-f0e2-4c2d-9548-039406db236b",
+  "version": "0.261122.2143",
+  "sha256": "bdf6be8587bc55b4676f495eb68ea67927a718e76fda4cead953098f6d637732",
+  "animal": "YutaMouse37",
+  "path": "sub-YutaMouse37/sub-YutaMouse37_ses-YutaMouse37-150610_behavior+ecephys.nwb",
+  "start": "2015-06-10T00:00:00-04:00",
+  "counts": {
+   "DG": 15,
+   "unknown": 9
+  },
+  "shanks": 2,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels)",
+  "labels": {
+   "awake": 4,
+   "nrem": 9,
+   "transit": 5,
+   "rem": 5,
+   "quiet": 1
+  },
+  "blocks": {
+   "WAKE": 707,
+   "NREM": 269,
+   "REM": 14
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "ee56746f-6a74-484d-9185-df7ee36df5ac",
+  "version": "0.261122.2143",
+  "sha256": "8f17db986b01981765357a4f10658cf12727048d55a8383792a0e894193c2318",
+  "animal": "YutaMouse37",
+  "path": "sub-YutaMouse37/sub-YutaMouse37_ses-YutaMouse37-150611_behavior+ecephys.nwb",
+  "start": "2015-06-11T00:00:00-04:00",
+  "counts": {
+   "DG": 24,
+   "unknown": 15
+  },
+  "shanks": 2,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels)",
+  "labels": {
+   "nrem": 12,
+   "transit": 9,
+   "rem": 10,
+   "awake": 1
+  },
+  "blocks": {
+   "WAKE": 672,
+   "NREM": 262,
+   "REM": 23
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "b92db10a-bdbf-4aa1-82a3-52cd90cbedfa",
+  "version": "0.261122.2143",
+  "sha256": "653bba38d131b127bce22111d12ebe9c63d81702d6b551133495a4581128924a",
+  "animal": "YutaMouse37",
+  "path": "sub-YutaMouse37/sub-YutaMouse37_ses-YutaMouse37-150612_behavior+ecephys.nwb",
+  "start": "2015-06-12T00:00:00-04:00",
+  "counts": {
+   "DG": 11,
+   "unknown": 18
+  },
+  "shanks": 1,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels)",
+  "labels": {
+   "quiet": 2,
+   "awake": 3,
+   "nrem": 14,
+   "transit": 12,
+   "rem": 10
+  },
+  "blocks": {
+   "WAKE": 489,
+   "NREM": 478,
+   "REM": 29
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "941b3281-5aa1-45bf-b8b7-ab2cbea3a7ea",
+  "version": "0.261122.2143",
+  "sha256": "ce2cd5235b046b3acc0fdb4a21f64371ef716833814f8459216772bc21cb30af",
+  "animal": "YutaMouse37",
+  "path": "sub-YutaMouse37/sub-YutaMouse37_ses-YutaMouse37-150617_behavior+ecephys.nwb",
+  "start": "2015-06-17T00:00:00-04:00",
+  "counts": {
+   "DG": 3,
+   "unknown": 4
+  },
+  "shanks": 1,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels)",
+  "labels": {
+   "awake": 9,
+   "nrem": 4,
+   "transit": 2,
+   "rem": 2,
+   "quiet": 7
+  },
+  "blocks": {
+   "WAKE": 830,
+   "NREM": 205,
+   "REM": 10
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "f445a9f0-dd4d-4dd4-b7da-5f4de42256ae",
+  "version": "0.261122.2143",
+  "sha256": "56c9dd5ce5ec2994de82c6ca29c6459adb30d7e9ddea95a6cc66463ab13ae7fb",
+  "animal": "YutaMouse38",
+  "path": "sub-YutaMouse38/sub-YutaMouse38_ses-YutaMouse38-150709_behavior+ecephys.nwb",
+  "start": "2015-07-09T00:00:00-04:00",
+  "counts": {
+   "unknown": 12,
+   "DG": 26
+  },
+  "shanks": 3,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels)",
+  "labels": {
+   "awake": 29,
+   "quiet": 22,
+   "nrem": 12,
+   "transit": 1,
+   "rem": 1
+  },
+  "blocks": {
+   "WAKE": 560,
+   "NREM": 428,
+   "REM": 2
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "d0212962-7636-4a0a-89d3-bee3b29fa095",
+  "version": "0.261122.2143",
+  "sha256": "8e61ab572df2b243a738cdf7617ec2ff3cfd0648101b9fc49aa254371bb699db",
+  "animal": "YutaMouse40",
+  "path": "sub-YutaMouse40/sub-YutaMouse40_ses-YutaMouse40-150812_behavior+ecephys.nwb",
+  "start": "2015-08-12T00:00:00-04:00",
+  "counts": {
+   "DG": 11,
+   "unknown": 7
+  },
+  "shanks": 2,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64): 8 shanks 200 um apart, each with 8 staggered recording sites 20 um apart vertically",
+  "labels": {
+   "awake": 5,
+   "nrem": 12,
+   "transit": 6,
+   "rem": 6,
+   "quiet": 3
+  },
+  "blocks": {
+   "WAKE": 745,
+   "NREM": 436,
+   "REM": 30
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "87181e9f-47bf-4ace-b984-502ca38c1675",
+  "version": "0.261122.2143",
+  "sha256": "940b93980eeb1803bb9022452103ceabadd83736f36a48c9f888600dcf3462ef",
+  "animal": "YutaMouse40",
+  "path": "sub-YutaMouse40/sub-YutaMouse40_ses-YutaMouse40-150814_behavior+ecephys.nwb",
+  "start": "2015-08-14T00:00:00-04:00",
+  "counts": {
+   "DG": 15,
+   "unknown": 3
+  },
+  "shanks": 2,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64): 8 shanks 200 um apart, each with 8 staggered recording sites 20 um apart vertically",
+  "labels": {
+   "awake": 6,
+   "nrem": 11,
+   "transit": 6,
+   "rem": 6
+  },
+  "blocks": {
+   "WAKE": 767,
+   "NREM": 407,
+   "REM": 23
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "97cd7634-cc4f-4d8b-b2a0-abd403f0a473",
+  "version": "0.261122.2143",
+  "sha256": "e12166584d2d41b475063dfacad9158e3b109eac65189cc8e4da38affd3beb34",
+  "animal": "YutaMouse40",
+  "path": "sub-YutaMouse40/sub-YutaMouse40_ses-YutaMouse40-150816_behavior+ecephys.nwb",
+  "start": "2015-08-16T00:00:00-04:00",
+  "counts": {
+   "DG": 6,
+   "unknown": 6
+  },
+  "shanks": 2,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64): 8 shanks 200 um apart, each with 8 staggered recording sites 20 um apart vertically",
+  "labels": {
+   "awake": 7,
+   "nrem": 14,
+   "transit": 8,
+   "rem": 7,
+   "quiet": 4
+  },
+  "blocks": {
+   "WAKE": 613,
+   "NREM": 501,
+   "REM": 31
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "b26d8046-b257-4152-80b5-38dc61a2edde",
+  "version": "0.261122.2143",
+  "sha256": "aa1349fc83c7979a03df480c1cfa35d021fe3835f7f8b703a566e2a803bf8810",
+  "animal": "YutaMouse44",
+  "path": "sub-YutaMouse44/sub-YutaMouse44_ses-YutaMouse44-151128_behavior+ecephys.nwb",
+  "start": "2015-11-28T00:00:00-05:00",
+  "counts": {
+   "DG": 2
+  },
+  "shanks": 1,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels)",
+  "labels": {
+   "awake": 3,
+   "nrem": 5,
+   "transit": 3,
+   "rem": 3
+  },
+  "blocks": {
+   "WAKE": 653,
+   "NREM": 219,
+   "REM": 7
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "1e7a327b-0d85-414d-8cb7-0b453d23dbe0",
+  "version": "0.261122.2143",
+  "sha256": "33a8a0328d70ce4a29a0ddc1c5c7d0daa495c5d7f10a09fe42d8bc074b755981",
+  "animal": "YutaMouse44",
+  "path": "sub-YutaMouse44/sub-YutaMouse44_ses-YutaMouse44-151129_behavior+ecephys.nwb",
+  "start": "2015-11-29T00:00:00-05:00",
+  "counts": {
+   "DG": 9
+  },
+  "shanks": 2,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels)",
+  "labels": {
+   "awake": 6,
+   "quiet": 5,
+   "nrem": 6,
+   "transit": 4,
+   "rem": 4
+  },
+  "blocks": {
+   "WAKE": 546,
+   "NREM": 384,
+   "REM": 18
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "6401c14d-79ae-48b1-aa27-6ca0303c8971",
+  "version": "0.261122.2143",
+  "sha256": "a359bde2bd4afafacb1fa7c8879d82cd9c70ad8eef3ee51d8fdfa0d9ecb22809",
+  "animal": "YutaMouse44",
+  "path": "sub-YutaMouse44/sub-YutaMouse44_ses-YutaMouse44-151130_behavior+ecephys.nwb",
+  "start": "2015-11-30T00:00:00-05:00",
+  "counts": {
+   "DG": 13
+  },
+  "shanks": 2,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels)",
+  "labels": {
+   "awake": 5,
+   "quiet": 8,
+   "nrem": 8,
+   "transit": 4,
+   "rem": 4
+  },
+  "blocks": {
+   "WAKE": 503,
+   "NREM": 276,
+   "REM": 20
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "adf5b5ae-6e4f-4f6c-ae17-e1d9bbee2f85",
+  "version": "0.261122.2143",
+  "sha256": "bac0b07e7c313df84b265788535b573a913fbe618a52e4681865bd39d5ef3a2b",
+  "animal": "YutaMouse45",
+  "path": "sub-YutaMouse45/sub-YutaMouse45_ses-YutaMouse45-160301_behavior+ecephys.nwb",
+  "start": "2016-03-01T00:00:00-05:00",
+  "counts": {
+   "unknown": 53,
+   "DG": 7
+  },
+  "shanks": 1,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64): 8 shanks 200 um apart, each with 8 staggered recording sites 20 um apart vertically",
+  "labels": {
+   "awake": 5,
+   "nrem": 8,
+   "transit": 6,
+   "rem": 6
+  },
+  "blocks": {
+   "WAKE": 487,
+   "NREM": 318,
+   "REM": 10
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "3edc5a01-7cc7-48d3-9f47-5ec50fbff266",
+  "version": "0.261122.2143",
+  "sha256": "ce4d48cbd9ddf5e0bc9643e6f3f8eac47dd1e5e23cc8612cf4bd43c0602f3283",
+  "animal": "YutaMouse45",
+  "path": "sub-YutaMouse45/sub-YutaMouse45_ses-YutaMouse45-160302_behavior+ecephys.nwb",
+  "start": "2016-03-02T00:00:00-05:00",
+  "counts": {
+   "unknown": 35,
+   "DG": 12
+  },
+  "shanks": 1,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64): 8 shanks 200 um apart, each with 8 staggered recording sites 20 um apart vertically",
+  "labels": {
+   "awake": 5,
+   "nrem": 5,
+   "transit": 3,
+   "rem": 3,
+   "quiet": 2
+  },
+  "blocks": {
+   "WAKE": 311,
+   "NREM": 239,
+   "REM": 9
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "907b8690-0f4f-40e9-9c1b-07d927b02684",
+  "version": "0.261122.2143",
+  "sha256": "dfcfbaf37cd1e9cb392b56b8b3d2d6e32aa6358ebb69490d6084684715feb3ac",
+  "animal": "YutaMouse45",
+  "path": "sub-YutaMouse45/sub-YutaMouse45_ses-YutaMouse45-160303_behavior+ecephys.nwb",
+  "start": "2016-03-03T00:00:00-05:00",
+  "counts": {
+   "unknown": 29,
+   "DG": 8
+  },
+  "shanks": 1,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64): 8 shanks 200 um apart, each with 8 staggered recording sites 20 um apart vertically",
+  "labels": {
+   "awake": 4,
+   "quiet": 2,
+   "nrem": 3,
+   "transit": 3,
+   "rem": 3
+  },
+  "blocks": {
+   "WAKE": 454,
+   "NREM": 170,
+   "REM": 18
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "30cc7124-c77a-4a36-839a-41c65cb3970c",
+  "version": "0.261122.2143",
+  "sha256": "8a52d82b1294d9823dd510f10515f46c7890eb17fae7dc9f440509d9d5bf9d44",
+  "animal": "YutaMouse45",
+  "path": "sub-YutaMouse45/sub-YutaMouse45_ses-YutaMouse45-160304_behavior+ecephys.nwb",
+  "start": "2016-03-04T00:00:00-05:00",
+  "counts": {
+   "unknown": 26,
+   "DG": 7
+  },
+  "shanks": 1,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64): 8 shanks 200 um apart, each with 8 staggered recording sites 20 um apart vertically",
+  "labels": {
+   "awake": 7,
+   "quiet": 5,
+   "nrem": 5,
+   "transit": 2,
+   "rem": 2
+  },
+  "blocks": {
+   "WAKE": 465,
+   "NREM": 244,
+   "REM": 8
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "07cf82dc-fa60-4524-985b-8e517a32b95c",
+  "version": "0.261122.2143",
+  "sha256": "c815296d09f9e579c944e02be981bcab4098323d25828722047e2db00eb2f652",
+  "animal": "YutaMouse45",
+  "path": "sub-YutaMouse45/sub-YutaMouse45_ses-YutaMouse45-160305_behavior+ecephys.nwb",
+  "start": "2016-03-05T00:00:00-05:00",
+  "counts": {
+   "unknown": 30,
+   "DG": 8
+  },
+  "shanks": 1,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64): 8 shanks 200 um apart, each with 8 staggered recording sites 20 um apart vertically",
+  "labels": {
+   "awake": 5,
+   "nrem": 10,
+   "transit": 8,
+   "rem": 8,
+   "quiet": 2
+  },
+  "blocks": {
+   "WAKE": 546,
+   "NREM": 291,
+   "REM": 14
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "aa9cd4b0-7ab4-41f1-a6ec-5205bb8c8e3b",
+  "version": "0.261122.2143",
+  "sha256": "5ee32e255cd4f7eeaad16e028ac35c295ecf7a0e63f359109cbface28b730ef5",
+  "animal": "YutaMouse51",
+  "path": "sub-YutaMouse51/sub-YutaMouse51_ses-YutaMouse51-160515_behavior+ecephys.nwb",
+  "start": "2016-05-15T00:00:00-04:00",
+  "counts": {
+   "unknown": 32,
+   "DG": 24
+  },
+  "shanks": 2,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels)",
+  "labels": {
+   "nrem": 21,
+   "transit": 17,
+   "rem": 17,
+   "quiet": 2,
+   "awake": 4
+  },
+  "blocks": {
+   "WAKE": 276,
+   "NREM": 523,
+   "REM": 63
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "4305ada5-0e88-4a62-ac20-a4c8e95aa66e",
+  "version": "0.261122.2143",
+  "sha256": "1e42d8581afd25c42b74b5c621b2a50c68f4b23568adc621668d082be37fbfdb",
+  "animal": "YutaMouse51",
+  "path": "sub-YutaMouse51/sub-YutaMouse51_ses-YutaMouse51-160516_behavior+ecephys.nwb",
+  "start": "2016-05-16T00:00:00-04:00",
+  "counts": {
+   "unknown": 18,
+   "DG": 26
+  },
+  "shanks": 2,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels)",
+  "labels": {
+   "nrem": 30,
+   "transit": 21,
+   "rem": 21,
+   "quiet": 7,
+   "awake": 4
+  },
+  "blocks": {
+   "WAKE": 369,
+   "NREM": 804,
+   "REM": 86
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "4c8ac167-00a8-4dd5-947d-b0449bdd263d",
+  "version": "0.261122.2143",
+  "sha256": "7d1f0fe542e44cfe24319fb84c2e5cd862dac789ec35c65877cc70b7479a318d",
+  "animal": "YutaMouse51",
+  "path": "sub-YutaMouse51/sub-YutaMouse51_ses-YutaMouse51b160514_behavior+ecephys.nwb",
+  "start": "2016-05-14T00:00:00-04:00",
+  "counts": {
+   "unknown": 22,
+   "DG": 13
+  },
+  "shanks": 2,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels)",
+  "labels": {
+   "quiet": 2,
+   "nrem": 10,
+   "transit": 7,
+   "rem": 7,
+   "awake": 2
+  },
+  "blocks": {
+   "WAKE": 192,
+   "NREM": 212,
+   "REM": 50
+  }
+ },
+ {
+  "ds": "000003",
+  "asset": "5428f341-a67a-4717-a2a3-29bca90a5fde",
+  "version": "0.261122.2143",
+  "sha256": "77847c051fed21e252fc58ee978f75e5caae810f8b884140edc46e6e68782c58",
+  "animal": "YutaMouse51",
+  "path": "sub-YutaMouse51/sub-YutaMouse51_ses-YutaMouse51b160516_behavior+ecephys.nwb",
+  "start": "2016-05-16T00:00:00-04:00",
+  "counts": {
+   "unknown": 8,
+   "DG": 23
+  },
+  "shanks": 2,
+  "contacts": {
+   "Hippocampal region": 64
+  },
+  "hilus": 1,
+  "probe": "NeuroNexus silicon probe (Buzsaki64sp): 6 shanks 200 um apart, each with 10 staggered recording sites 20 um apart vertically; the lab's .xml file also lists channel groups that are not shanks of this probe (group 7 with 4 channels)",
+  "labels": {
+   "awake": 3,
+   "nrem": 12,
+   "transit": 7,
+   "rem": 7,
+   "quiet": 4
+  },
+  "blocks": {
+   "WAKE": 158,
+   "NREM": 232,
+   "REM": 39
+  }
+ },
+ {
+  "ds": "001695",
+  "asset": "48507af3-9fb8-4ec2-ba63-3e19b2703352",
+  "version": "0.260319.2023",
+  "sha256": "d85c317a5b374212b002febce4bc4cfc4509663514b2d4498d766f4c12b02806",
+  "animal": "M01",
+  "path": "sub-M01/sub-M01_ses-20240308T100000_ecephys.nwb",
+  "start": "2024-03-08T10:00:00+00:00",
+  "counts": {
+   "RSC": 201,
+   "CA3": 121,
+   "CA1": 219
+  },
+  "fields": [
+   "Odor Stimulus"
+  ],
+  "labels": {},
+  "blocks": {}
+ },
+ {
+  "ds": "001695",
+  "asset": "52b551c4-2a2f-4a87-82f5-3d804b7cb82a",
+  "version": "0.260319.2023",
+  "sha256": "93cba7417eca78d2c3a51987a67f396a5f36ab120c539e1448f48bd07c959761",
+  "animal": "M01",
+  "path": "sub-M01/sub-M01_ses-20240312T100000_behavior+ecephys.nwb",
+  "start": "2024-03-12T10:00:00+00:00",
+  "counts": {
+   "RSC": 142,
+   "CA1": 180,
+   "CA3": 108
+  },
+  "fields": [
+   "SleepStates"
+  ],
+  "labels": {
+   "WAKE": 11,
+   "NREM": 31,
+   "Ripple": 97,
+   "REM": 6
+  },
+  "blocks": {
+   "WAKE": 328,
+   "NREM": 214,
+   "REM": 11
+  }
+ },
+ {
+  "ds": "001695",
+  "asset": "6d733831-afbf-44c2-8c46-7b3550f5e672",
+  "version": "0.260319.2023",
+  "sha256": "46a552e378b645fa4f3fab27efbc1fefbb924d245cc71fb1646182144e9fc29a",
+  "animal": "M01",
+  "path": "sub-M01/sub-M01_ses-20240313T100000_behavior+ecephys.nwb",
+  "start": "2024-03-13T10:00:00+00:00",
+  "counts": {
+   "CA3": 83,
+   "RSC": 54,
+   "CA1": 103
+  },
+  "fields": [
+   "SleepStates"
+  ],
+  "labels": {
+   "WAKE": 17,
+   "NREM": 37,
+   "Ripple": 1804,
+   "REM": 5
+  },
+  "blocks": {
+   "WAKE": 314,
+   "NREM": 187,
+   "REM": 9
+  }
+ },
+ {
+  "ds": "001695",
+  "asset": "80edb3f8-ff28-4694-9b55-7ef98b4d43dc",
+  "version": "0.260319.2023",
+  "sha256": "9990c8c3d307daf753adefa3aa3be13caf17eeb2312614ed681f6784c18e3e3f",
+  "animal": "M01",
+  "path": "sub-M01/sub-M01_ses-20240314T100000_behavior+ecephys.nwb",
+  "start": "2024-03-14T10:00:00+00:00",
+  "counts": {
+   "CA3": 85,
+   "RSC": 54,
+   "CA1": 83
+  },
+  "fields": [
+   "SleepStates"
+  ],
+  "labels": {
+   "WAKE": 10,
+   "NREM": 21,
+   "Ripple": 1099,
+   "REM": 2
+  },
+  "blocks": {
+   "WAKE": 366,
+   "NREM": 105,
+   "REM": 6
+  }
+ },
+ {
+  "ds": "001695",
+  "asset": "b597de93-315f-477c-ac3d-1b87f0f3bbe9",
+  "version": "0.260319.2023",
+  "sha256": "52e402de042fd85e26a95cd83c7142ed38a4df0774eddc93f92305c897ed477d",
+  "animal": "M01",
+  "path": "sub-M01/sub-M01_ses-20240318T100000_behavior+ecephys.nwb",
+  "start": "2024-03-18T10:00:00+00:00",
+  "counts": {
+   "CA3": 57,
+   "RSC": 58,
+   "CA1": 97
+  },
+  "fields": [
+   "SleepStates"
+  ],
+  "labels": {
+   "WAKE": 13,
+   "Ripple": 422,
+   "NREM": 25,
+   "REM": 3
+  },
+  "blocks": {
+   "WAKE": 373,
+   "NREM": 177,
+   "REM": 5
+  }
+ },
+ {
+  "ds": "001695",
+  "asset": "a0c10954-8d63-4114-b91f-e5b0560ee2bc",
+  "version": "0.260319.2023",
+  "sha256": "7a8c37131254d0315ed753cb942d30f94f6466d5c6d8490e4b800319e3fc0e32",
+  "animal": "M02",
+  "path": "sub-M02/sub-M02_ses-20240226T100000_ecephys.nwb",
+  "start": "2024-02-26T10:00:00+00:00",
+  "counts": {
+   "CA1": 291,
+   "RSC": 38,
+   "CA3": 158
+  },
+  "fields": [
+   "Odor Stimulus"
+  ],
+  "labels": {},
+  "blocks": {}
+ },
+ {
+  "ds": "001695",
+  "asset": "9a3df357-88e8-48f8-b52c-4abc28e7da03",
+  "version": "0.260319.2023",
+  "sha256": "7f5b3f77a152515a85033502e310013cbadb70e209334ae243c086db6915244a",
+  "animal": "M02",
+  "path": "sub-M02/sub-M02_ses-20240307T100000_ecephys.nwb",
+  "start": "2024-03-07T10:00:00+00:00",
+  "counts": {
+   "CA3": 104,
+   "RSC": 163,
+   "CA1": 150
+  },
+  "fields": [
+   "Odor Stimulus"
+  ],
+  "labels": {},
+  "blocks": {}
+ },
+ {
+  "ds": "001695",
+  "asset": "1e4d5403-a8cc-4814-a904-7aff57f8cc4d",
+  "version": "0.260319.2023",
+  "sha256": "323e99a1ec1b028a35da8cd955f2671a1f9e1853b46622c19863424943c962db",
+  "animal": "M02",
+  "path": "sub-M02/sub-M02_ses-20240312T100000_behavior+ecephys.nwb",
+  "start": "2024-03-12T10:00:00+00:00",
+  "counts": {
+   "CA3": 21,
+   "CA1": 80,
+   "RSC": 9
+  },
+  "fields": [
+   "SleepStates"
+  ],
+  "labels": {
+   "WAKE": 14,
+   "Ripple": 2798,
+   "NREM": 28,
+   "REM": 6
+  },
+  "blocks": {
+   "WAKE": 291,
+   "NREM": 208,
+   "REM": 15
+  }
+ },
+ {
+  "ds": "001695",
+  "asset": "b9876bef-9508-4329-b5ed-8d9da2a3e201",
+  "version": "0.260319.2023",
+  "sha256": "6698cfdacd7d5c4c7830b1ae28be6877d267130eee31735201370c06f2b3cdb2",
+  "animal": "M02",
+  "path": "sub-M02/sub-M02_ses-20240313T100000_behavior+ecephys.nwb",
+  "start": "2024-03-13T10:00:00+00:00",
+  "counts": {
+   "CA1": 219,
+   "RSC": 64,
+   "CA3": 48
+  },
+  "fields": [
+   "SleepStates"
+  ],
+  "labels": {
+   "WAKE": 12,
+   "Ripple": 3421,
+   "NREM": 26,
+   "REM": 4
+  },
+  "blocks": {
+   "WAKE": 285,
+   "NREM": 253,
+   "REM": 6
+  }
+ },
+ {
+  "ds": "001695",
+  "asset": "0a41ffc1-8216-4663-8842-14e4222742ad",
+  "version": "0.260319.2023",
+  "sha256": "ab411f4b7054a19f2b796b79eb2fc3ae39beb2825053dedf61ec5b3ed0c41db3",
+  "animal": "M02",
+  "path": "sub-M02/sub-M02_ses-20240314T100000_behavior+ecephys.nwb",
+  "start": "2024-03-14T10:00:00+00:00",
+  "counts": {
+   "CA3": 44,
+   "CA1": 211,
+   "RSC": 78
+  },
+  "fields": [
+   "SleepStates"
+  ],
+  "labels": {
+   "WAKE": 9,
+   "Ripple": 3248,
+   "NREM": 18,
+   "REM": 3
+  },
+  "blocks": {
+   "WAKE": 434,
+   "NREM": 164,
+   "REM": 9
+  }
+ },
+ {
+  "ds": "001695",
+  "asset": "65df8973-2ee8-4e25-ac6d-e4a7a49f90ae",
+  "version": "0.260319.2023",
+  "sha256": "63bd1f675caf31e949098c5338d81021ae348c1b4496ed28bd0fb59af533b89a",
+  "animal": "M02",
+  "path": "sub-M02/sub-M02_ses-20240318T100000_behavior+ecephys.nwb",
+  "start": "2024-03-18T10:00:00+00:00",
+  "counts": {
+   "CA1": 98,
+   "RSC": 27,
+   "CA3": 25
+  },
+  "fields": [
+   "SleepStates"
+  ],
+  "labels": {
+   "WAKE": 18,
+   "Ripple": 2028,
+   "NREM": 17,
+   "REM": 5
+  },
+  "blocks": {
+   "WAKE": 329,
+   "NREM": 213,
+   "REM": 9
+  }
+ },
+ {
+  "ds": "001695",
+  "asset": "919a7252-5344-4417-b29b-e5fda1e04a35",
+  "version": "0.260319.2023",
+  "sha256": "2e8679a96325006fad6520d592172ae388b737a5cfc0c3eae471ae8a1f69d001",
+  "animal": "M03",
+  "path": "sub-M03/sub-M03_ses-20240621T100000_behavior+ecephys.nwb",
+  "start": "2024-06-21T10:00:00+00:00",
+  "counts": {
+   "RSC": 87,
+   "CA1": 104,
+   "CA3": 56
+  },
+  "fields": [
+   "SleepStates"
+  ],
+  "labels": {
+   "WAKE": 10,
+   "Ripple": 2392,
+   "NREM": 14,
+   "REM": 2
+  },
+  "blocks": {
+   "WAKE": 537,
+   "NREM": 135,
+   "REM": 9
+  }
+ },
+ {
+  "ds": "001695",
+  "asset": "4849251b-a219-4d77-beed-b5a176a0b718",
+  "version": "0.260319.2023",
+  "sha256": "c097308c6104f4c513a702123eca9216836c247723cc7473ad002d744a05c3e3",
+  "animal": "M03",
+  "path": "sub-M03/sub-M03_ses-20240622T100000_behavior+ecephys.nwb",
+  "start": "2024-06-22T10:00:00+00:00",
+  "counts": {
+   "RSC": 82,
+   "CA3": 55,
+   "CA1": 100
+  },
+  "fields": [
+   "SleepStates"
+  ],
+  "labels": {
+   "WAKE": 7,
+   "Ripple": 2539,
+   "NREM": 7,
+   "REM": 1
+  },
+  "blocks": {
+   "WAKE": 551,
+   "NREM": 126,
+   "REM": 3
+  }
+ },
+ {
+  "ds": "001695",
+  "asset": "605ae4d4-454b-435b-97ef-84518ce63932",
+  "version": "0.260319.2023",
+  "sha256": "f4d1526b88f555a3adbddf91d9bf00acf636c1794933dfab14db6f03c4cb69cf",
+  "animal": "M03",
+  "path": "sub-M03/sub-M03_ses-20240623T100000_behavior+ecephys.nwb",
+  "start": "2024-06-23T10:00:00+00:00",
+  "counts": {
+   "RSC": 89,
+   "CA3": 70,
+   "CA1": 160
+  },
+  "fields": [
+   "SleepStates"
+  ],
+  "labels": {
+   "WAKE": 5,
+   "Ripple": 2422,
+   "NREM": 4
+  },
+  "blocks": {
+   "WAKE": 458,
+   "NREM": 111
+  }
+ },
+ {
+  "ds": "001695",
+  "asset": "8e53f59f-4280-47f0-a208-5f26e498f561",
+  "version": "0.260319.2023",
+  "sha256": "12202f597c04c76c131ed1e8aaf0afbbe2af256daf31dc4b45a64ef0ef633845",
+  "animal": "M03",
+  "path": "sub-M03/sub-M03_ses-20240624T100000_behavior+ecephys.nwb",
+  "start": "2024-06-24T10:00:00+00:00",
+  "counts": {
+   "RSC": 79,
+   "CA3": 63,
+   "CA1": 140
+  },
+  "fields": [
+   "SleepStates"
+  ],
+  "labels": {
+   "WAKE": 36,
+   "Ripple": 4605,
+   "NREM": 35,
+   "REM": 7
+  },
+  "blocks": {
+   "WAKE": 498,
+   "NREM": 288,
+   "REM": 10
+  }
+ },
+ {
+  "ds": "001695",
+  "asset": "ecf6c755-70f4-4b29-aeeb-21c959afcf0b",
+  "version": "0.260319.2023",
+  "sha256": "fc9d4d0e45d4ce350dfb9f78ae79eb7760b7f7094a82bef598e9bab23b13b519",
+  "animal": "M05",
+  "path": "sub-M05/sub-M05_ses-20240727T100000_ecephys.nwb",
+  "start": "2024-07-27T10:00:00+00:00",
+  "counts": {
+   "RSC": 110,
+   "CA1": 82,
+   "CA3": 122
+  },
+  "fields": [
+   "Odor Stimulus"
+  ],
+  "labels": {},
+  "blocks": {}
+ },
+ {
+  "ds": "001695",
+  "asset": "7b927436-b056-4114-85af-2ef4c75582b6",
+  "version": "0.260319.2023",
+  "sha256": "cea6a9ee049b8fd7257a184bf1538dc46b1ba17134f8d407a507caed80b0d22f",
+  "animal": "M05",
+  "path": "sub-M05/sub-M05_ses-20240729T100000_behavior+ecephys.nwb",
+  "start": "2024-07-29T10:00:00+00:00",
+  "counts": {
+   "RSC": 135,
+   "CA1": 88,
+   "CA3": 149
+  },
+  "fields": [
+   "SleepStates"
+  ],
+  "labels": {
+   "WAKE": 7,
+   "Ripple": 3630,
+   "NREM": 8,
+   "REM": 5
+  },
+  "blocks": {
+   "WAKE": 495,
+   "NREM": 187,
+   "REM": 9
+  }
+ },
+ {
+  "ds": "001695",
+  "asset": "8a373385-fad5-40e8-b582-a555fddc57ae",
+  "version": "0.260319.2023",
+  "sha256": "a3c84e252281b587be301d0075f517c119d48454fc09e436aacdfaf1e5489bf1",
+  "animal": "M05",
+  "path": "sub-M05/sub-M05_ses-20240730T100000_behavior+ecephys.nwb",
+  "start": "2024-07-30T10:00:00+00:00",
+  "counts": {
+   "RSC": 93,
+   "CA1": 57,
+   "CA3": 128
+  },
+  "fields": [
+   "SleepStates"
+  ],
+  "labels": {
+   "WAKE": 16,
+   "Ripple": 4435,
+   "NREM": 15,
+   "REM": 5
+  },
+  "blocks": {
+   "WAKE": 505,
+   "NREM": 234,
+   "REM": 9
+  }
+ },
+ {
+  "ds": "001695",
+  "asset": "091bc936-b149-4598-b89a-e9db45499a69",
+  "version": "0.260319.2023",
+  "sha256": "d3f4604874f944fce2cdfc1eeb2e3e6e76a9d4a1fdd0e4f3ace4078c441a250a",
+  "animal": "M05",
+  "path": "sub-M05/sub-M05_ses-20240731T100000_behavior+ecephys.nwb",
+  "start": "2024-07-31T10:00:00+00:00",
+  "counts": {
+   "RSC": 87,
+   "CA1": 74,
+   "CA3": 156
+  },
+  "fields": [
+   "SleepStates"
+  ],
+  "labels": {
+   "WAKE": 14,
+   "Ripple": 3635,
+   "NREM": 14,
+   "REM": 6
+  },
+  "blocks": {
+   "WAKE": 452,
+   "NREM": 213,
+   "REM": 5
+  }
+ },
+ {
+  "ds": "001695",
+  "asset": "80545ae4-e6cf-4598-a2e5-d66dbbb2fdcb",
+  "version": "0.260319.2023",
+  "sha256": "c975613e67decc7d83a85267cbff4f05d1bdbd155a149401c47970fff7321168",
+  "animal": "NN-syn-M02",
+  "path": "sub-NN-syn-M02/sub-NN-syn-M02_ses-20230504T100000_ecephys.nwb",
+  "start": "2023-05-04T10:00:00+00:00",
+  "counts": {
+   "CA3": 32,
+   "CA1": 155,
+   "DG": 44,
+   "CA2": 13,
+   "cortex": 10
+  },
+  "fields": [],
+  "labels": {},
+  "blocks": {}
+ },
+ {
+  "ds": "001695",
+  "asset": "006d3cdf-5c66-4b2b-b972-e1f7128eccaf",
+  "version": "0.260319.2023",
+  "sha256": "a4ca4d41b887ad44373a4497346f762170972068839376daab28a0a455a97aed",
+  "animal": "NN-syn-M05",
+  "path": "sub-NN-syn-M05/sub-NN-syn-M05_ses-20230601T100000_ecephys.nwb",
+  "start": "2023-06-01T10:00:00+00:00",
+  "counts": {
+   "CA1": 65,
+   "CA2": 35,
+   "DG": 29,
+   "CA3": 26,
+   "cortex": 32
+  },
+  "fields": [],
+  "labels": {},
+  "blocks": {}
+ },
+ {
+  "ds": "001695",
+  "asset": "3fe7b856-a97e-4033-a0fa-efa21c5cd67f",
+  "version": "0.260319.2023",
+  "sha256": "d9ac669ee6867d34775ff08102782d7c3572cc4d53d303ffd5ec81ebdb0cc618",
+  "animal": "NN-syn-M05",
+  "path": "sub-NN-syn-M05/sub-NN-syn-M05_ses-20230607T100000_ecephys.nwb",
+  "start": "2023-06-07T10:00:00+00:00",
+  "counts": {
+   "CA3": 32,
+   "CA2": 32,
+   "cortex": 32,
+   "CA1": 92,
+   "DG": 43
+  },
+  "fields": [],
+  "labels": {},
+  "blocks": {}
+ }
+]
