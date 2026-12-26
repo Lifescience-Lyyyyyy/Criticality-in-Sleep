@@ -179,6 +179,8 @@ Jercog 的两个作者条件都产生 UP/DOWN 交替，不能直接映射到 Wak
 
 [REM 高阶脑区差异与跨日重复性](research/rem_gap/REPORT_zh.md) 高阶窗口效应差值跨日重复性有限。联合建模改善了共同慢波动的预测，未稳定改善高阶距离和区域差值。
 
+[DG 三态剩余慢波动与新动物预测](research/dg_states/REPORT_zh.md) 匹配放电数后，NREM 的慢波动相似度仍高于清醒。加入该指标未改善留出动物的高阶临界距离和窗口效应预测。
+
 ## Methodology | 估计方法与解释范围
 
 主要分析复用 [Sooter 等人的 PNAS 论文](https://doi.org/10.1073/pnas.2526984123) 对应的 [MATLAB 工具包](https://github.com/sam-sooter/prox_crit_toolkit)。
