@@ -177,6 +177,8 @@ Jercog 的两个作者条件都产生 UP/DOWN 交替，不能直接映射到 Wak
 
 [REM 240–400 毫秒剩余相关与高阶距离](research/rem_history/REPORT_zh.md) 前后段检验支持非振荡慢衰减的预测价值。组合模型能预测五阶到十阶的共同趋势，仍低估高阶的 CA3 与 DG 窗口效应差距。
 
+[REM 高阶脑区差异与跨日重复性](research/rem_gap/REPORT_zh.md) 高阶窗口效应差值跨日重复性有限。联合建模改善了共同慢波动的预测，未稳定改善高阶距离和区域差值。
+
 ## Methodology | 估计方法与解释范围
 
 主要分析复用 [Sooter 等人的 PNAS 论文](https://doi.org/10.1073/pnas.2526984123) 对应的 [MATLAB 工具包](https://github.com/sam-sooter/prox_crit_toolkit)。
