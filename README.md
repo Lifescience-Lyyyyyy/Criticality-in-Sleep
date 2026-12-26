@@ -169,6 +169,8 @@ Jercog 的两个作者条件都产生 UP/DOWN 交替，不能直接映射到 Wak
 
 [DG 单元响应差异与窗口效应](research/gain_heterogeneity/REPORT_zh.md) 7 只鼠在 NREM 中均有较大的单元响应离散度，和平均放电率高度相关。分时段建模保留了跨区同步预测，DG 的窗口误差仅小幅降低，未超过只调整群体的模型。
 
+[首日 NREM 校准与跨日期预测](research/date_stability/REPORT_zh.md) 在 7 只鼠中，首日累计 5 分钟 NREM 使 DG 后续 NREM 窗口效应的平均绝对误差下降 43%。收益幅度受两只鼠影响较大，REM 未达到迁移判据。
+
 ## Methodology | 估计方法与解释范围
 
 主要分析复用 [Sooter 等人的 PNAS 论文](https://doi.org/10.1073/pnas.2526984123) 对应的 [MATLAB 工具包](https://github.com/sam-sooter/prox_crit_toolkit)。
