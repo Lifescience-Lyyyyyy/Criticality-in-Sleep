@@ -50,7 +50,7 @@ def targets():
         for term in ["actual","self_effect","gain_effect","interaction"]:
             d=q[term]
             rows.append(dict(order=o,metric=k,group=g,term=term,n=len(d),mean=d.mean(),positive=sum(d>0),
-                             agrees=sum(d*q.actual>0),p=flips(d),mae=(q.actual-d).abs().mean()))
+                             agrees=sum(d*q.actual>0),p=flips(d) if len(d)>1 else np.nan,mae=(q.actual-d).abs().mean()))
     table=pd.DataFrame(rows)
     table.to_csv("effects_summary.csv",index=False)
     print(table.query("order=='high'").round(5).to_string(index=False))
@@ -85,7 +85,7 @@ def score():
             u=q["mean"]-q[col]
             d=(u.sum()-u)/(len(u)-1) if len(u)>1 else u
             stats.append(dict(order=o,group=g,metric=k,model=col,n=len(q),mae=q[col].mean(),
-                    better=sum(u>0),gain=u.mean(),p=flips(u),low=d.min(),high=d.max()))
+                    better=sum(u>0),gain=u.mean(),p=flips(u) if len(u)>1 else np.nan,low=d.min(),high=d.max()))
     z=pd.DataFrame(stats)
     z.to_csv("scores.csv",index=False)
     print(z.query("order=='high'").round(5).to_string(index=False))

@@ -93,7 +93,7 @@ def summaries(q):
                 a=b.NREM-b.WAKE
                 omit=(a.sum()-a)/(len(a)-1) if len(a)>1 else a
                 output.append(dict(group=g,model=tag,key=k,n=len(a),wake=b.WAKE.mean(),
-                               nrem=b.NREM.mean(),change=a.mean(),positive=sum(a>0),p=flips(a),
+                               nrem=b.NREM.mean(),change=a.mean(),positive=sum(a>0),p=flips(a) if len(a)>1 else np.nan,
                                low=omit.min(),high=omit.max()))
     out=pd.DataFrame(output)
     out.to_csv("state_changes.csv",index=False)

@@ -23,7 +23,7 @@ for g,q in m.groupby(level=0):
         z=q[k]
         drop=(z.sum()-z)/(len(q)-1) if len(q)>1 else z
         r.append(dict(group=g,metric=k,n=len(z),mean=z.mean(),positive=sum(z>0),
-                  negative=sum(z<0),low=drop.min(),high=drop.max(),p=flips(z)))
+                  negative=sum(z<0),low=drop.min(),high=drop.max(),p=flips(z) if len(z)>1 else np.nan))
 u=pd.DataFrame(r)
 u.to_csv("paired_summary.csv",index=False)
 print(u.query("group=='test'").round(5).to_string(index=False))
