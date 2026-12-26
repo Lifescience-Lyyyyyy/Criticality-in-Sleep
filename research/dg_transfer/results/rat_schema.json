@@ -1,0 +1,241 @@
+{
+ "url": "https://doi.gin.g-node.org/10.12751/g-node.xzmv31/10.12751_g-node.xzmv31.zip",
+ "sha256": "2379c49ca5c8bf88a419ff6e6c726cb91f6534fd7360a51fb8aaf19de210a534",
+ "tables": {
+  "AeryJones_sgfg_medians_by_epoch_type.pqt": {
+   "rows": 696,
+   "columns": [
+    "Subject",
+    "Experiment",
+    "ROI",
+    "Epoch.Type",
+    "Slow.Fast.Gamma.Ratio",
+    "Slow.Gamma",
+    "Fast.Gamma"
+   ]
+  },
+  "condition_contrasts.pqt": {
+   "rows": 29,
+   "columns": [
+    "subject",
+    "experiment",
+    "Cortical.SWA.Rebound",
+    "SPW.Rate.Rebound",
+    "SPW.Amplitude.Rebound",
+    "Ripple.Rate.Rebound",
+    "Ripple.Frequency.Rebound",
+    "DSPK.Amplitude.Rebound",
+    "Cortical.SWA.REC.Decline",
+    "SPW.Rate.REC.Decline",
+    "SPW.Amplitude.REC.Decline",
+    "Ripple.Rate.REC.Decline",
+    "Ripple.Frequency.REC.Decline",
+    "DSPK.Amplitude.REC.Decline",
+    "Cortical.SWA.Surge",
+    "SPW.Rate.Surge",
+    "SPW.Amplitude.Surge",
+    "Ripple.Rate.Surge",
+    "Ripple.Duration.Surge",
+    "Ripple.Frequency.Surge",
+    "DSPK.Amplitude.Surge",
+    "DSPK.Rate.Surge",
+    "Cortical.SWA.BSL.Decline",
+    "SPW.Rate.BSL.Decline",
+    "SPW.Amplitude.BSL.Decline",
+    "Ripple.Rate.BSL.Decline",
+    "Ripple.Frequency.BSL.Decline",
+    "DSPK.Amplitude.BSL.Decline",
+    "DSPK.Rate.BSL.Decline"
+   ]
+  },
+  "condition_measures.pqt": {
+   "rows": 344,
+   "columns": [
+    "subject",
+    "experiment",
+    "condition",
+    "Cortical.SWA",
+    "SPW.Rate",
+    "SPW.Amplitude",
+    "SPW.Duration",
+    "Ripple.Rate",
+    "Ripple.Amplitude",
+    "Ripple.Duration",
+    "Ripple.Frequency",
+    "Ripple.Frequency.Hz",
+    "DSPK.Rate",
+    "DSPK.Amplitude",
+    "Hippocampal.ThetaDeltaRatio",
+    "Total.Hippocampal.ThetaDeltaRatio",
+    "Hippocampal.Theta",
+    "Total.Hippocampal.Theta",
+    "EMG",
+    "Total.EMG",
+    "Cortical.Eta"
+   ]
+  },
+  "cortical_spindle_condition_measures.pqt": {
+   "rows": 115,
+   "columns": [
+    "subject",
+    "experiment",
+    "condition",
+    "Cortical.Spindle.Rate",
+    "Cortical.Spindle.Duration",
+    "Cortical.Spindle.Amplitude",
+    "Cortical.Spindle.Power",
+    "Cortical.Spindle.Frequency",
+    "Cortical.Spindle.Oscillations"
+   ]
+  },
+  "cortical_spindle_state_rates.pqt": {
+   "rows": 116,
+   "columns": [
+    "subject",
+    "experiment",
+    "state",
+    "Cortical.Spindle.Rate"
+   ]
+  },
+  "dspk_state_rates.pqt": {
+   "rows": 116,
+   "columns": [
+    "subject",
+    "experiment",
+    "state",
+    "DSPK.Rate"
+   ]
+  },
+  "firing_rates.pqt": {
+   "rows": 12244,
+   "columns": [
+    "subject",
+    "probe",
+    "cluster_id",
+    "region",
+    "petersen_cell_type",
+    "condition",
+    "Firing.Rate",
+    "ON.Firing.Rate",
+    "Log.Firing.Rate",
+    "Log.ON.Firing.Rate",
+    "Sqrt.Firing.Rate",
+    "Sqrt.ON.Firing.Rate"
+   ]
+  },
+  "multicortical_condition_contrasts.pqt": {
+   "rows": 68,
+   "columns": [
+    "subject",
+    "experiment",
+    "acronym",
+    "spw_probe",
+    "Cortical.iDelta.Rebound",
+    "Cortical.iDelta.REC.Decline",
+    "Cortical.iDelta.Surge",
+    "Cortical.iDelta.BSL.Decline",
+    "Cortical.iEta.Rebound",
+    "Cortical.iEta.REC.Decline",
+    "Cortical.iEta.Surge",
+    "Cortical.iEta.BSL.Decline",
+    "Cortical.SWA.Rebound",
+    "SPW.Rate.Rebound",
+    "SPW.Amplitude.Rebound",
+    "Ripple.Rate.Rebound",
+    "Ripple.Frequency.Rebound",
+    "DSPK.Amplitude.Rebound",
+    "Cortical.SWA.REC.Decline",
+    "SPW.Rate.REC.Decline",
+    "SPW.Amplitude.REC.Decline",
+    "Ripple.Rate.REC.Decline",
+    "Ripple.Frequency.REC.Decline",
+    "DSPK.Amplitude.REC.Decline",
+    "Cortical.SWA.Surge",
+    "SPW.Rate.Surge",
+    "SPW.Amplitude.Surge",
+    "Ripple.Rate.Surge",
+    "Ripple.Duration.Surge",
+    "Ripple.Frequency.Surge",
+    "DSPK.Amplitude.Surge",
+    "DSPK.Rate.Surge",
+    "Cortical.SWA.BSL.Decline",
+    "SPW.Rate.BSL.Decline",
+    "SPW.Amplitude.BSL.Decline",
+    "Ripple.Rate.BSL.Decline",
+    "Ripple.Frequency.BSL.Decline",
+    "DSPK.Amplitude.BSL.Decline",
+    "DSPK.Rate.BSL.Decline",
+    "region"
+   ]
+  },
+  "multicortical_condition_measures.pqt": {
+   "rows": 765,
+   "columns": [
+    "condition",
+    "subject",
+    "experiment",
+    "acronym",
+    "spw_probe",
+    "Cortical.iDelta",
+    "Cortical.iEta",
+    "Cortical.SWA",
+    "SPW.Rate",
+    "SPW.Amplitude",
+    "SPW.Duration",
+    "Ripple.Rate",
+    "Ripple.Amplitude",
+    "Ripple.Duration",
+    "Ripple.Frequency",
+    "Ripple.Frequency.Hz",
+    "DSPK.Rate",
+    "DSPK.Amplitude",
+    "Hippocampal.ThetaDeltaRatio",
+    "Total.Hippocampal.ThetaDeltaRatio",
+    "Hippocampal.Theta",
+    "Total.Hippocampal.Theta",
+    "EMG",
+    "Total.EMG",
+    "Cortical.Eta",
+    "region"
+   ]
+  },
+  "off_durations.pqt": {
+   "rows": 1164429,
+   "columns": [
+    "subject",
+    "probe",
+    "acronym",
+    "condition",
+    "duration"
+   ]
+  },
+  "rec_rem_vs_ewk_tdr.pqt": {
+   "rows": 28,
+   "columns": [
+    "Subject",
+    "Experiment",
+    "REM fraction",
+    "Total Hippocampal Theta:Delta"
+   ]
+  },
+  "ripple_frequency_by_state.pqt": {
+   "rows": 58,
+   "columns": [
+    "experiment",
+    "subject",
+    "state",
+    "Ripple.Frequency"
+   ]
+  },
+  "sleep_period_fractional_occupancy.pqt": {
+   "rows": 280,
+   "columns": [
+    "state",
+    "fractional_occupancy",
+    "subject",
+    "experiment",
+    "day"
+   ]
+  }
+ }
+}
