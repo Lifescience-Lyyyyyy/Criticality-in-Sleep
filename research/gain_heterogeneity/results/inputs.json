@@ -46,5 +46,7 @@
   "research/fast_sharing/results/fast_receipt.json": "8bbe74021396bba894f6f9dca1b824d9e21bc232e95b814687dc60e83d615ef9",
   "research/fast_sharing/results/plan.csv": "c48992c9650c231f3b74ec7342f90f5e619f58360ca06fab8fa7bdf44ce0983c",
   "research/fast_sharing/results/predictions.csv": "4b9f5c8979cf881b006222ea31f5a84622f6f313ee35aa7f2b13dc78bc91f04a",
-  "research/fast_sharing/results/correlation_animals.csv": "0c9b1ff63f1f03166eeb5e4353f1eddefebf4c6a9cf66f912c3654bc5f218af9"
+  "research/fast_sharing/results/correlation_animals.csv": "0c9b1ff63f1f03166eeb5e4353f1eddefebf4c6a9cf66f912c3654bc5f218af9",
+  "research/fast_sharing/results/rhythm_animals.csv": "791d0c583083ee3436730190571af4c710da35309289aa1fd2c58c7acf4ac512",
+  "research/fast_sharing/rhythms.py": "b459ad9cf594f3ad4044e70ab9ecb3070ea390c1636d0344d092a1717758d452"
 }
