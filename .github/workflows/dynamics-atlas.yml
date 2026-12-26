@@ -34,6 +34,7 @@ jobs:
             /research/nrem_waves/results/held.json
             /research/lag_decay/results/lag.json
             /research/fast_sharing/results/fast.json
+            /research/gain_heterogeneity/results/hetero.json
             /research/depth_gain/results/depth.json
             /research/spatial_length/results/space.json
             /research/slow_gain/results/gain.json
@@ -95,6 +96,7 @@ jobs:
             matlab-dynamics-atlas-native-pair-modes-*) input=research/feedback_modes/results/modes.json ;;
             matlab-dynamics-atlas-native-pair-lag-*) input=research/lag_decay/results/lag.json ;;
             matlab-dynamics-atlas-native-pair-fast-*) input=research/fast_sharing/results/fast.json ;;
+            matlab-dynamics-atlas-native-pair-hetero-*) input=research/gain_heterogeneity/results/hetero.json ;;
             matlab-dynamics-atlas-native-pair-depth-*) input=research/depth_gain/results/depth.json ;;
             matlab-dynamics-atlas-native-pair-space-*) input=research/spatial_length/results/space.json ;;
             matlab-dynamics-atlas-native-pair-gain-*) input=research/slow_gain/results/gain.json ;;
